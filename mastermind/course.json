@@ -1,0 +1,1621 @@
+{
+ "langs": [
+  "en"
+ ],
+ "days": [
+  {
+   "title": {
+    "en": "Start: how this works, your why and your list"
+   },
+   "goal": {
+    "en": "Understand the 10-day system, find your real reason, decide your daily time and prepare your first 50 names and your story."
+   },
+   "steps": [
+    {
+     "id": "d1s1",
+     "title": {
+      "en": "How this mastermind works"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "Goal 1: learn to do the business yourself",
+       "Goal 2: teach others to do the same (duplication)",
+       "Keep it simple: test, oil, result",
+       "Let third-party tools explain: videos, events, your sponsor",
+       "Rule: do the tasks before you move on"
+      ]
+     },
+     "script": {
+      "en": "Hi, and welcome to the UK Balance Mastermind. For the next ten days we are going to build your business step by step, and I'll be with you in every lesson.\n\nThis mastermind has two goals. The first is that you learn to do the business yourself. Not watch it, not read about it, but actually do the four activities that create income: contacting people, inviting them, presenting, and following up. The second goal is that you can teach the same to others. That's called duplication, and it's where real freedom comes from.\n\nHere's something important: the people who join your team will mirror you. If you learn, they learn. If you're consistent, they will be consistent. So in this programme you need to be the one who learns the most. Read every day, even twenty or thirty minutes. A great start is the book ProCode by Eric Worre.\n\nSecond thing: keep it simple. If you need a science degree to explain what we do, nobody can copy you. Our concept fits into one minute: you test, you take the oil, you test again and see your result. That's it. And whenever something needs more explanation, you don't have to do it alone. Use third-party tools: a short video, an online event, your sponsor, or a professional. If you are always the one explaining everything, duplication isn't working.\n\nHow does this course work? Every day has three short videos like this one. After each video there are a few tasks. You only move to the next step when you've done the tasks. Did it? Great, let's go on. Didn't do it yet? We wait. No pressure, but no skipping either, because the tasks are where the results come from.\n\nOver ten days we'll cover your why and your contacts, how to start conversations, the four daily fifteen-minute activities, presenting simply, follow-up, and how to teach your new partners.\n\nBefore the next video, do your first task: watch the company presentation your sponsor gave you, from start to finish, and write down at least one question. See you in the next step."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Watch the company presentation"
+       },
+       "minutes": 30,
+       "steps": {
+        "en": [
+         "Get the presentation (video or slides) from your sponsor",
+         "Watch it to the end",
+         "Write down anything you didn't understand"
+        ]
+       },
+       "deliverable": {
+        "en": "Presentation watched and at least one question written down."
+       }
+      },
+      {
+       "title": {
+        "en": "Pick your first book"
+       },
+       "minutes": 10,
+       "steps": {
+        "en": [
+         "Get ProCode by Eric Worre (or Go Pro)",
+         "Decide when you will read daily, even 20 minutes"
+        ]
+       },
+       "deliverable": {
+        "en": "Book chosen and a daily reading time in your calendar."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d1s2",
+     "title": {
+      "en": "Your why and your daily time"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "The 7 whys: ask 'why is this important to me?' seven times",
+       "The 7th answer = your red button",
+       "People quit when they don't know their why",
+       "Decide a realistic daily time",
+       "15 minutes ≈ 30 short messages ≈ 600 contacts a month"
+      ]
+     },
+     "script": {
+      "en": "In this video we'll find the reason you'll keep going when it gets hard. Because it will get hard at some point, and that's normal.\n\nEveryone who builds a business goes through four stages: enthusiasm, doubt, decision and goals. Most people go from enthusiasm to doubt and then quit. The only thing that carries you through doubt is a clear why.\n\nSo here's the exercise. It's called the seven whys. Take a piece of paper and write one sentence: why do I want to do this business? Then ask yourself: why is this important to me? Write the answer. Then ask the same question about that answer. And again. Seven times in total. The first answers are usually on the surface: extra money, a holiday. By the fifth, sixth, seventh why, you get to something real. Your family. Your freedom. Proving something to yourself.\n\nTurn that seventh answer into one short sentence. That's your red button. When motivation drops, and it will, you press that button: you read the sentence and you take one more step. If it's hard to do alone, ask your partner or your sponsor to ask you the seven whys out loud.\n\nSecond decision: how much time will you give this business every day? Be realistic. Fifteen minutes, one hour, three hours. It says a lot about how important this is to you. And don't underestimate fifteen minutes. In fifteen focused minutes you can send around thirty short messages. That's a hundred and fifty a week and around six hundred a month. Small daily actions add up, and that rhythm is something anyone in your team can copy.\n\nYour tasks now: do the seven whys and write your red button sentence. Then write your daily time commitment and share it with your sponsor. See you in the next video."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Find your why (7 whys)"
+       },
+       "minutes": 30,
+       "steps": {
+        "en": [
+         "Write one sentence: why I do this business",
+         "Ask 'why is this important to me?' and answer it, 7 times",
+         "Turn the 7th answer into one 'red button' sentence"
+        ]
+       },
+       "deliverable": {
+        "en": "Your purpose sentence, 7 answers and one red-button sentence."
+       }
+      },
+      {
+       "title": {
+        "en": "Decide your daily time"
+       },
+       "minutes": 5,
+       "steps": {
+        "en": [
+         "Look at a normal day",
+         "Choose a realistic time (15 min, 1 h, 3 h)",
+         "Send it to your sponsor"
+        ]
+       },
+       "deliverable": {
+        "en": "A specific daily time shared with your sponsor."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d1s3",
+     "title": {
+      "en": "Your list of 50 and your story"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "Write 50 names — don't contact them yet",
+       "Remove one name, add a new one",
+       "Split your hour: 4 × 15 min",
+       "Your story: before, how you found it, why you stayed, what changed",
+       "Record it on your phone in 1–3 takes"
+      ]
+     },
+     "script": {
+      "en": "Two more things today: your list and your story.\n\nFirst the list. Open your notes or a spreadsheet and write fifty names. Family, friends, colleagues, people from the gym, from school, from social media. Don't judge them and don't contact anyone yet. We'll work with this list in the coming days. And one rule for the future: every time you take a name off the list, you add a new one. Your list never runs out.\n\nWhen you start working, split your business time into four equal parts. If you have an hour: fifteen minutes for new contacts, fifteen for invitations, fifteen for presentations or meetings, fifteen for follow-up. Follow-up is where most people fail. No follow-up, no business.\n\nNow your story. In this business, people don't remember the science. They remember a story. So you need to be able to tell yours. Answer four questions. One: what did I do before, or what do I do now? Two: how was I introduced to Zinzino? Three: why did I stay? And four: how has it changed my life, or how will it change it?\n\nTake your phone, turn on the camera, and answer those four questions. One to three takes, that's it. Don't aim for perfection. A real, slightly imperfect story beats a polished script every time. Later you'll make a thirty-second version, a two-minute version, and a longer one for meetings.\n\nYour tasks: write your list of fifty, record your story and send it to your sponsor. When you're done, you've finished day one. Well done. Tomorrow we talk about contacts."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Write a 50-name list"
+       },
+       "minutes": 60,
+       "steps": {
+        "en": [
+         "Open notes or a spreadsheet",
+         "List 50 people you could talk to",
+         "Include family, friends, acquaintances, social media"
+        ]
+       },
+       "deliverable": {
+        "en": "A list with 50 names."
+       }
+      },
+      {
+       "title": {
+        "en": "Record your story"
+       },
+       "minutes": 20,
+       "steps": {
+        "en": [
+         "Answer the 4 questions on camera",
+         "Record in 1–3 takes",
+         "Send the video to your sponsor"
+        ]
+       },
+       "deliverable": {
+        "en": "A story video sent to your sponsor."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Contacts: an unlimited list and people's needs"
+   },
+   "goal": {
+    "en": "Review your work honestly, see that contacts are unlimited, sort them into four groups and learn to listen for the six needs."
+   },
+   "steps": [
+    {
+     "id": "d2s1",
+     "title": {
+      "en": "Review your tasks and the four stages"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "Did I do it?",
+       "How do I feel about it?",
+       "What could I have done better?",
+       "Four stages: enthusiasm → doubt → decision → goals",
+       "Doubt is normal — press your red button"
+      ]
+     },
+     "script": {
+      "en": "Welcome to day two. Let's start the way we'll start every day: with an honest review.\n\nFor each task from yesterday, answer three questions. Did I do it, yes or no? How do I feel about it? And what could I have done better? That's it. No excuses, no drama. This little habit shows you very quickly how you relate to your business. If you keep finding reasons not to do the tasks, that's information too.\n\nNow let's talk about something every single person goes through. There are four stages in this business. Enthusiasm: everything is exciting. Then doubt: someone says no, a friend laughs, you see no results yet. Then decision: you decide you're doing this anyway. And finally goals: you set clear goals and go for them.\n\nMost people loop between enthusiasm and doubt, and then quit. The difference between those who quit and those who build something is not talent. It's that in the doubt phase they remember why they started. That's why yesterday's red button sentence matters so much. Put it somewhere you see it every day: your phone screen, your mirror, your fridge.\n\nAnd a word on stories. When I tell people how I came into this business, I don't sell them a product. I tell them what my life was like, how someone was patient with me, and what changed. Very often the person who introduced someone followed up for months, sometimes years, in a friendly way. Patience and relationship win. Keep that in mind for tomorrow.\n\nYour tasks: answer the three review questions for each day-one task, and finish anything you haven't done yet. Then put your red button sentence where you'll see it."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Review day 1 with three questions"
+       },
+       "minutes": 10,
+       "steps": {
+        "en": [
+         "For each task: did I do it?",
+         "How do I feel about it?",
+         "What could I have done better?"
+        ]
+       },
+       "deliverable": {
+        "en": "Three answers for each day-1 task."
+       }
+      },
+      {
+       "title": {
+        "en": "Make your red button visible"
+       },
+       "minutes": 10,
+       "steps": {
+        "en": [
+         "Write your red-button sentence",
+         "Put it on your phone screen, mirror or fridge"
+        ]
+       },
+       "deliverable": {
+        "en": "Your sentence is somewhere you see it daily."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d2s2",
+     "title": {
+      "en": "Unlimited contacts and the four groups"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "'I have no contacts' is a belief, not a fact",
+       "Interest groups hold thousands of people",
+       "Very warm: family · Warm: friends",
+       "Cold: known but not spoken to for years · Very cold: strangers",
+       "No reply? Send 'I'm patiently waiting for your reply' picture"
+      ]
+     },
+     "script": {
+      "en": "Many people tell me: I'm an introvert, I don't know many people. Here's the good news. Some of the most successful people in this profession are introverts who started with no contacts at all. 'I have no contacts' is a story you are telling yourself. There is an unlimited supply of people in the world.\n\nThink about social media. Health and lifestyle groups alone have thousands of members. Every person who follows you, likes your post or sends a friend request is a contact. Thank them and simply ask how they found you. That's the beginning of a conversation.\n\nNow let's organise your list into four groups, because each group needs a different first message. Very warm: your family. Warm: your friends. Cold: people you know but haven't spoken to for years. And very cold: strangers, or people you only follow online.\n\nGo through your fifty names and mark each one: very warm, warm, cold or very cold. Clubs, clinics or companies on your list, mark separately. We'll handle those later.\n\nOne more practical trick. When someone doesn't reply, don't chase them with long messages. Send a simple, friendly picture that says something like 'I'm patiently waiting for your reply.' It's light, it makes people smile, and the reply rate jumps.\n\nAnd remember the book Go for No. Every no teaches you something. If you're not hearing any no's, you're simply not talking to enough people.\n\nYour tasks: bring your list to fifty if it isn't there yet and mark every name with one of the four groups. Then make or save your 'patiently waiting' picture."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Sort your list into four groups"
+       },
+       "minutes": 30,
+       "steps": {
+        "en": [
+         "Bring the list up to 50",
+         "Mark each: very warm, warm, cold, very cold",
+         "Mark companies and clubs separately"
+        ]
+       },
+       "deliverable": {
+        "en": "A 50-name list with groups marked."
+       }
+      },
+      {
+       "title": {
+        "en": "Prepare your follow-up picture"
+       },
+       "minutes": 10,
+       "steps": {
+        "en": [
+         "Find or create a friendly 'patiently waiting for your reply' image",
+         "Save it on your phone"
+        ]
+       },
+       "deliverable": {
+        "en": "Picture saved and ready to send."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d2s3",
+     "title": {
+      "en": "The six needs and 'Would you like my help?'"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "Six needs: health · money · time · community · self-development · recognition",
+       "Listen first, write down what you hear",
+       "Repeat what you heard",
+       "Ask: 'Would you like my help?' — then wait",
+       "Only after a YES do you book a meeting"
+      ]
+     },
+     "script": {
+      "en": "This is one of the most important lessons in the whole course. Before you ever invite someone to a meeting, you need to know whether you can actually help them.\n\nPeople have six basic needs we listen for. Health: for themselves or for someone they love. Money: they need more, or they want to help others earn. Time: they're always busy. Community: they feel alone. Self-development: they want to grow and learn. And recognition: they don't feel appreciated at work or at home.\n\nSo how do you find out? You build a relationship. Messages, voice notes, a call, a coffee. You ask questions about their life and you really listen. Write down what they tell you. This might take one conversation, or it might take several. That's fine. The worst thing you can do is the 'buy my elephant' approach, where you push the product in the first message. That makes you a pushy salesperson, and people run.\n\nWhen you hear a need, you switch roles. You're no longer a salesperson; you're someone who can help. Repeat what you heard: 'So you said you're always tired and you have no time for yourself.' And then ask one simple question: 'Would you like my help?'\n\nThen stop talking. Wait for the answer. If they say yes, now you book a proper meeting where you show them how you can help. If they say no, that's fine too. Thank them, and you'll learn how to handle that later in the course.\n\nFor family members, you can even say: 'I'm learning something new, could you listen and help me practise?' People love to help.\n\nYour tasks: write the six needs on a card, and in your conversations this week, listen for them. Tomorrow we start messaging your list."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Learn the six needs"
+       },
+       "minutes": 10,
+       "steps": {
+        "en": [
+         "Write the six needs on a card or in your notes",
+         "Learn the question: 'Would you like my help?'"
+        ]
+       },
+       "deliverable": {
+        "en": "Six needs and the question known by heart."
+       }
+      },
+      {
+       "title": {
+        "en": "Start reading Go for No"
+       },
+       "minutes": 45,
+       "steps": {
+        "en": [
+         "Get the book Go for No",
+         "Read the first chapters",
+         "Write how you'll change your attitude to rejection"
+        ]
+       },
+       "deliverable": {
+        "en": "One written insight about rejection."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Inviting: the first message and the first objection"
+   },
+   "goal": {
+    "en": "Write a human first message to every group, keep the conversation going until you hear a need, and answer 'is this a pyramid?'."
+   },
+   "steps": [
+    {
+     "id": "d3s1",
+     "title": {
+      "en": "The first message"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "Short and human: 'Hey, how are you?'",
+       "Cold: remind them how you know each other",
+       "Very cold: become their fan first (likes, comments)",
+       "No long AI-written texts",
+       "Roughly 1 in 10 will eventually meet or join"
+      ]
+     },
+     "script": {
+      "en": "Today we start reaching out. And the first message is where most people overthink it.\n\nKeep it short and human. For family and friends: 'Hey, how are you?' That's it. No long paragraph, no link, no product. Long, perfect texts look like spam and people switch off.\n\nFor a cold contact, someone you haven't spoken to in years, first remind them how you know each other: 'Hi Sarah, do you remember me? We worked together at the hotel. How are you doing these days?'\n\nFor a very cold contact, a stranger, don't message straight away. First become their fan. Like their posts, leave a genuine comment, thank them for something they shared. After a few days, a message feels natural, not random.\n\nNow, what happens when they reply 'I'm fine, thanks'? Don't panic and don't pitch. Give a real answer about yourself and ask them something about their life: their kids, their trip, their work. A conversation is not an interrogation. Listen for clues: they're busy, they're tired, money is tight. Those are the needs we talked about yesterday.\n\nMix your messages. Write some by hand, use prepared lines for others, and don't send the exact same text to fifty people in a row, so the platform doesn't block you.\n\nAnd keep the numbers in mind. Roughly one in ten contacts will eventually meet you or join. So you're not looking for one perfect conversation. You're looking for a steady flow.\n\nIf you don't know what to reply in a chat, take a screenshot and send it to your sponsor. That's what they're there for.\n\nYour task: send a first message to every person on your list, using the right opener for each group."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Message every contact on your list"
+       },
+       "minutes": 60,
+       "steps": {
+        "en": [
+         "Family & friends: 'Hey, how are you?'",
+         "Cold: remind them how you know each other",
+         "Very cold: start with likes and genuine comments",
+         "Stuck? Screenshot it to your sponsor"
+        ]
+       },
+       "deliverable": {
+        "en": "A first message or comment sent to every name on your list."
+       }
+      },
+      {
+       "title": {
+        "en": "Save your opening lines"
+       },
+       "minutes": 20,
+       "steps": {
+        "en": [
+         "Write 3–4 opening lines for different groups in your notes",
+         "Set a daily contact number you will really hit (5, 10, 20)"
+        ]
+       },
+       "deliverable": {
+        "en": "Opening lines saved and a daily number set."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d3s2",
+     "title": {
+      "en": "From chatting to helping — with patience"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "Relationship and questions first",
+       "Hear a need → 'Would you like my help?'",
+       "A like or a follow = permission to message",
+       "The best partners often join after ~10 meetings",
+       "The Slight Edge: easy to do, easy not to do"
+      ]
+     },
+     "script": {
+      "en": "Yesterday you learned the question 'Would you like my help?' Today let's use it in real conversations.\n\nHere's the flow. You start with a human message. You ask about their life. You listen. When you hear one of the six needs, you reflect it back, and you ask: 'Would you like my help?' Then you wait. When they say yes, you are no longer selling. You are a helping professional, and you book a separate meeting to show them how you can help.\n\nDon't rush this. If you have five minutes left in a call, don't try to explain everything. Book a proper time. Many of the best partners in this business joined after something like ten meetings. Ten! So patience isn't a weakness here; it's the strategy.\n\nAlso, don't wait passively for people to find you. Social platforms only show your posts to a small part of your audience. But every like, comment or follow is permission to send a message. Thank them and ask what caught their attention.\n\nAnd don't judge your results after five contacts. Do a hundred, then look at where you get stuck. Is it the first message? The follow-up? The question about help? That's how you improve.\n\nThis is what the book The Slight Edge is all about. Small things done every day. Easy to do, and just as easy not to do. One day of messages means nothing. Three hundred and sixty-five days of messages makes you a professional.\n\nYour tasks: get The Slight Edge and choose one daily action you'll repeat without skipping. And start reporting your numbers: at the end of each day send your sponsor how many contacts, invitations, meetings and follow-ups you did."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Choose your Slight Edge habit"
+       },
+       "minutes": 30,
+       "steps": {
+        "en": [
+         "Get The Slight Edge by Jeff Olson",
+         "Write one daily action you'll never skip",
+         "Start today"
+        ]
+       },
+       "deliverable": {
+        "en": "One daily habit written down and started."
+       }
+      },
+      {
+       "title": {
+        "en": "Send your first daily report"
+       },
+       "minutes": 5,
+       "steps": {
+        "en": [
+         "Count today's contacts, invitations, meetings, follow-ups",
+         "Send the four numbers to your sponsor"
+        ]
+       },
+       "deliverable": {
+        "en": "First daily numbers report sent."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d3s3",
+     "title": {
+      "en": "Clinics, companies and 'Is this a pyramid?'"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "Organisations: a 2–4 line email asking for 15–20 minutes",
+       "Don't talk about the company before you know the need",
+       "Avoid 'Are you looking for an opportunity?'",
+       "Pyramid scheme: no real product, illegal",
+       "Direct sales: real customers, repeat subscriptions"
+      ]
+     },
+     "script": {
+      "en": "Two topics in this video: reaching organisations, and the objection everyone hears.\n\nClubs, gyms, clinics, small companies. Write a very short email, two to four lines. Something like: 'Hello, I work with a test-based nutrition concept from Scandinavia. I'd love fifteen to twenty minutes to show you what it is and whether it could be useful for your members.' That's enough. You'll explain everything at the meeting. You can ask an AI tool to help you draft it, then make it sound like you.\n\nOne tip: start with people, not with big projects. A big clinic is great, but it needs a team and a system behind you. Ordinary people and small businesses first; the bigger ones come later.\n\nNow the objection: 'Is this network marketing? Isn't that a pyramid?' Stay calm. This objection exists in every country. Usually the person can't explain the difference, so ask: 'Would you like to hear the difference?'\n\nA pyramid scheme is illegal. There's no real product and no real customers, only people paying to join. That's not what we do. We do direct sales: real customers buy a real product, often on a subscription, and that creates repeat income. And you can simply recommend the product without building a team at all. Building a team is a choice, not a requirement.\n\nTwo more rules. Don't talk about the company until you know the person's need. And never open with 'Are you looking for an opportunity?' It makes people suspicious immediately.\n\nYour tasks: draft a short email to one organisation from your list and send it. And write, in your own words, the difference between a pyramid scheme and direct sales."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Email one organisation"
+       },
+       "minutes": 30,
+       "steps": {
+        "en": [
+         "Pick a gym, club or clinic",
+         "Draft a 2–4 line email asking for 15–20 minutes",
+         "Show it to your sponsor, then send it"
+        ]
+       },
+       "deliverable": {
+        "en": "A short email sent to an organisation."
+       }
+      },
+      {
+       "title": {
+        "en": "Answer the pyramid objection"
+       },
+       "minutes": 30,
+       "steps": {
+        "en": [
+         "Write in your own words: pyramid vs direct sales",
+         "Practise saying it to a family member"
+        ]
+       },
+       "deliverable": {
+        "en": "A written answer practised out loud once."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The four daily 15-minute activities"
+   },
+   "goal": {
+    "en": "Run four focused 15-minute blocks every day — contacts, follow-ups, event invitations, customer care — and track your numbers."
+   },
+   "steps": [
+    {
+     "id": "d4s1",
+     "title": {
+      "en": "15 minutes of contacts, 15 minutes of follow-ups"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "Timer on, distractions off",
+       "Contacts: target ~20 in 15 minutes",
+       "Follow-ups: go through your threads",
+       "Unanswered = leave unread → your to-do list",
+       "Calendar reminder for the next contact"
+      ]
+     },
+     "script": {
+      "en": "From today, we count. Every activity becomes a number, because what gets measured gets done.\n\nYour business day is built from four fifteen-minute blocks. In this video, the first two.\n\nBlock one: new contacts. Set a fifteen-minute timer. Phone on silent, no social scrolling, nothing else. For fifteen minutes you only send first messages. Someone you know: 'Hey, how are you?' Someone new: 'I saw your post in the health group, I don't know much about you, how are you doing?' Don't stop until the timer rings. Most people reach around twenty contacts. Write the number down.\n\nBlock two: follow-ups. Open Messenger, WhatsApp, Instagram, whatever you use. Go through your conversations. Anyone who hasn't replied gets your friendly 'patiently waiting for your reply' picture. Anyone who did reply, continue the conversation, and remind them where you left off: 'Last time you told me about your new job. How's it going?'\n\nA small trick: leave unanswered conversations marked as unread. They become your to-do list. And for people who need time, put a reminder in your calendar for the next contact, in a week or in three months.\n\nYou might be thinking: can't AI do this for me? Later, partly, yes. But learn it by hand first. If you don't know what a good conversation feels like, you won't know what to automate.\n\nYour tasks: do one block of contacts and one block of follow-ups today, and write down both numbers."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "15 minutes of new contacts"
+       },
+       "minutes": 15,
+       "steps": {
+        "en": [
+         "Set a 15-minute timer",
+         "Send first messages until it rings",
+         "Write down how many"
+        ]
+       },
+       "deliverable": {
+        "en": "Number of new people messaged (target ~20)."
+       }
+      },
+      {
+       "title": {
+        "en": "15 minutes of follow-ups"
+       },
+       "minutes": 15,
+       "steps": {
+        "en": [
+         "Go through your conversations",
+         "Picture to non-responders, continue with the rest",
+         "Add calendar reminders"
+        ]
+       },
+       "deliverable": {
+        "en": "Number of follow-ups and reminders set."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d4s2",
+     "title": {
+      "en": "15 minutes of event invitations"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "An event is a third-party tool — someone else speaks",
+       "Prepare the invitation, then copy-paste",
+       "Missed it? Send the recording, agree when they'll watch",
+       "After: 'What did you like? What was useful?'",
+       "Then answer questions and close"
+      ]
+     },
+     "script": {
+      "en": "Block three: invitations to events.\n\nAn event is one of your strongest third-party tools. Someone else is speaking: a leader, an expert, a doctor. You don't have to know everything. You just have to bring people.\n\nWhat counts as an event? Everything. An online team presentation, a live meeting, an expert webinar, even a recorded lecture you send with a link. If there's an event this week, invite people to it. If there isn't, use a good recorded presentation.\n\nPrepare your invitation text once, then copy and paste. Keep it short: 'Hi Tom, on Thursday at seven there's a thirty-minute online presentation about the test-based nutrition I mentioned. Would you like the link?'\n\nIf someone misses it, don't let it go. Send the recording and agree when they'll watch it: 'Will you have time tomorrow evening? Great, I'll call you Wednesday to hear what you think.' Put that call in your calendar.\n\nAfter they've seen it, ask two questions: 'What did you like?' and 'What was most useful for you?' Then answer their questions, and ask whether they'd like to start as a customer or learn more about the business.\n\nNotice the pattern: you invite, the event explains, you follow up. That's duplicable. Anyone in your team can do it from day one.\n\nYour task: spend fifteen minutes inviting people to the next event or sending a recorded presentation, and write down how many you invited."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "15 minutes of invitations"
+       },
+       "minutes": 15,
+       "steps": {
+        "en": [
+         "Pick the next event or a recorded presentation",
+         "Prepare a short invitation",
+         "Send it for 15 minutes"
+        ]
+       },
+       "deliverable": {
+        "en": "Number of people invited."
+       }
+      },
+      {
+       "title": {
+        "en": "Book the after-event calls"
+       },
+       "minutes": 10,
+       "steps": {
+        "en": [
+         "For each invited person, agree a time to talk after",
+         "Put every call in your calendar"
+        ]
+       },
+       "deliverable": {
+        "en": "Follow-up calls in your calendar."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d4s3",
+     "title": {
+      "en": "15 minutes of customer care"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "Without care, the product ends up in a drawer",
+       "Order arrived? Help them take the test",
+       "Test code: name + date, photo, email it to themselves",
+       "Always carry test kits",
+       "After 120 days: retest and ask for a testimonial"
+      ]
+     },
+     "script": {
+      "en": "Block four, and the one most people forget: taking care of your customers.\n\nIf you sell something and disappear, the product ends up in a drawer and you look like every other salesperson. If you take care of people, they stay, they get results, and many of them later become partners.\n\nSo every day, fifteen minutes for your customers. Has the order arrived? If not, track it. If it has, help them take the test. Make sure they write their name and the date on the test code, take a photo of it and email it to themselves, ideally while you're with them. Then the code is never lost.\n\nRemind them how to use the oil: keep it in the fridge and take it with or after a meal, not on an empty stomach. Check in every couple of weeks. Ask what has changed, including any difficulties, not just the positives. People really value that the sale wasn't the end.\n\nAfter a hundred and twenty days, they retest and see their own numbers. That's the moment to ask for a short testimonial, maybe with a small thank-you gift. A happy customer with a real story is your best ambassador.\n\nTwo more habits. Always carry a few test kits. A meeting isn't a sale; it's an invitation to take the test. And people who say no go on a follow-up list. Contact them again in two or three months. Things change.\n\nYour task: run all four fifteen-minute blocks every day until tomorrow's lesson, and keep a simple table of your numbers."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "15 minutes of customer check-ins"
+       },
+       "minutes": 15,
+       "steps": {
+        "en": [
+         "Go through your customer list",
+         "Check delivery and help with the test",
+         "Remind them how to take the oil"
+        ]
+       },
+       "deliverable": {
+        "en": "Number of customers checked; each test code saved."
+       }
+      },
+      {
+       "title": {
+        "en": "Start your numbers table"
+       },
+       "minutes": 10,
+       "steps": {
+        "en": [
+         "Make a table: contacts, follow-ups, invitations, customer check-ins",
+         "Fill it in every evening"
+        ]
+       },
+       "deliverable": {
+        "en": "A daily numbers table with today's figures."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Consistency, videos and the contact tree"
+   },
+   "goal": {
+    "en": "Use videos instead of repeating yourself, prospect across several channels, and judge results only after enough contacts."
+   },
+   "steps": [
+    {
+     "id": "d5s1",
+     "title": {
+      "en": "Let a video do the explaining"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "Two videos: one for customers, one for partners (15–20 min)",
+       "Need → 'Can I help you?' → yes → video",
+       "Book the next meeting before you hang up",
+       "Ask: 'What did you like in the video?'",
+       "You are not the only tool"
+      ]
+     },
+     "script": {
+      "en": "If you explain the same thing to every person from scratch, you'll be exhausted in a month, and nobody in your team will be able to copy you. So today: let videos do the explaining.\n\nPrepare two videos. One for customers, about the concept and the test. One for partners, about the business. Fifteen to twenty minutes each. Your sponsor can help you choose good ones.\n\nHere's the sequence. You find the person's need. You ask: 'Can I help you?' They say yes. Then you say: 'Great. There's a short video that explains it better than I can. Can you watch it today? And let's talk tomorrow at eight to answer your questions.' You book the next meeting right then, before the conversation ends.\n\nAt that meeting, start with: 'What did you like in the video? What was most important for you?' Their answer tells you exactly what to talk about.\n\nOne more important point. A new partner who earns even a little money early on is far more likely to stay than one who earns nothing for months. So help your new partners get their first customer quickly. Videos make that possible, because they don't need to be experts to send one.\n\nYou can also use AI tools to help you write first messages, for example to old friends you haven't spoken to in years. But you still read every conversation and take over yourself.\n\nYour tasks: choose or record your two videos, and use one of them with at least one person this week."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Pick your two videos"
+       },
+       "minutes": 30,
+       "steps": {
+        "en": [
+         "Choose one customer video and one partner video (15–20 min)",
+         "Save the links somewhere easy to copy"
+        ]
+       },
+       "deliverable": {
+        "en": "Two video links ready."
+       }
+      },
+      {
+       "title": {
+        "en": "Use a video in a real conversation"
+       },
+       "minutes": 30,
+       "steps": {
+        "en": [
+         "Find a need and get a yes",
+         "Send the video",
+         "Book the next meeting immediately"
+        ]
+       },
+       "deliverable": {
+        "en": "At least one meeting booked after sending a video."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d5s2",
+     "title": {
+      "en": "The contact tree and the numbers game"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "Roots: the company · Trunk: you · Branches: your channels",
+       "Branches: your group, emails, gyms, doctors, existing groups",
+       "Post useful topics, not just the product",
+       "20 emails → 2 replies; 100 → about 10",
+       "Daily work builds a pipeline"
+      ]
+     },
+     "script": {
+      "en": "Picture a tree. The roots are the company. The trunk is you. And the branches are your channels for finding people.\n\nWhat can your branches be? Your own group, for example a healthy lifestyle group you create. Emails to clinics or clubs. Gyms and sports coaches. Doctors and therapists. Existing groups on Facebook or LinkedIn. The more branches you have, the stronger your tree.\n\nIn groups, don't just post about the product. Post useful topics and questions. Then thank every person who comments and talk to them one-on-one. That's where the real conversations start.\n\nNow the numbers. When almost nobody replies, it's easy to think it doesn't work. But look at the pattern. Twenty emails might give you two replies. A hundred will give you about ten. One day five people reply, the next day nobody, then ten. That's normal. What matters is that you keep going.\n\nThink of it like trains. Every day you send out contacts, and they come back as replies, meetings and customers days or weeks later, one train after another. If you stop sending, the trains stop coming. That's your pipeline.\n\nA quick tip for gyms: start with one simple product that matches their goal. People who train often eat a lot of protein but very little fibre. And a coach who has tried the product can record a short testimonial.\n\nYour tasks: list your branches, choose at least two to work on, and track contacts and replies for each."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Draw your contact tree"
+       },
+       "minutes": 20,
+       "steps": {
+        "en": [
+         "List your possible branches",
+         "Choose at least two to start with"
+        ]
+       },
+       "deliverable": {
+        "en": "Your tree with at least two active branches."
+       }
+      },
+      {
+       "title": {
+        "en": "Post in a group and follow up"
+       },
+       "minutes": 30,
+       "steps": {
+        "en": [
+         "Post a useful topic or question in a group",
+         "Thank and message every commenter"
+        ]
+       },
+       "deliverable": {
+        "en": "One post and personal messages to the commenters."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d5s3",
+     "title": {
+      "en": "The 90-day run — someone is waiting for you"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "Results often show around day 50–70",
+       "Judge a channel after 50–100 contacts, not 6",
+       "Someone is waiting for exactly your message",
+       "Say 'I'm weak at this… at the moment'",
+       "Ask AI: 'What could I have done better?'"
+      ]
+     },
+     "script": {
+      "en": "Let's talk about time. Because this is where most people give up too early.\n\nWhen serious leaders start a ninety-day run, very often they see almost nothing in the first weeks. Real daily results start to show somewhere around day fifty to seventy. So don't judge yourself after six no's. Talk to fifty, to a hundred people. Then analyse. If a branch really doesn't work, emails for example, switch to another, like groups. But give it a fair chance first.\n\nHere's something that helps with the fear of reaching out. Somewhere right now there's a person who lacks money, or health, or support, or community, or recognition. And they are waiting for someone like you, without knowing it. If the person who introduced you had been too afraid to send that first message, where would you be? Share that thought with your new partners too.\n\nAnd when you notice a weakness, change how you say it. Instead of 'I'm bad at prospecting,' say 'I'm bad at prospecting at the moment.' It sounds small, but it changes everything. A business with one activity missing is like a car with three wheels. So spend your time exactly where it's hardest.\n\nA modern tip: after a conversation or a meeting, you can give the transcript to an AI tool and ask, 'What could I have done better?' You'll get honest feedback in seconds.\n\nYour tasks: write down your three biggest takeaways from these five days, and keep running your four daily blocks. Next we prepare to present."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Write your 5-day takeaways"
+       },
+       "minutes": 15,
+       "steps": {
+        "en": [
+         "Write the three things that helped you most",
+         "Write one weakness 'at the moment' you'll train"
+        ]
+       },
+       "deliverable": {
+        "en": "Three takeaways and one 'at the moment' weakness."
+       }
+      },
+      {
+       "title": {
+        "en": "Ask AI for feedback"
+       },
+       "minutes": 20,
+       "steps": {
+        "en": [
+         "Take one chat or meeting transcript",
+         "Ask an AI tool: 'What could I have done better?'",
+         "Note 2–3 insights"
+        ]
+       },
+       "deliverable": {
+        "en": "2–3 insights written down."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Sprint, basics and the compensation plan question"
+   },
+   "goal": {
+    "en": "Run a 10–15 minute contact sprint, master the technical basics every partner needs, and handle 'I want to understand the comp plan first'."
+   },
+   "steps": [
+    {
+     "id": "d6s1",
+     "title": {
+      "en": "The 10-minute contact sprint"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "10–15 minutes, camera and sound off",
+       "Target: 20–30 messages",
+       "No reply? Send the picture — most people open it",
+       "Opened but silent? Voice note or call",
+       "Didn't even open? Mark as inactive"
+      ]
+     },
+     "script": {
+      "en": "Today we start with a sprint. Ten to fifteen minutes, everything off, and you message as many new people as you can.\n\nAt one team meeting, thirty people did this together. One person sent thirty-two messages in ten minutes. The average was twenty. Together, in ten minutes, the team reached around six hundred people. Imagine that every day. Contacts stop being a problem.\n\nSo set your timer and go. Count your messages. Then, until tomorrow, continue those conversations and ask your questions to find needs.\n\nNext, the non-responders. You already have your picture. Send it. Most people will open a picture even when they ignore text. If they opened it but didn't reply, try a voice note or a call, or simply ask, 'Where are you hiding?' with a smile. If they didn't even open the picture, mark them as inactive for now and move on.\n\nLater, some of this can be supported by AI tools, for example scanning conversations to find who hasn't replied. But the rhythm stays the same: daily, focused, counted.\n\nAnd one more thing about mindset. Making lists, planning, organising your desk: those are not money-generating activities. Money comes from talking to people and moving conversations forward. Don't overthink it. A bit of action is the opposite of massive action. A year from now you'll see that what felt like a lot was only the beginning.\n\nYour tasks: do one sprint and write down your number, then send the picture to everyone who hasn't replied."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Do a 10–15 minute sprint"
+       },
+       "minutes": 15,
+       "steps": {
+        "en": [
+         "Everything off, timer on",
+         "Message new people until it rings",
+         "Write down your number"
+        ]
+       },
+       "deliverable": {
+        "en": "Sprint count (target 20–30)."
+       }
+      },
+      {
+       "title": {
+        "en": "Picture follow-up for non-responders"
+       },
+       "minutes": 20,
+       "steps": {
+        "en": [
+         "Find everyone who hasn't replied",
+         "Send the picture",
+         "Opened? Voice note or call. Not opened? Mark inactive"
+        ]
+       },
+       "deliverable": {
+        "en": "All non-responders received a picture; opens and replies noted."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d6s2",
+     "title": {
+      "en": "The technical basics every partner needs"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "Log in to your back office",
+       "Set up your personal page",
+       "Register a customer and a partner",
+       "Have the presentation on your computer",
+       "Zoom: take host and share your screen"
+      ]
+     },
+     "script": {
+      "en": "This video is practical. There are five technical basics every partner has to master, and new people almost never know them. If you know them, you can teach them.\n\nOne: log in to your back office. Know where things are: orders, customers, team, the file library.\n\nTwo: set up your personal page and check that it works. That's where people order through you.\n\nThree: know how to register a customer and how to register a partner. Practise it, so you can do it calmly while someone is sitting next to you or on a call.\n\nFour: have the company presentation downloaded on your computer, ready to open at any moment.\n\nFive: Zoom. Know how to start a meeting, take host, and share your screen with the presentation. It sounds simple, but so many first presentations get lost in technical problems.\n\nWhen you can do all five, you can show a new partner in twenty minutes. That's a big part of duplication: not just what we say, but making sure everyone can actually do the basics.\n\nAnd remember the structure of this programme. Days one and two: your why and your contacts. Days three to five: conversations, needs, invitations. Now: the system and presenting. People always want to try their own way first. This mastermind simply shortens that phase. Everyone has to taste the activities themselves, not just watch the professionals.\n\nYour task: go through all five basics and tick each one off when you can do it without help."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Check the five basics"
+       },
+       "minutes": 30,
+       "steps": {
+        "en": [
+         "Back office login",
+         "Personal page working",
+         "Register a customer and a partner",
+         "Presentation on your computer",
+         "Zoom: host + screen share"
+        ]
+       },
+       "deliverable": {
+        "en": "All five done; you could show a newcomer."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d6s3",
+     "title": {
+      "en": "'I want to understand the comp plan first'"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "Nobody understands the plan on day one — it's learned along the way",
+       "It may mean 'not interested' or 'I need time'",
+       "Send a video, ask how long they need",
+       "Set a follow-up date",
+       "They can start as a customer"
+      ]
+     },
+     "script": {
+      "en": "A very common situation: someone says, 'I won't register until I fully understand the compensation plan.'\n\nFirst, relax. Almost nobody understands the full compensation plan at the start. Leaders who've been doing this for ten years will tell you that only a handful of people ever understood it right away. It's something you learn along the way, as you earn your first commissions.\n\nSecond, listen to what's behind the sentence. Sometimes it really means 'I'm not interested.' Sometimes it means 'I need time.' Both are fine.\n\nSo here's what you do. Send them a good short video about how the business works. Ask: 'How much time do you need to look at it?' Then agree a follow-up date, for example in two weeks, and put it in your calendar. Meanwhile they can simply start as a customer, take the test and experience the product. Many partners started exactly like that.\n\nAnd if you notice that one person's hesitation feels like a big deal for you, that usually means your pipeline is too small. When you're talking to enough people, one 'not yet' doesn't stress you at all. The answer is almost always: contact more people.\n\nKeep your daily cycle going until it becomes a habit: contact, build rapport, find the need, ask 'Would you like my help?', book a meeting, and record your numbers.\n\nYour task: write your own short answer to the comp plan question and practise it out loud once."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Prepare your comp-plan answer"
+       },
+       "minutes": 15,
+       "steps": {
+        "en": [
+         "Write a short answer in your own words",
+         "Choose the video you'll send",
+         "Practise it out loud"
+        ]
+       },
+       "deliverable": {
+        "en": "Written answer and video link ready."
+       }
+      },
+      {
+       "title": {
+        "en": "Keep the daily cycle"
+       },
+       "minutes": 30,
+       "steps": {
+        "en": [
+         "Contact, rapport, need, 'Would you like my help?'",
+         "Book meetings",
+         "Record your numbers"
+        ]
+       },
+       "deliverable": {
+        "en": "Today's numbers recorded."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The breakthrough group and your first presentation"
+   },
+   "goal": {
+    "en": "Set up a daily-numbers breakthrough group, use challenges and recognition, and prepare your first 15-minute presentation."
+   },
+   "steps": [
+    {
+     "id": "d7s1",
+     "title": {
+      "en": "The breakthrough group"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "A separate group for those committed to 90 days",
+       "By midnight: contacts, follow-ups, presentations, meetings, invitations",
+       "Zeros are posted too",
+       "Miss 3 days → you're out",
+       "The leader sees and helps"
+      ]
+     },
+     "script": {
+      "en": "Today you learn how to create a group that drives daily action. We call it the breakthrough group.\n\nIt's a separate chat group, only for people who commit to ninety days of daily work. Not your whole team. Only the willing, the doing and the hungry.\n\nThe rules are simple. Every day, by midnight, everyone posts their numbers: new contacts, follow-ups, presentations, meetings booked, invitations. Even if it's zero, you post the zero. And one more rule: if you miss three days in a row, you're out of the group.\n\nWhy does this work? Because nobody needs to scold anyone. The numbers motivate by themselves. When you see others posting twenty contacts, you don't want to post a zero. And as the leader, you can see exactly who is moving and who needs help.\n\nIt also solves a common problem. We often spend most of our time on new people who aren't doing much, and our most active people get too little attention. The breakthrough group lets you give more of your time to those who do the work.\n\nYou can join a breakthrough group in your team, or start one yourself with even two or three committed partners. Start with yourself: post your numbers every day, no matter what.\n\nYour task: join or create a breakthrough group, agree the rules, and post your first numbers tonight."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Join or create a breakthrough group"
+       },
+       "minutes": 30,
+       "steps": {
+        "en": [
+         "Create a chat group for those committing to 90 days",
+         "Agree the 4–5 daily numbers",
+         "Rules: post by midnight, zeros included, 3 missed days = out"
+        ]
+       },
+       "deliverable": {
+        "en": "A group with rules and your first numbers posted."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d7s2",
+     "title": {
+      "en": "Challenges and recognition"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "Always have a challenge: daily, weekly, monthly",
+       "Offer your team a 90-day challenge",
+       "Recognise breakthroughs publicly",
+       "Let people record what changed for them",
+       "Results attract others"
+      ]
+     },
+     "script": {
+      "en": "People need two things to keep going: a challenge and recognition.\n\nA challenge gives energy. There should always be one running: a daily goal, a weekly goal, a monthly goal. For your committed partners, a ninety-day challenge works really well. Ninety days is long enough to see real results and short enough to stay focused.\n\nRecognition is just as important. Most people don't get much recognition at work or at home. Remember, it's one of the six needs. When someone in your team has a breakthrough, their first customer, their first ten contacts in a day, a new rank, celebrate it. Publicly. Ask them to record a short video about what changed for them. It costs nothing and it means a lot.\n\nAnd here's the beautiful side effect. When the wider team sees the results and the celebration in the group, others want to join. Nobody has to be pushed.\n\nRecognition also works on yourself. At the end of each week, look at your own numbers and acknowledge your progress. Not perfection, progress.\n\nYour tasks: set yourself a ninety-day challenge with clear numbers, and recognise at least one person this week, in your team or among your customers."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Set your 90-day challenge"
+       },
+       "minutes": 15,
+       "steps": {
+        "en": [
+         "Choose daily numbers you'll hit for 90 days",
+         "Write the start and end date",
+         "Share it with your sponsor"
+        ]
+       },
+       "deliverable": {
+        "en": "A written 90-day challenge shared with your sponsor."
+       }
+      },
+      {
+       "title": {
+        "en": "Recognise someone"
+       },
+       "minutes": 10,
+       "steps": {
+        "en": [
+         "Find one person who made progress",
+         "Celebrate it in the group or personally"
+        ]
+       },
+       "deliverable": {
+        "en": "One recognition given."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d7s3",
+     "title": {
+      "en": "Prepare your first presentation"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "About 15 minutes",
+       "Choose the part that's harder for you: product or business",
+       "Use the standard company presentation",
+       "Rehearse with a timer",
+       "Present, then write down the feedback"
+      ]
+     },
+     "script": {
+      "en": "Now it's your turn to present. And yes, you can do this.\n\nYour first presentation should be about fifteen minutes. There are two parts you can present: the product and the concept, or the business. Here's the rule: choose the part that's harder for you. If you love the product but feel nervous about the business, present the business. That's how you grow.\n\nUse the standard company presentation from the file library. Don't build your own complicated version. In the next lessons we'll talk a lot about making it simple.\n\nRehearse with a timer. Out loud, not in your head. Record yourself on your phone once and watch it back. It feels uncomfortable, but it's the fastest way to improve.\n\nThen present it: to your sponsor, to your partner, to a small group of teammates on Zoom. Ask for honest feedback and write it down. What was clear? What was too long? Where did they lose attention?\n\nRemember the duplication model you'll learn at the end of this course: first you watch, then you do while someone watches, then you do it alone. Today you're moving into step two.\n\nYour task: prepare and rehearse a fifteen-minute presentation of the harder part, deliver it to at least one person, and write down the feedback."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Prepare a 15-minute presentation"
+       },
+       "minutes": 90,
+       "steps": {
+        "en": [
+         "Choose the harder part: product or business",
+         "Use the standard company deck",
+         "Rehearse out loud with a timer"
+        ]
+       },
+       "deliverable": {
+        "en": "Presentation rehearsed and timed at ~15 minutes."
+       }
+      },
+      {
+       "title": {
+        "en": "Present and collect feedback"
+       },
+       "minutes": 30,
+       "steps": {
+        "en": [
+         "Present to your sponsor or teammates",
+         "Ask what was clear and what was too long",
+         "Write the feedback down"
+        ]
+       },
+       "deliverable": {
+        "en": "Presentation delivered and feedback notes saved."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The simple presentation"
+   },
+   "goal": {
+    "en": "Build a short (15–20 min), story-driven presentation that any new partner can copy."
+   },
+   "steps": [
+    {
+     "id": "d8s1",
+     "title": {
+      "en": "Open with the person and with curiosity"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "Start with the person: their work, life, how they feel",
+       "Share your before and after",
+       "Ask how much time they have: 10 or 20 minutes",
+       "Let them ask an AI app the curiosity question",
+       "They discover the omega ratio themselves"
+      ]
+     },
+     "script": {
+      "en": "Let's build a presentation that works for ordinary people and that anyone in your team can copy.\n\nIt starts before the first slide. Start with the person. What do they do? How do they feel about their work, their health, their money? Then share your own before and after, briefly. That's rapport.\n\nAsk one practical question: 'How much time do you have?' If they have ten minutes, give the short version. If they have twenty, the full one. Reading the person is better than forcing one fixed format on everyone.\n\nNow a beautiful way to open the topic. Most deaths worldwide today come from chronic, non-communicable diseases, and yet hardly anyone talks about it. Instead of explaining, let the person discover something themselves. Ask them to open an AI app on their own phone and type this question: 'What is the most important nutritional ratio in the human body that drives many chronic illnesses, yet is almost never measured in routine check-ups?'\n\nIn most cases the answer will mention the balance between omega-6 and omega-3. Now they're curious, and you didn't have to convince them of anything. They found it themselves.\n\nFrom there, you move into the concept: you can measure this ratio with a simple test.\n\nYour task: try the question in an AI app yourself, check the answer, and use it in your next meeting."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Try the curiosity question"
+       },
+       "minutes": 15,
+       "steps": {
+        "en": [
+         "Type the question into ChatGPT, Claude or Google AI",
+         "Check the answer mentions the omega-6:omega-3 ratio",
+         "Use it in your next meeting"
+        ]
+       },
+       "deliverable": {
+        "en": "Question tested and used with at least one person."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d8s2",
+     "title": {
+      "en": "The concept in plain words"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "Know your numbers: target ratio 3:1 or lower",
+       "Seed oils in modern food push omega-6 up",
+       "Home test → independent lab → your own result",
+       "Oil + fibre: fatty acids and gut",
+       "120 days, then retest"
+      ]
+     },
+     "script": {
+      "en": "Here's the whole concept in plain words. Simple enough that a new partner can say it after hearing it a few times.\n\nKnow your numbers. Most people know their weight, maybe their blood pressure, but not their omega-6 to omega-3 balance. The recommended ratio is three to one or lower. Modern diets, with a lot of seed oils and processed food, push it much higher. According to Zinzino's test database, the large majority of people tested are out of balance.\n\nWhy does it matter? Your cells are surrounded by a membrane. When the balance is good, the membrane is flexible and nutrients get in and waste gets out more easily. Your gut matters too: it needs a variety of fibres to feed the good bacteria.\n\nThe test is done at home. A small finger prick, a few drops of blood on a card. It's sent anonymously, with a code, to an independent laboratory, and you get your own result, not a theory.\n\nThen the products. The oil is a blend of fish oil and olive oil, with polyphenols that protect it from oxidation, and it's one spoon a day instead of a handful of capsules. And a fibre product for the gut. You use them for a hundred and twenty days, then you test again and compare.\n\nThat's it. Notice what we don't do: we don't dive into technical terms and we never promise to cure anything. It's food, it's measurable, and the person sees their own numbers. Details go into the question time.\n\nYour task: practise saying this concept in two minutes, with your own result if you have one."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Say the concept in 2 minutes"
+       },
+       "minutes": 20,
+       "steps": {
+        "en": [
+         "Know your numbers → test → oil + fibre → 120 days → retest",
+         "Add your own result or story",
+         "Time it: 2 minutes"
+        ]
+       },
+       "deliverable": {
+        "en": "You can explain the concept in 2 minutes."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d8s3",
+     "title": {
+      "en": "Ten times simpler — and the business part"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "Simple enough for every partner to repeat",
+       "Your story first, your numbers second",
+       "Details and comp-plan charts → Q&A, not the first meeting",
+       "15–20 minutes, then 'Any questions?'",
+       "Simple decks create more presenters"
+      ]
+     },
+     "script": {
+      "en": "Here's one of the most valuable pieces of feedback in this whole programme: once you've made your presentation simple, make it ten times simpler.\n\nMany presenters are very professional, but they show too much: technical terms, every number, ranks, money, team charts. For an ordinary person that sounds like a lot of pressure, and they want to leave. People join because of a story they relate to, not because of a table.\n\nSo for the business part in a first meeting: show the overall potential. The world is moving from reacting to illness towards prevention. Most people trade time for money. This model lets you build income that repeats, from customers who keep using the product and from a team that grows. That's enough. Detailed compensation slides are for people who are already interested, in a second meeting.\n\nYour structure: your story, the concept, the test, the oil, the gut, a clear call to action, and then: 'Do you have any questions?' Fifteen to twenty minutes.\n\nWhy does this matter so much? Duplication. When a presentation is complex, only two or three people in a team ever present. When it's simple, every new partner thinks, 'I can do this too.' And that's how a team grows without you being in every meeting.\n\nYour tasks: simplify your presentation to fifteen to twenty minutes with your story at the start, and send a short, simple presentation video to a new partner they can learn from."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Simplify your presentation"
+       },
+       "minutes": 90,
+       "steps": {
+        "en": [
+         "Your story at the start",
+         "Keep: concept, test, oil, gut, call to action",
+         "Move details and comp charts to Q&A",
+         "Time it: 15–20 minutes"
+        ]
+       },
+       "deliverable": {
+        "en": "A simplified presentation delivered in 15–20 minutes."
+       }
+      },
+      {
+       "title": {
+        "en": "Give a new partner a model to copy"
+       },
+       "minutes": 30,
+       "steps": {
+        "en": [
+         "Choose or record a short, simple presentation",
+         "Send it to a new partner to watch several times"
+        ]
+       },
+       "deliverable": {
+        "en": "A simple model presentation sent to at least one partner."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Stories, the two paths and health questions"
+   },
+   "goal": {
+    "en": "Tell short real stories, offer the customer or partner path, and answer health questions safely without cure claims."
+   },
+   "steps": [
+    {
+     "id": "d9s1",
+     "title": {
+      "en": "Stories win hearts"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "Have 2–3 stories ready for every meeting",
+       "Before → the test → what changed",
+       "Customer stories only with their consent",
+       "No cure claims — ever",
+       "Patient follow-up is a story too"
+      ]
+     },
+     "script": {
+      "en": "The most important part of a presentation isn't a slide. It's a good story.\n\nHave two or three stories ready for every meeting. Your own: how you found the product and why you joined. And one or two from customers or partners, always with their permission. Each story follows the same simple line: the situation before, the test, and what changed.\n\nKeep each story under three minutes. And be careful with words. We never say a product cured a disease. We say: 'My ratio was very high, I followed the protocol for a hundred and twenty days, and when I retested, the numbers had improved a lot. And I feel more energy.' Real, measurable, honest.\n\nHere's another kind of story worth telling. Many leaders in this business only joined after someone followed up with them patiently for a long time, every few months, sometimes for years. Never pushy, just a friendly, 'How are you? What's new?' until the timing was right. That tells your prospects something important: you're in it for the relationship, not a quick sale.\n\nWhich leads to a task. Make a list of everyone who said no or not now. Note when you last spoke. And schedule the next contact three months later. When you reach out, show interest in them first. Don't pitch straight away.\n\nYour tasks: write and time two stories, and build your three-month follow-up list."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Prepare 2–3 stories"
+       },
+       "minutes": 45,
+       "steps": {
+        "en": [
+         "Write your own story (before, test, change)",
+         "Write 1–2 customer stories with consent",
+         "Tell each one out loud, under 3 minutes"
+        ]
+       },
+       "deliverable": {
+        "en": "At least two stories, each told in under 3 minutes."
+       }
+      },
+      {
+       "title": {
+        "en": "Build a 3-month follow-up list"
+       },
+       "minutes": 30,
+       "steps": {
+        "en": [
+         "List everyone who said no or not now",
+         "Note the last contact date",
+         "Schedule the next contact in 3 months"
+        ]
+       },
+       "deliverable": {
+        "en": "At least 10 people with next contacts in your calendar."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d9s2",
+     "title": {
+      "en": "'I already take fish oil' and the two paths"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "Don't argue — offer a test",
+       "The test shows whether their current product works",
+       "Path 1: customer — test, 120 days, retest",
+       "Path 2: partner — your sponsor explains the details",
+       "Core message: know your numbers, don't guess"
+      ]
+     },
+     "script": {
+      "en": "Two things in this video: the most common product objection, and how to close a presentation.\n\nThe objection: 'I already take fish oil.' Great! Don't argue and don't criticise their product. Just say: 'That's great that you care about it. Would you like to see whether it's working? Let's test it.' The test answers the question for you. If their balance is already good, wonderful. If not, they'll want to know why.\n\nNow, the end of the presentation. Always finish with two clear paths.\n\nPath one: become a customer. Take the test, follow the routine for a hundred and twenty days, test again and see your own change. Mention that there's a money-back guarantee; check the current terms with your sponsor so you explain it correctly. And customers who recommend others can even get their products free through the referral programme.\n\nPath two: become a partner. Build an income by sharing what you already use. Keep it short and simple, and let your sponsor or the person who invited them explain the details in the next meeting.\n\nAnd close with one sentence that sums it all up: 'Know your numbers. Don't guess.'\n\nYour task: practise both: the fish-oil answer and the two-path close. Say them out loud until they feel natural."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Practise the fish-oil answer"
+       },
+       "minutes": 10,
+       "steps": {
+        "en": [
+         "Learn: 'Would you like to see whether it's working? Let's test it.'",
+         "Role-play it once with a partner"
+        ]
+       },
+       "deliverable": {
+        "en": "Answer practised in a role-play."
+       }
+      },
+      {
+       "title": {
+        "en": "Practise the two-path close"
+       },
+       "minutes": 15,
+       "steps": {
+        "en": [
+         "Customer path: test, 120 days, retest",
+         "Partner path: short, sponsor explains details",
+         "End with 'Know your numbers, don't guess'"
+        ]
+       },
+       "deliverable": {
+        "en": "You can deliver the close from memory."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d9s3",
+     "title": {
+      "en": "Health questions: 'It's food, not medicine'"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "'I'm not a doctor. This is food, not medicine.'",
+       "Doctor hasn't forbidden fish? The oil can be used",
+       "Fruit, vegetables and seeds allowed? So is the fibre",
+       "Fibre: start with half a scoop, drink water",
+       "Prevention: meet healthy people before they get ill"
+      ]
+     },
+     "script": {
+      "en": "Sooner or later someone will ask: 'My mother has a serious illness. Can she use this?' How you answer matters a lot, for that person and for you, because health claims can bring serious legal trouble.\n\nLearn this line: 'I'm not a doctor. This is food, not medicine.' Say it clearly and calmly.\n\nThen a simple rule. 'Please check with your doctor. If the doctor hasn't forbidden fish, the oil can be used, because it's essentially fish and olive oil. And the fibre is made from seeds and plant fibres, so if fruit, vegetables and seeds are allowed, the fibre can be used too.' One practical tip: start the fibre with half or even a quarter of a scoop to avoid bloating, increase slowly, and drink enough water through the day.\n\nNever say a product treats, cures or prevents a disease. Present it as food and a complement to a healthy lifestyle, never as a replacement for medication.\n\nAnd remember where the biggest value is: prevention. Our main audience is not people who are already seriously ill. It's healthy people who want to stay healthy, and young families who want the best for their children. Meet them before they get ill.\n\nLast thing: be active every day. One contact, one call, one page of a book, one minute of exercise. People follow those who visibly live what they talk about.\n\nYour tasks: learn the health answer by heart and role-play it once. And start a seven-day log of your daily minimum."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Learn the health answer"
+       },
+       "minutes": 20,
+       "steps": {
+        "en": [
+         "'I'm not a doctor. This is food, not medicine.'",
+         "The fish / seeds rule + half-scoop tip",
+         "Role-play it once"
+        ]
+       },
+       "deliverable": {
+        "en": "Answer known by heart and practised once."
+       }
+      },
+      {
+       "title": {
+        "en": "Start a daily-minimum log"
+       },
+       "minutes": 10,
+       "steps": {
+        "en": [
+         "Each day: one contact or call, one page, one minute of exercise",
+         "Log it every evening for 7 days"
+        ]
+       },
+       "deliverable": {
+        "en": "A 7-day log started."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Follow-up, objections and duplication"
+   },
+   "goal": {
+    "en": "Get clear yes or no answers, run a follow-up system, handle objections, onboard partners for 90 days and teach them to teach."
+   },
+   "steps": [
+    {
+     "id": "d10s1",
+     "title": {
+      "en": "Follow-up: get a clear yes or no"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "The goal of follow-up: a clear yes or no",
+       "'I need to think' → book the next talk, ask what about",
+       "Give permission to say no",
+       "After a no: ask 'why?' with curiosity",
+       "Final no → follow up in 3 months"
+      ]
+     },
+     "script": {
+      "en": "Welcome to the last day. And we finish with the activity that makes all the others pay off: follow-up.\n\nWithout follow-up, contacting, inviting and presenting are almost pointless. The goal of follow-up is simple: a clear yes or a clear no. 'Maybe' is not an answer.\n\nWhen someone says 'I need to think about it,' that's fine. But agree on the next conversation right away, and ask: 'What exactly would you like to think about?' Often you can answer it on the spot.\n\nIf someone keeps postponing, again and again, give them permission to say no. Say: 'From our conversations, it seems hard for you to tell me no. You can say it freely, nothing bad will happen, and we'll stay friends.' You'll be surprised how often that releases a real answer, sometimes a yes.\n\nIf it's a no, thank them, and ask with genuine curiosity: 'Can I ask why?' Remind them what they told you earlier about their needs, and work through their concerns. If the no stands, respect it, and schedule a follow-up in three months. A lot changes in three months.\n\nTo never forget anyone, use your calendar. Log every business meeting with a code word, for example 'Zinzino', and the person's name. After a meeting, create a follow-up event on the right date. Once a week, search for 'follow-up' and you'll see your whole list.\n\nYour tasks: set up your follow-up system in your calendar, and use the permission-to-say-no technique with three people who have been postponing."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Set up your follow-up calendar"
+       },
+       "minutes": 45,
+       "steps": {
+        "en": [
+         "Choose one code word for all business meetings",
+         "Log meetings as 'Meet – name – code word'",
+         "Create follow-up events, incl. 3 months for every no"
+        ]
+       },
+       "deliverable": {
+        "en": "At least 10 calendar events with your code word and follow-ups."
+       }
+      },
+      {
+       "title": {
+        "en": "Permission to say no"
+       },
+       "minutes": 60,
+       "steps": {
+        "en": [
+         "Pick 3 people who keep postponing",
+         "Give them permission to say no",
+         "Get a clear answer; schedule 3 months for every no"
+        ]
+       },
+       "deliverable": {
+        "en": "Clear answers from at least 3 people."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d10s2",
+     "title": {
+      "en": "Objections and 90-day onboarding"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "More meetings = more objections — normal",
+       "1) Write it down and come back · 2) Call a colleague on speaker",
+       "3) Bring your sponsor · 4) Learn from your mentor",
+       "Onboard new partners and customers for 90 days",
+       "Four stages: enthusiasm, doubt, decision, goals"
+      ]
+     },
+     "script": {
+      "en": "The more people you meet, the more objections you'll hear. That's not a problem. It's proof you're working.\n\nWhen you don't know the answer, you have four options. One: be honest. 'Good question, I'm fairly new. Let me write it down and come back to you.' And then really come back. Two: call an experienced colleague and put them on speaker. Three: bring your sponsor to the next meeting. And four, the long road: ask your mentor every time until you know the answers yourself.\n\nBuild your own objection list. Write down the ten objections you hear most: the price, the business model, 'I can buy omega-3 at the pharmacy,' and so on. Write a short answer next to each. Over time this becomes one of your most valuable documents.\n\nNow onboarding. When someone says yes, as a customer or as a partner, your job is to support them for ninety days. Register them, explain how to store and use the product, help with the test, check in regularly. For partners who won't join intensive training, a simple step-by-step guide with videos, like this course, is perfect.\n\nRemember the four stages: enthusiasm, doubt, decision, goals. Your new partner will go through all four. When they hit doubt, you're there. And when they finally write down their own goals, step aside a little and let them fly.\n\nYour tasks: write your list of ten objections with answers, and rate yourself from one to ten on the four activities. Then spend the next two weeks training your weakest one."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Your top 10 objections"
+       },
+       "minutes": 60,
+       "steps": {
+        "en": [
+         "Write the 10 objections you hear most",
+         "Write a short answer next to each",
+         "Save an experienced colleague's number for backup"
+        ]
+       },
+       "deliverable": {
+        "en": "A document with 10 objections and answers."
+       }
+      },
+      {
+       "title": {
+        "en": "Train your weakest activity"
+       },
+       "minutes": 30,
+       "steps": {
+        "en": [
+         "Rate yourself 1–10: contacting, inviting, presenting, following up",
+         "Pick the lowest",
+         "Do lots of it daily for 14 days"
+        ]
+       },
+       "deliverable": {
+        "en": "A written rating and a 14-day plan for your weakest activity."
+       }
+      }
+     ]
+    },
+    {
+     "id": "d10s3",
+     "title": {
+      "en": "Duplication — and what's next"
+     },
+     "video": {},
+     "slides": {
+      "en": [
+       "I do, you watch",
+       "You do, I watch",
+       "You do it alone",
+       "Customer path or partner path? Ask about needs and goals",
+       "Last days of the month: shift gears",
+       "Next step: talk to your sponsor"
+      ]
+     },
+     "script": {
+      "en": "This is the last video. Let's finish with how you teach everything you've learned, because that's where your business really grows.\n\nThe duplication model has three steps. Step one: I do, you watch. You present, your new partner listens and watches. Step two: you do, I watch. Your partner presents, you sit next to them and give feedback afterwards. Step three: you do it alone. If they still talk too much or don't really understand what they're saying, go back and watch together again, five, ten, twenty times. That's how leaders teach leaders, who teach leaders.\n\nHow do you know whether to offer someone the customer path or the partner path? Ask about their needs and goals. If they want income or a job, explore the partnership. If they're happy with their work but mention health, offer the customer path. And never underestimate a happy customer. Their story can later turn into a business all by itself.\n\nOne last practical tip: the last days of the month. Never write a month off early. The final two days can bring a big part of the month's volume. Call, talk, help people get started. Aim higher than seems possible, and ask your sponsor for help.\n\nYou've done ten days of real work. Congratulations. Now it's time for the most important step: book a call with your sponsor. Share your numbers, your takeaways and your ninety-day goals, and plan your next month together.\n\nThank you for doing the work. I'm proud of you. Let's go."
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Teach one thing with 'I do, you watch'"
+       },
+       "minutes": 30,
+       "steps": {
+        "en": [
+         "Pick one skill (a presentation, a first message)",
+         "Show it to a newer partner",
+         "Let them do it while you watch"
+        ]
+       },
+       "deliverable": {
+        "en": "One skill taught using the 3-step model."
+       }
+      },
+      {
+       "title": {
+        "en": "Book your call with your sponsor"
+       },
+       "minutes": 15,
+       "steps": {
+        "en": [
+         "Prepare your numbers and top takeaways",
+         "Write your 90-day goals",
+         "Book the call"
+        ]
+       },
+       "deliverable": {
+        "en": "A call with your sponsor booked and your 90-day goals written."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
