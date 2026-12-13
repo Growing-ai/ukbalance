@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UK Balance — Zinzino Opportunity in the UK</title>
+<meta name="description" content="Build a business around test-based health with Zinzino in the UK. Watch 4 short videos and see if it is right for you.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* Zinzino standard palette (zinzino.com): vibrant + deep, seaweed/energy accents */
+    --green:#440099; --green-2:#702276; --deep-purple:#340456; --gold:#fddd00; --brazil:#009a44;
+    --ink:#242829; --muted:#54585b; --bg:#ffffff; --card:#ffffff; --line:#ece9f2; --tint:#f6f4f9; --radius:20px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  header.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+  .logo{font-weight:800;letter-spacing:-.02em;font-size:1.15rem;text-decoration:none;white-space:nowrap}
+  .logo span{color:var(--green-2)}
+  .logo i{font-style:normal;display:inline-block;width:10px;height:10px;border-radius:50%;background:#e52b2a;box-shadow:6px 0 0 #440099;margin-left:4px;margin-right:6px}
+  nav{display:flex;align-items:center}
+  nav a{text-decoration:none;color:var(--muted);margin-left:22px;font-size:.95rem}
+  nav a:hover{color:var(--ink)}
+  .lang{display:none;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-left:18px}
+  .lang button{border:0;background:transparent;font:inherit;font-size:.8rem;font-weight:700;padding:6px 11px;cursor:pointer;color:var(--muted)}
+  .lang button[aria-pressed="true"]{background:var(--green);color:#fff}
+  @media (max-width:720px){nav a:not(.btn){display:none} nav .btn{display:none}}
+
+  .btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 22px;transition:transform .15s}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-gold{background:#fff;color:var(--green)}
+  .cta .btn-gold{background:var(--brazil);color:#fff}
+  .btn-ghost{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+  .btn-green{background:var(--green);color:#fff}
+  nav .btn{padding:8px 16px;font-size:.9rem;margin-left:22px;color:#fff}
+
+  .hero{background:radial-gradient(900px 500px at 90% -10%,#8859c5 0%,transparent 60%),linear-gradient(135deg,var(--green) 0%,var(--deep-purple) 100%);color:#fff;padding:88px 0 96px}
+  .eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+  .hero h1{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1.08;letter-spacing:-.03em;margin:0 0 18px;max-width:15ch}
+  .hero p{font-size:1.15rem;max-width:56ch;color:rgba(255,255,255,.85);margin:0 0 30px}
+  .hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+
+  section{padding:80px 0}
+  h2{font-size:clamp(1.6rem,3.4vw,2.3rem);letter-spacing:-.02em;line-height:1.15;margin:0 0 12px}
+  .lead{color:var(--muted);max-width:60ch;margin:0 0 40px;font-size:1.05rem}
+
+  .why{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+  .why div{background:var(--tint);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .why b{display:block;font-size:1.05rem;margin-bottom:6px}
+  .why p{margin:0;color:var(--muted);font-size:.97rem}
+
+  #videos{background:var(--tint)}
+  .videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+  .vcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .player{position:relative;aspect-ratio:16/9;background:#1a0b2e;cursor:pointer;display:flex;align-items:center;justify-content:center}
+  .player img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85}
+  .player .play{position:relative;width:68px;height:68px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+  .player .play::after{content:"";border-left:20px solid var(--green);border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
+  .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .player .dur{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.7);color:#fff;font-size:.78rem;font-weight:700;padding:3px 8px;border-radius:6px}
+  .player.soon{cursor:default;color:rgba(255,255,255,.6);font-size:.95rem}
+  .vbody{padding:18px 20px 22px}
+  .vnum{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green-2)}
+  .vbody h3{margin:4px 0 6px;font-size:1.15rem}
+  .vbody p{margin:0;color:var(--muted);font-size:.95rem}
+
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;counter-reset:s}
+  .steps div{padding:24px;border-left:3px solid var(--brazil);background:var(--tint);border-radius:0 var(--radius) var(--radius) 0}
+  .steps div::before{counter-increment:s;content:"0" counter(s);font-weight:800;color:var(--green-2);font-size:1.4rem;display:block;margin-bottom:6px}
+  .steps p{margin:0;color:var(--muted)}
+
+  details{background:var(--tint);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:700;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";float:right;color:var(--green-2);font-weight:800}
+  details[open] summary::after{content:"–"}
+  details p{margin:10px 0 0;color:var(--muted)}
+
+  .cta{background:linear-gradient(135deg,var(--green) 0%,var(--deep-purple) 100%);color:#fff;text-align:center;border-radius:24px;padding:56px 24px}
+  .cta p{color:rgba(255,255,255,.85);max-width:52ch;margin:0 auto 26px}
+
+  footer{padding:36px 0 48px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+  footer p{margin:4px 0}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#"><b class="brand-a">UK</b> <span class="brand-b">Balance</span><i></i></a>
+    <nav>
+      <a href="#por-que" data-t="nav_why"></a>
+      <a href="#videos" data-t="nav_videos"></a>
+      <a href="#faq" data-t="nav_faq"></a>
+      <a class="btn btn-green" href="#contato" data-t="nav_cta"></a>
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="pt" title="Português (Brasil)">BR</button>
+        <button type="button" data-lang="en" title="English">EN</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow" data-t="eyebrow"></span>
+    <h1 data-t="h1"></h1>
+    <p data-t="hero_p"></p>
+    <div class="ctas">
+      <a class="btn btn-gold" href="#videos" data-t="hero_btn1"></a>
+      <a class="btn btn-ghost" href="#contato" data-t="hero_btn2"></a>
+    </div>
+  </div>
+</section>
+
+<section id="por-que">
+  <div class="wrap">
+    <h2 data-t="why_h"></h2>
+    <p class="lead" data-t="why_lead"></p>
+    <div class="why">
+      <div><b data-t="why1_t"></b><p data-t="why1_p"></p></div>
+      <div><b data-t="why2_t"></b><p data-t="why2_p"></p></div>
+      <div><b data-t="why3_t"></b><p data-t="why3_p"></p></div>
+      <div><b data-t="why4_t"></b><p data-t="why4_p"></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="videos">
+  <div class="wrap">
+    <h2 data-t="vid_h"></h2>
+    <p class="lead" data-t="vid_lead"></p>
+    <div class="videos" id="videoGrid"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 data-t="steps_h"></h2>
+    <p class="lead" data-t="steps_lead"></p>
+    <div class="steps">
+      <div><p data-t="step1"></p></div>
+      <div><p data-t="step2"></p></div>
+      <div><p data-t="step3"></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap" style="max-width:780px">
+    <h2 data-t="faq_h"></h2>
+    <p class="lead" data-t="faq_lead"></p>
+    <details><summary data-t="q0"></summary><p data-t="a0"></p></details>
+    <details><summary data-t="q1"></summary><p data-t="a1"></p></details>
+    <details><summary data-t="q2"></summary><p data-t="a2"></p></details>
+    <details><summary data-t="q3"></summary><p data-t="a3"></p></details>
+    <details><summary data-t="q4"></summary><p data-t="a4"></p></details>
+  </div>
+</section>
+
+<section id="contato" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta">
+      <h2 data-t="cta_h"></h2>
+      <p data-t="cta_p"></p>
+      <a class="btn btn-gold" id="waLink" href="#" target="_blank" rel="noopener" data-t="cta_btn"></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b class="brand-full"></b> — <span data-t="foot1"></span></p>
+    <p data-t="foot2"></p>
+  </div>
+</footer>
+
+<script>
+  // ================= CONFIGURAÇÃO / CONFIG =================
+  // Nome da marca (troque aqui para "Opportunity", etc.)
+  const BRAND = { a: "UK", b: "Balance" };  // ukbalance.co.uk
+
+  // Vídeos: "zp" = ID do vídeo no Zinzino Play (toca dentro do site, idioma segue a página).
+  //         ou "url" = link do YouTube.
+  const IMG = "https://zinzino.image-service.eu-north-1-prod.vmnd.tv/api/v2/img/";
+  const VIDEOS = [
+    { zp: 1731, img: IMG+"6adb23b6e4b004edf6605df2-1792746428112", min: 2,
+      pt: ["Comece algo seu", "A oportunidade em 2 minutos: por que tantas pessoas estão construindo um negócio com a Zinzino."],
+      en: ["Start something of your own", "The opportunity in 2 minutes: why so many people are building a business with Zinzino."] },
+    { zp: 1499, img: IMG+"69ae89e4e4b02cef2ebbd61e-1773046245717", min: 2,
+      pt: ["Conheça o Balance Concept", "O conceito principal da Zinzino: testar, equilibrar e testar de novo."],
+      en: ["Meet Balance Concept", "Zinzino's core concept: test, balance and test again."] },
+    { zp: 297, img: IMG+"67459b50e4b0278d1662ff2e-1740069167084", min: 2,
+      pt: ["O Balance Concept explicado", "Ômega-3 e ômega-6: por que o equilíbrio importa e como o teste mostra o resultado."],
+      en: ["Balance Concept explained", "Omega-3 and omega-6: why the balance matters and how the test shows the result."] },
+    { zp: 267, img: IMG+"6744d166e4b08c64097c6460-1732563303376", min: 40,
+      pt: ["O plano de compensação", "Como você ganha: clientes, equipe e bônus — explicado em detalhe."],
+      en: ["The compensation plan", "How you earn: customers, team and bonuses — explained in detail."] }
+  ];
+
+  const WHATSAPP = "447764235201"; // ex.: "5511999999999" (somente números, com DDI)
+  // =========================================================
+
+  const T = {
+    pt: {
+      title: "Oportunidade Zinzino no Brasil",
+      desc: "A Zinzino está chegando ao Brasil (previsão: 2027). Assista a 4 vídeos e prepare-se antes da abertura.",
+      nav_why: "Por que agora", nav_videos: "Vídeos", nav_faq: "Perguntas", nav_cta: "Fale comigo",
+      eyebrow: "Pré-lançamento · Previsão 2027",
+      h1: "A Zinzino está chegando ao Brasil. Prepare-se antes da abertura.",
+      hero_p: "A abertura está prevista para o 2º–3º trimestre de 2027. Saúde baseada em testes, produtos com assinatura e um plano de compensação internacional. Assista a 4 vídeos e esteja pronto desde o primeiro dia.",
+      hero_btn1: "Assistir aos vídeos", hero_btn2: "Quero conversar",
+      why_h: "Por que agora?",
+      why_lead: "Mercados novos abrem uma vez só. Quem se prepara antes da abertura começa a construir a base no primeiro dia.",
+      why1_t: "Antes da abertura", why1_p: "A abertura no Brasil está prevista para o 2º–3º trimestre de 2027. Quem se prepara agora começa entre os primeiros.",
+      why2_t: "Produto que se prova", why2_p: "O BalanceTest mede o equilíbrio de ômega-6 e ômega-3 no sangue. O cliente vê o antes e o depois.",
+      why3_t: "Renda recorrente", why3_p: "Os produtos funcionam por assinatura, então o trabalho de hoje pode gerar resultado nos próximos meses.",
+      why4_t: "Negócio internacional", why4_p: "Uma empresa europeia presente em dezenas de países, com equipe e suporte que já funcionam.",
+      vid_h: "Entenda em 4 vídeos",
+      vid_lead: "Assista na ordem. Cada vídeo responde a uma pergunta — no final você saberá se esta oportunidade é para você.",
+      vid_num: "Vídeo", vid_soon: "Vídeo em breve", vid_play: "Reproduzir",
+      steps_h: "Como começar", steps_lead: "Simples e sem pressão.",
+      step1: "Assista aos 4 vídeos acima, no seu ritmo.",
+      step2: "Converse comigo por WhatsApp ou videochamada e tire todas as dúvidas.",
+      step3: "Garanta seu lugar na equipe e receba um plano claro para estar pronto quando o Brasil abrir.",
+      faq_h: "Perguntas frequentes", faq_lead: "As dúvidas mais comuns de quem está conhecendo a oportunidade.",
+      q0: "Quando a Zinzino abre no Brasil?", a0: "A previsão é o 2º ou 3º trimestre de 2027. A data oficial será confirmada pela empresa — eu aviso você assim que for anunciada.",
+      q1: "Preciso ter experiência com vendas?", a1: "Não. Você recebe treinamento, materiais em português e acompanhamento da equipe desde o primeiro dia.",
+      q2: "Quanto custa para começar?", a2: "Existem diferentes pacotes de entrada. Explico cada opção na nossa conversa para você escolher a que faz sentido.",
+      q3: "Posso fazer isso em meio período?", a3: "Sim. A maioria das pessoas começa ao lado do trabalho atual e decide o ritmo conforme os resultados.",
+      q4: "Os ganhos são garantidos?", a4: "Não. Os resultados dependem do seu trabalho e dedicação. O plano de compensação está explicado no vídeo 4.",
+      cta_h: "Vamos conversar?", cta_p: "Quer estar entre os primeiros quando o Brasil abrir? Me chame no WhatsApp — respondo pessoalmente.",
+      cta_btn: "Falar no WhatsApp",
+      wa_text: "Olá! Assisti aos vídeos e quero saber mais sobre a abertura da Zinzino no Brasil.",
+      foot1: "Distribuidor Independente Zinzino.",
+      foot2: "Este não é um site oficial da Zinzino. Resultados individuais variam e não há garantia de ganhos."
+    },
+    en: {
+      title: "Zinzino Opportunity in the UK",
+      desc: "Build a business around test-based health with Zinzino in the UK. Watch 4 short videos and see if it is right for you.",
+      nav_why: "Why Zinzino", nav_videos: "Videos", nav_faq: "FAQ", nav_cta: "Talk to me",
+      eyebrow: "Zinzino · United Kingdom",
+      h1: "Build a business around test-based health.",
+      hero_p: "Zinzino is already up and running in the UK. Test-based nutrition, subscription products and an international compensation plan. Watch 4 videos and see if it's right for you.",
+      hero_btn1: "Watch the videos", hero_btn2: "Let's talk",
+      why_h: "Why Zinzino?",
+      why_lead: "A concept people can measure, products customers keep ordering, and a business you can run from anywhere in the UK.",
+      why1_t: "Established in the UK", why1_p: "Customers, partners and support are already in place in the UK — you can start straight away.",
+      why2_t: "A product that proves itself", why2_p: "The BalanceTest measures your omega-6 to omega-3 balance in the blood. Customers see the before and after.",
+      why3_t: "Recurring income", why3_p: "Products run on subscription, so the work you do today can keep paying in the months ahead.",
+      why4_t: "Work from anywhere", why4_p: "Build your team in the UK and beyond — Zinzino operates in dozens of countries.",
+      vid_h: "Understand it in 4 videos",
+      vid_lead: "Watch them in order. Each video answers one question — by the end you'll know if this opportunity is for you.",
+      vid_num: "Video", vid_soon: "Video coming soon", vid_play: "Play",
+      steps_h: "How to get started", steps_lead: "Simple and no pressure.",
+      step1: "Watch the 4 videos above, at your own pace.",
+      step2: "Talk to me on WhatsApp or a video call and ask all your questions.",
+      step3: "Sign up and get a clear plan for your first 90 days.",
+      faq_h: "Frequently asked questions", faq_lead: "The most common questions from people discovering the opportunity.",
+      q0: "Is Zinzino available in the UK?", a0: "Yes. You can order the test and products, and build a business in the UK today.",
+      q1: "Do I need sales experience?", a1: "No. You get training, materials and support from the team from day one.",
+      q2: "How much does it cost to start?", a2: "There are different starter packages. I'll walk you through each option so you can pick what makes sense.",
+      q3: "Can I do this part-time?", a3: "Yes. Most people start alongside their current job and set their own pace based on results.",
+      q4: "Are earnings guaranteed?", a4: "No. Results depend on your own work and dedication. The compensation plan is explained in video 4.",
+      cta_h: "Shall we talk?", cta_p: "Watched the videos and want to know more? Message me on WhatsApp — I reply personally.",
+      cta_btn: "Message me on WhatsApp",
+      wa_text: "Hi! I watched the videos on UK Balance and want to know more about the Zinzino opportunity.",
+      foot1: "Independent Zinzino Distributor.",
+      foot2: "This is not an official Zinzino website. Individual results vary and earnings are not guaranteed."
+    }
+  };
+
+  function ytId(u){
+    const m = (u||"").match(/(?:youtu\.be\/|v=|embed\/|shorts\/|live\/)([\w-]{11})/);
+    return m ? m[1] : null;
+  }
+
+  function renderVideos(lang){
+    const t = T[lang], grid = document.getElementById("videoGrid");
+    grid.innerHTML = "";
+    VIDEOS.forEach((v,i)=>{
+      const yt = ytId(v.url);
+      const src = v.zp ? `https://www.zinzinoplay.com/${lang}/watch/${v.zp}`
+                : yt ? `https://www.youtube-nocookie.com/embed/${yt}?autoplay=1&rel=0&hl=${lang}` : null;
+      const img = v.img || (yt ? `https://i.ytimg.com/vi/${yt}/hqdefault.jpg` : "");
+      const [title, text] = v[lang];
+      const card = document.createElement("article");
+      card.className = "vcard";
+      card.innerHTML = `
+        <div class="player ${src ? "" : "soon"}">
+          ${src ? `${img ? `<img src="${img}" alt="" loading="lazy">` : ""}<span class="play" role="button" aria-label="${t.vid_play}"></span>${v.min ? `<span class="dur">${v.min} min</span>` : ""}` : t.vid_soon}
+        </div>
+        <div class="vbody"><div class="vnum">${t.vid_num} ${i+1}</div><h3></h3><p></p></div>`;
+      card.querySelector("h3").textContent = title;
+      card.querySelector("p").textContent = text;
+      if(src){
+        const p = card.querySelector(".player");
+        p.addEventListener("click",()=>{
+          p.innerHTML = `<iframe src="${src}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+          p.querySelector("iframe").title = title;
+        },{once:true});
+      }
+      grid.appendChild(card);
+    });
+  }
+
+  function setLang(lang){
+    if(lang === "br" || lang === "pt-br") lang = "pt";
+    if(!T[lang]) lang = "pt";
+    const t = T[lang];
+    document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+    document.querySelectorAll("[data-t]").forEach(el=>{ el.textContent = t[el.dataset.t]; });
+    const brandFull = `${BRAND.a} ${BRAND.b}`;
+    document.querySelector(".brand-a").textContent = BRAND.a;
+    document.querySelector(".brand-b").textContent = BRAND.b;
+    document.querySelector(".brand-full").textContent = brandFull;
+    document.title = `${brandFull} — ${t.title}`;
+    document.querySelector('meta[name="description"]').content = t.desc;
+    document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.lang === lang));
+    const wa = document.getElementById("waLink");
+    wa.href = WHATSAPP ? `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t.wa_text)}` : "#contato";
+    renderVideos(lang);
+    try{ localStorage.setItem("lang", lang); }catch(e){}
+  }
+
+  document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{
+    setLang(b.dataset.lang);
+    const u = new URL(location.href); u.searchParams.set("lang", b.dataset.lang === "pt" ? "br" : b.dataset.lang); history.replaceState(null,"",u);
+  }));
+
+  // Ordem: ?lang=en no link → escolha salva → português
+  let saved = null; try{ saved = localStorage.getItem("lang"); }catch(e){}
+  setLang("en");
+</script>
+</body>
+</html>
