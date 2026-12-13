@@ -27,7 +27,7 @@
   nav{display:flex;align-items:center}
   nav a{text-decoration:none;color:var(--muted);margin-left:22px;font-size:.95rem}
   nav a:hover{color:var(--ink)}
-  .lang{display:none;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-left:18px}
+  .lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-left:18px}
   .lang button{border:0;background:transparent;font:inherit;font-size:.8rem;font-weight:700;padding:6px 11px;cursor:pointer;color:var(--muted)}
   .lang button[aria-pressed="true"]{background:var(--green);color:#fff}
   @media (max-width:720px){nav a:not(.btn){display:none} nav .btn{display:none}}
@@ -100,8 +100,8 @@
       <a href="#faq" data-t="nav_faq"></a>
       <a class="btn btn-green" href="#contato" data-t="nav_cta"></a>
       <div class="lang" role="group" aria-label="Idioma / Language">
-        <button type="button" data-lang="pt" title="Português (Brasil)">BR</button>
         <button type="button" data-lang="en" title="English">EN</button>
+        <button type="button" data-lang="pl" title="Polski">PL</button>
       </div>
     </nav>
   </div>
@@ -192,54 +192,58 @@
   const VIDEOS = [
     { zp: 1731, img: IMG+"6adb23b6e4b004edf6605df2-1792746428112", min: 2,
       pt: ["Comece algo seu", "A oportunidade em 2 minutos: por que tantas pessoas estão construindo um negócio com a Zinzino."],
-      en: ["Start something of your own", "The opportunity in 2 minutes: why so many people are building a business with Zinzino."] },
+      en: ["Start something of your own", "The opportunity in 2 minutes: why so many people are building a business with Zinzino."],
+      pl: ["Zacznij coś swojego", "Możliwość w 2 minuty: dlaczego tak wiele osób buduje biznes z Zinzino."] },
     { zp: 1499, img: IMG+"69ae89e4e4b02cef2ebbd61e-1773046245717", min: 2,
       pt: ["Conheça o Balance Concept", "O conceito principal da Zinzino: testar, equilibrar e testar de novo."],
-      en: ["Meet Balance Concept", "Zinzino's core concept: test, balance and test again."] },
+      en: ["Meet Balance Concept", "Zinzino's core concept: test, balance and test again."],
+      pl: ["Poznaj Balance Concept", "Główna idea Zinzino: zbadaj, zrównoważ i zbadaj ponownie."] },
     { zp: 297, img: IMG+"67459b50e4b0278d1662ff2e-1740069167084", min: 2,
       pt: ["O Balance Concept explicado", "Ômega-3 e ômega-6: por que o equilíbrio importa e como o teste mostra o resultado."],
-      en: ["Balance Concept explained", "Omega-3 and omega-6: why the balance matters and how the test shows the result."] },
+      en: ["Balance Concept explained", "Omega-3 and omega-6: why the balance matters and how the test shows the result."],
+      pl: ["Balance Concept wyjaśniony", "Omega-3 i omega-6: dlaczego równowaga ma znaczenie i jak test pokazuje wynik."] },
     { zp: 267, img: IMG+"6744d166e4b08c64097c6460-1732563303376", min: 40,
       pt: ["O plano de compensação", "Como você ganha: clientes, equipe e bônus — explicado em detalhe."],
-      en: ["The compensation plan", "How you earn: customers, team and bonuses — explained in detail."] }
+      en: ["The compensation plan", "How you earn: customers, team and bonuses — explained in detail."],
+      pl: ["Plan wynagrodzeń", "Jak zarabiasz: klienci, zespół i bonusy — szczegółowo wyjaśnione."] }
   ];
 
   const WHATSAPP = "447764235201"; // ex.: "5511999999999" (somente números, com DDI)
   // =========================================================
 
   const T = {
-    pt: {
-      title: "Oportunidade Zinzino no Brasil",
-      desc: "A Zinzino está chegando ao Brasil (previsão: 2027). Assista a 4 vídeos e prepare-se antes da abertura.",
-      nav_why: "Por que agora", nav_videos: "Vídeos", nav_faq: "Perguntas", nav_cta: "Fale comigo",
-      eyebrow: "Pré-lançamento · Previsão 2027",
-      h1: "A Zinzino está chegando ao Brasil. Prepare-se antes da abertura.",
-      hero_p: "A abertura está prevista para o 2º–3º trimestre de 2027. Saúde baseada em testes, produtos com assinatura e um plano de compensação internacional. Assista a 4 vídeos e esteja pronto desde o primeiro dia.",
-      hero_btn1: "Assistir aos vídeos", hero_btn2: "Quero conversar",
-      why_h: "Por que agora?",
-      why_lead: "Mercados novos abrem uma vez só. Quem se prepara antes da abertura começa a construir a base no primeiro dia.",
-      why1_t: "Antes da abertura", why1_p: "A abertura no Brasil está prevista para o 2º–3º trimestre de 2027. Quem se prepara agora começa entre os primeiros.",
-      why2_t: "Produto que se prova", why2_p: "O BalanceTest mede o equilíbrio de ômega-6 e ômega-3 no sangue. O cliente vê o antes e o depois.",
-      why3_t: "Renda recorrente", why3_p: "Os produtos funcionam por assinatura, então o trabalho de hoje pode gerar resultado nos próximos meses.",
-      why4_t: "Negócio internacional", why4_p: "Uma empresa europeia presente em dezenas de países, com equipe e suporte que já funcionam.",
-      vid_h: "Entenda em 4 vídeos",
-      vid_lead: "Assista na ordem. Cada vídeo responde a uma pergunta — no final você saberá se esta oportunidade é para você.",
-      vid_num: "Vídeo", vid_soon: "Vídeo em breve", vid_play: "Reproduzir",
-      steps_h: "Como começar", steps_lead: "Simples e sem pressão.",
-      step1: "Assista aos 4 vídeos acima, no seu ritmo.",
-      step2: "Converse comigo por WhatsApp ou videochamada e tire todas as dúvidas.",
-      step3: "Garanta seu lugar na equipe e receba um plano claro para estar pronto quando o Brasil abrir.",
-      faq_h: "Perguntas frequentes", faq_lead: "As dúvidas mais comuns de quem está conhecendo a oportunidade.",
-      q0: "Quando a Zinzino abre no Brasil?", a0: "A previsão é o 2º ou 3º trimestre de 2027. A data oficial será confirmada pela empresa — eu aviso você assim que for anunciada.",
-      q1: "Preciso ter experiência com vendas?", a1: "Não. Você recebe treinamento, materiais em português e acompanhamento da equipe desde o primeiro dia.",
-      q2: "Quanto custa para começar?", a2: "Existem diferentes pacotes de entrada. Explico cada opção na nossa conversa para você escolher a que faz sentido.",
-      q3: "Posso fazer isso em meio período?", a3: "Sim. A maioria das pessoas começa ao lado do trabalho atual e decide o ritmo conforme os resultados.",
-      q4: "Os ganhos são garantidos?", a4: "Não. Os resultados dependem do seu trabalho e dedicação. O plano de compensação está explicado no vídeo 4.",
-      cta_h: "Vamos conversar?", cta_p: "Quer estar entre os primeiros quando o Brasil abrir? Me chame no WhatsApp — respondo pessoalmente.",
-      cta_btn: "Falar no WhatsApp",
-      wa_text: "Olá! Assisti aos vídeos e quero saber mais sobre a abertura da Zinzino no Brasil.",
-      foot1: "Distribuidor Independente Zinzino.",
-      foot2: "Este não é um site oficial da Zinzino. Resultados individuais variam e não há garantia de ganhos."
+    pl: {
+      title: "Możliwość Zinzino w Wielkiej Brytanii",
+      desc: "Zbuduj biznes wokół zdrowia opartego na testach z Zinzino w Wielkiej Brytanii. Obejrzyj 4 krótkie filmy i sprawdź, czy to dla Ciebie.",
+      nav_why: "Dlaczego Zinzino", nav_videos: "Filmy", nav_faq: "Pytania", nav_cta: "Porozmawiajmy",
+      eyebrow: "Zinzino · Wielka Brytania",
+      h1: "Zbuduj biznes wokół zdrowia opartego na testach.",
+      hero_p: "Zinzino działa już w Wielkiej Brytanii. Suplementacja oparta na testach, produkty w subskrypcji i międzynarodowy plan wynagrodzeń. Obejrzyj 4 filmy i sprawdź, czy to dla Ciebie.",
+      hero_btn1: "Obejrzyj filmy", hero_btn2: "Porozmawiajmy",
+      why_h: "Dlaczego Zinzino?",
+      why_lead: "Koncepcja, którą można zmierzyć, produkty, które klienci zamawiają ponownie, i biznes, który możesz prowadzić z dowolnego miejsca w UK.",
+      why1_t: "Obecni w Wielkiej Brytanii", why1_p: "Klienci, partnerzy i wsparcie są już na miejscu w UK — możesz zacząć od razu.",
+      why2_t: "Produkt, który się sprawdza", why2_p: "BalanceTest mierzy równowagę omega-6 do omega-3 we krwi. Klient widzi wynik przed i po.",
+      why3_t: "Dochód pasywny", why3_p: "Produkty działają w subskrypcji, więc praca wykonana dziś może przynosić efekty w kolejnych miesiącach.",
+      why4_t: "Pracuj z dowolnego miejsca", why4_p: "Buduj zespół w UK i poza nią — Zinzino działa w kilkudziesięciu krajach.",
+      vid_h: "Zrozum wszystko w 4 filmach",
+      vid_lead: "Oglądaj po kolei. Każdy film odpowiada na jedno pytanie — na końcu będziesz wiedzieć, czy ta możliwość jest dla Ciebie.",
+      vid_num: "Film", vid_soon: "Film wkrótce", vid_play: "Odtwórz",
+      steps_h: "Jak zacząć", steps_lead: "Prosto i bez presji.",
+      step1: "Obejrzyj 4 filmy powyżej we własnym tempie.",
+      step2: "Napisz do mnie na WhatsApp lub umówmy się na rozmowę wideo — odpowiem na wszystkie pytania.",
+      step3: "Zarejestruj się i otrzymaj jasny plan na pierwsze 90 dni.",
+      faq_h: "Najczęstsze pytania", faq_lead: "Pytania, które najczęściej zadają osoby poznające tę możliwość.",
+      q0: "Czy Zinzino jest dostępne w Wielkiej Brytanii?", a0: "Tak. Już dziś możesz zamówić test i produkty oraz budować biznes w UK.",
+      q1: "Czy potrzebuję doświadczenia w sprzedaży?", a1: "Nie. Od pierwszego dnia otrzymujesz szkolenia, materiały i wsparcie zespołu.",
+      q2: "Ile kosztuje start?", a2: "Jest kilka pakietów startowych. Omówię z Tobą każdą opcję, żebyś wybrał(a) tę, która ma sens.",
+      q3: "Czy mogę robić to dodatkowo?", a3: "Tak. Większość osób zaczyna obok obecnej pracy i sama ustala tempo w zależności od wyników.",
+      q4: "Czy zarobki są gwarantowane?", a4: "Nie. Wyniki zależą od Twojej pracy i zaangażowania. Plan wynagrodzeń jest wyjaśniony w filmie 4.",
+      cta_h: "Porozmawiajmy?", cta_p: "Obejrzałeś(-aś) filmy i chcesz wiedzieć więcej? Napisz do mnie na WhatsApp — odpowiadam osobiście.",
+      cta_btn: "Napisz na WhatsApp",
+      wa_text: "Cześć! Obejrzałam/em filmy na UK Balance i chcę dowiedzieć się więcej o możliwości Zinzino.",
+      foot1: "Niezależny Dystrybutor Zinzino.",
+      foot2: "To nie jest oficjalna strona Zinzino. Wyniki są indywidualne, a zarobki nie są gwarantowane."
     },
     en: {
       title: "Zinzino Opportunity in the UK",
@@ -311,10 +315,9 @@
   }
 
   function setLang(lang){
-    if(lang === "br" || lang === "pt-br") lang = "pt";
-    if(!T[lang]) lang = "pt";
+    if(!T[lang]) lang = "en";
     const t = T[lang];
-    document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+    document.documentElement.lang = lang === "pl" ? "pl" : "en-GB";
     document.querySelectorAll("[data-t]").forEach(el=>{ el.textContent = t[el.dataset.t]; });
     const brandFull = `${BRAND.a} ${BRAND.b}`;
     document.querySelector(".brand-a").textContent = BRAND.a;
@@ -331,12 +334,12 @@
 
   document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{
     setLang(b.dataset.lang);
-    const u = new URL(location.href); u.searchParams.set("lang", b.dataset.lang === "pt" ? "br" : b.dataset.lang); history.replaceState(null,"",u);
+    const u = new URL(location.href); u.searchParams.set("lang", b.dataset.lang); history.replaceState(null,"",u);
   }));
 
   // Ordem: ?lang=en no link → escolha salva → português
   let saved = null; try{ saved = localStorage.getItem("lang"); }catch(e){}
-  setLang("en");
+  setLang(new URLSearchParams(location.search).get("lang") || saved || "en");
 </script>
 </body>
 </html>
