@@ -77,6 +77,12 @@
   .slide h3{margin:0 0 10px;font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--v2)}
   .slide ul{margin:0;padding-left:20px}
   .slide li{margin:7px 0;font-weight:600}
+  .video video{position:absolute;inset:0;width:100%;height:100%;background:#000}
+  .video .dur{margin-top:10px;opacity:.75;font-size:14px}
+  .video .play{background:#fff;color:var(--v1);font-size:17px;padding:15px 28px}
+  .links{margin-top:16px}.links h3{margin:0 0 8px;font-size:16px}
+  .lnk{display:block;background:#fff;border-radius:12px;padding:12px 16px;margin-bottom:8px;color:var(--v1);font-weight:700;text-decoration:none}
+  .lnk:hover{background:#fff8d6}
   .script{background:#fff;border-radius:var(--r);padding:20px 22px;margin-top:16px;white-space:pre-line;color:var(--muted);display:none}
   .script.show{display:block}
   .tasks{margin-top:20px}
@@ -130,13 +136,13 @@
   const OK = ["c669581ca7fd3c481134fb2ea5f8399034ee92bbec3c80ecf4ec632f448f5d50", "7b877199f841c47f6e9f605c8cfb9c9b635ef4eb9fbd44f1104f839834942477"]; // sha256 of "zinzino1billion" / "1billion"
   const U = {
    en:{intro:"10 days, 30 short lessons and real tasks. Enter the access code from your sponsor.",code:"Access code",enter:"Enter",logout:"Log out",
-     err:"That code doesn't match. Ask your sponsor for the access code.",day:"Day",lesson:"Lesson",of:"of",soonT:"Video coming soon",soonP:"Until it's recorded, read the lesson below.",read:"Read the lesson",
+     err:"That code doesn't match. Ask your sponsor for the access code.",day:"Day",lesson:"Lesson",of:"of",soonT:"Video coming soon",play:"Play video",watch:"Watch on Zinzino Play",soonP:"Until it's recorded, read the lesson below.",read:"Read the lesson",
      keys:"Key points",tasks:"Your tasks",doneWhen:"Done when:",completed:"Completed ✓",next:"Next lesson →",finish:"Finish the programme",doneNext:"Done — next lesson →",
      good:"Great work. On to the next step.",wait:"Do the tasks first. Done? We go on. Not yet? We wait — no skipping.",
      finT:"You did it — 10 days of real work.",finP:"Now the most important step: book a call with your sponsor. Bring your numbers, your top takeaways and your 90-day goals.",
      foot:"Independent Zinzino Partner training. Not an official Zinzino website. Products are food supplements, not medicines; results vary and earnings are not guaranteed. Programme distilled from the Leader Hour 10-day mastermind."},
    pl:{intro:"10 dni, 30 krótkich lekcji i prawdziwe zadania. Wpisz kod dostępu od swojego sponsora.",code:"Kod dostępu",enter:"Wejdź",logout:"Wyloguj",
-     err:"Ten kod nie pasuje. Poproś sponsora o kod dostępu.",day:"Dzień",lesson:"Lekcja",of:"z",soonT:"Wideo już wkrótce",soonP:"Zanim zostanie nagrane, przeczytaj lekcję poniżej.",read:"Czytaj lekcję",
+     err:"Ten kod nie pasuje. Poproś sponsora o kod dostępu.",day:"Dzień",lesson:"Lekcja",of:"z",soonT:"Wideo już wkrótce",play:"Odtwórz wideo",watch:"Obejrzyj na Zinzino Play",soonP:"Zanim zostanie nagrane, przeczytaj lekcję poniżej.",read:"Czytaj lekcję",
      keys:"Najważniejsze punkty",tasks:"Twoje zadania",doneWhen:"Gotowe, gdy:",completed:"Ukończone ✓",next:"Następna lekcja →",finish:"Zakończ program",doneNext:"Zrobione — następna lekcja →",
      good:"Świetna robota. Przechodzimy dalej.",wait:"Najpierw zrób zadania. Zrobione? Idziemy dalej. Jeszcze nie? Czekamy — bez przeskakiwania.",
      finT:"Udało się — 10 dni prawdziwej pracy.",finP:"Teraz najważniejszy krok: umów rozmowę ze swoim sponsorem. Przynieś swoje liczby, najważniejsze wnioski i cele na 90 dni.",
@@ -204,15 +210,20 @@
     const all = steps(); let s = all.find(x=>x.id===P.cur);
     if (!s || !unlocked(s.id)) { s = all.find(x=>!stepDone(x.id) && unlocked(x.id)) || all[all.length-1]; P.cur = s.id; save(); }
     const d = C.days[s.di], m = $("#main");
-    const vid = s.video && (s.video[LANG] || s.video.en);
+    const mp4 = s.mp4 && (s.mp4[LANG]);
+    const yt = s.video && (s.video[LANG] || s.video.en);
+    const zp = s.zp;
+    const vid = mp4 || yt || zp;
+    const hasScript = !!L(s.script);
     m.innerHTML = `
       <div class="head"><div class="eyebrow">${tr("day")} ${s.di+1} · ${tr("lesson")} ${s.si+1} ${tr("of")} ${d.steps.length}</div><h2></h2><p></p></div>
       <div class="stage">
-        <div class="video">${vid ? `<iframe src="https://www.youtube-nocookie.com/embed/${vid}?rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`
+        <div class="video" id="player">${vid ? `<div class="soon"><button class="btn play" type="button" id="playBtn">▶ ${tr("play")}</button>${s.min ? `<div class="dur">${s.min} min</div>` : ""}</div>`
           : `<div class="soon"><b>${tr("soonT")}</b>${tr("soonP")}<br><button class="btn" type="button" id="readBtn">${tr("read")}</button></div>`}</div>
         <div class="slide"><h3>${tr("keys")}</h3><ul></ul></div>
       </div>
-      <div class="script${vid?"":" show"}" id="script"></div>
+      <div class="script${(vid||!hasScript)?"":" show"}" id="script"></div>
+      <div class="links" id="links"></div>
       <section class="tasks"><h3>${tr("tasks")}</h3><div id="tl"></div></section>
       <div class="next"><span class="hint" id="hint"></span><button class="btn green" type="button" id="nextBtn"></button></div>
       <div id="fin"></div>`;
@@ -220,6 +231,19 @@
     m.querySelector(".head p").textContent = s.si===0 ? L(d.goal) : "";
     const ul = m.querySelector(".slide ul"); L(s.slides).forEach(p => { const li = document.createElement("li"); li.textContent = p; ul.appendChild(li); });
     $("#script").textContent = L(s.script);
+    const pb = $("#playBtn");
+    if (pb) pb.onclick = () => {
+      const p = $("#player");
+      p.innerHTML = mp4 ? `<video src="${mp4}" controls autoplay playsinline></video>`
+        : yt ? `<iframe src="https://www.youtube-nocookie.com/embed/${yt}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`
+        : `<iframe src="https://www.zinzinoplay.com/en/watch/${zp}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+      p.firstElementChild.title = L(s.title);
+    };
+    if (s.links && s.links.length) {
+      const lk = $("#links"); const h = document.createElement("h3"); h.textContent = tr("watch"); lk.appendChild(h);
+      s.links.forEach(x => { const a = document.createElement("a"); a.className = "lnk"; a.target = "_blank"; a.rel = "noopener";
+        a.href = x.zp ? `https://www.zinzinoplay.com/en/watch/${x.zp}` : x.url; a.textContent = "▶ " + L(x.title) + (x.min ? ` · ${x.min} min` : ""); lk.appendChild(a); });
+    }
     const rb = $("#readBtn"); if (rb) rb.onclick = () => $("#script").scrollIntoView({behavior:"smooth"});
     const tl = $("#tl");
     s.tasks.forEach((t,ti) => {
