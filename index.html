@@ -62,6 +62,7 @@
   .player img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85}
   .player .play{position:relative;width:68px;height:68px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(0,0,0,.35)}
   .player .play::after{content:"";border-left:20px solid var(--green);border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
+  .player video{position:absolute;inset:0;width:100%;height:100%;background:#000}
   .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
   .player .dur{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.7);color:#fff;font-size:.78rem;font-weight:700;padding:3px 8px;border-radius:6px}
   .player.soon{cursor:default;color:rgba(255,255,255,.6);font-size:.95rem}
@@ -190,7 +191,7 @@
   //         ou "url" = link do YouTube.
   const IMG = "https://zinzino.image-service.eu-north-1-prod.vmnd.tv/api/v2/img/";
   const VIDEOS = [
-    { zp: 1731, img: IMG+"6adb23b6e4b004edf6605df2-1792746428112", min: 2,
+    { zp: 1731, mp4: { pl: "https://cdn.zinzino.com/zinzino-play-videos/business/start-something-of-your-own/start-something-of-your-own-pl-pl.mp4" }, img: IMG+"6adb23b6e4b004edf6605df2-1792746428112", min: 2,
       pt: ["Comece algo seu", "A oportunidade em 2 minutos: por que tantas pessoas estão construindo um negócio com a Zinzino."],
       en: ["Start something of your own", "The opportunity in 2 minutes: why so many people are building a business with Zinzino."],
       pl: ["Zacznij coś swojego", "Możliwość w 2 minuty: dlaczego tak wiele osób buduje biznes z Zinzino."] },
@@ -289,9 +290,11 @@
     const t = T[lang], grid = document.getElementById("videoGrid");
     grid.innerHTML = "";
     VIDEOS.forEach((v,i)=>{
+      const file = v.mp4 && v.mp4[lang];
       const dub = v.yt && v.yt[lang];
       const yt = dub || ytId(v.url);
-      const src = dub ? `https://www.youtube-nocookie.com/embed/${dub}?autoplay=1&rel=0&hl=${lang}`
+      const src = file ? file
+                : dub ? `https://www.youtube-nocookie.com/embed/${dub}?autoplay=1&rel=0&hl=${lang}`
                 : v.zp ? `https://www.zinzinoplay.com/${lang}/watch/${v.zp}`
                 : yt ? `https://www.youtube-nocookie.com/embed/${yt}?autoplay=1&rel=0&hl=${lang}` : null;
       const img = v.img || (yt ? `https://i.ytimg.com/vi/${yt}/hqdefault.jpg` : "");
@@ -308,8 +311,12 @@
       if(src){
         const p = card.querySelector(".player");
         p.addEventListener("click",()=>{
-          p.innerHTML = `<iframe src="${src}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
-          p.querySelector("iframe").title = title;
+          if(file){
+            p.innerHTML = `<video src="${file}" controls autoplay playsinline preload="metadata"></video>`;
+          } else {
+            p.innerHTML = `<iframe src="${src}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+          }
+          p.firstElementChild.title = title;
         },{once:true});
       }
       grid.appendChild(card);
