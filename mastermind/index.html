@@ -21,9 +21,15 @@
   .logo small{font-weight:600;opacity:.75}
   .prog{flex:1;display:flex;align-items:center;gap:10px;justify-content:flex-end;font-size:14px}
   .prog span{white-space:nowrap}
-  @media(max-width:560px){.bar{display:none}.logo small{display:none}}
+  .logo{white-space:nowrap}
+  @media(max-width:900px){.bar{display:none}}
+  @media(max-width:560px){.logo small{display:none}.top .in{gap:8px;padding:12px}}
   .bar{width:180px;height:8px;border-radius:9px;background:rgba(255,255,255,.18);overflow:hidden}
   .bar b{display:block;height:100%;background:#fddd00;width:0}
+  .lg{display:inline-flex;border:1px solid rgba(255,255,255,.35);border-radius:99px;overflow:hidden}
+  .lg button{background:none;border:0;color:#fff;padding:5px 10px;font-size:13px;font-weight:700;opacity:.6}
+  .lg button.on{background:rgba(255,255,255,.2);opacity:1}
+  .card .lg{border-color:var(--line);float:right}.card .lg button{color:var(--v1)}.card .lg button.on{background:var(--tint)}
   .out{background:none;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:99px;padding:5px 12px;font-size:13px}
   /* login */
   .login{min-height:100vh;display:grid;place-items:center;padding:20px;background:linear-gradient(135deg,var(--v1),var(--dark))}
@@ -94,11 +100,12 @@
 
 <div id="login" class="login" hidden>
   <form class="card" id="loginForm" autocomplete="off">
+    <span class="lg"><button type="button" data-lang="en">EN</button><button type="button" data-lang="pl">PL</button></span>
     <div class="eyebrow">UK Balance</div>
     <h1>Mastermind</h1>
-    <p>10 days, 30 short lessons and real tasks. Enter the access code from your sponsor.</p>
-    <input id="code" type="password" placeholder="Access code" aria-label="Access code" autofocus>
-    <button class="btn" type="submit">Enter</button>
+    <p data-u="intro"></p>
+    <input id="code" type="password" data-ph="code" autofocus>
+    <button class="btn" type="submit" data-u="enter"></button>
     <div class="err" id="err" role="alert"></div>
   </form>
 </div>
@@ -107,20 +114,44 @@
   <header class="top"><div class="in">
     <a class="logo" href="../"><i></i>UK Balance <small>Mastermind</small></a>
     <div class="prog"><span id="pct">0%</span><div class="bar"><b id="barFill"></b></div>
-      <button class="out" id="logout" type="button">Log out</button></div>
+      <span class="lg"><button type="button" data-lang="en">EN</button><button type="button" data-lang="pl">PL</button></span>
+      <button class="out" id="logout" type="button" data-u="logout"></button></div>
   </div></header>
   <div class="wrap">
     <nav class="side" id="side" aria-label="Days"></nav>
     <main class="main" id="main"></main>
   </div>
-  <p class="foot">Independent Zinzino Partner training. Not an official Zinzino website. Products are food supplements, not medicines; results vary and earnings are not guaranteed. Programme distilled from the Leader Hour 10-day mastermind.</p>
+  <p class="foot" data-u="foot"></p>
 </div>
 
 <script>
 (() => {
   // Access code check (SHA-256 of the normalised code). Note: this keeps casual visitors out; it is not strong security.
   const OK = ["c669581ca7fd3c481134fb2ea5f8399034ee92bbec3c80ecf4ec632f448f5d50", "7b877199f841c47f6e9f605c8cfb9c9b635ef4eb9fbd44f1104f839834942477"]; // sha256 of "zinzino1billion" / "1billion"
-  const LANG = "en";
+  const U = {
+   en:{intro:"10 days, 30 short lessons and real tasks. Enter the access code from your sponsor.",code:"Access code",enter:"Enter",logout:"Log out",
+     err:"That code doesn't match. Ask your sponsor for the access code.",day:"Day",lesson:"Lesson",of:"of",soonT:"Video coming soon",soonP:"Until it's recorded, read the lesson below.",read:"Read the lesson",
+     keys:"Key points",tasks:"Your tasks",doneWhen:"Done when:",completed:"Completed ✓",next:"Next lesson →",finish:"Finish the programme",doneNext:"Done — next lesson →",
+     good:"Great work. On to the next step.",wait:"Do the tasks first. Done? We go on. Not yet? We wait — no skipping.",
+     finT:"You did it — 10 days of real work.",finP:"Now the most important step: book a call with your sponsor. Bring your numbers, your top takeaways and your 90-day goals.",
+     foot:"Independent Zinzino Partner training. Not an official Zinzino website. Products are food supplements, not medicines; results vary and earnings are not guaranteed. Programme distilled from the Leader Hour 10-day mastermind."},
+   pl:{intro:"10 dni, 30 krótkich lekcji i prawdziwe zadania. Wpisz kod dostępu od swojego sponsora.",code:"Kod dostępu",enter:"Wejdź",logout:"Wyloguj",
+     err:"Ten kod nie pasuje. Poproś sponsora o kod dostępu.",day:"Dzień",lesson:"Lekcja",of:"z",soonT:"Wideo już wkrótce",soonP:"Zanim zostanie nagrane, przeczytaj lekcję poniżej.",read:"Czytaj lekcję",
+     keys:"Najważniejsze punkty",tasks:"Twoje zadania",doneWhen:"Gotowe, gdy:",completed:"Ukończone ✓",next:"Następna lekcja →",finish:"Zakończ program",doneNext:"Zrobione — następna lekcja →",
+     good:"Świetna robota. Przechodzimy dalej.",wait:"Najpierw zrób zadania. Zrobione? Idziemy dalej. Jeszcze nie? Czekamy — bez przeskakiwania.",
+     finT:"Udało się — 10 dni prawdziwej pracy.",finP:"Teraz najważniejszy krok: umów rozmowę ze swoim sponsorem. Przynieś swoje liczby, najważniejsze wnioski i cele na 90 dni.",
+     foot:"Szkolenie niezależnego Partnera Zinzino. To nie jest oficjalna strona Zinzino. Produkty są suplementami diety, nie lekami; wyniki są różne, a zarobki nie są gwarantowane. Program oparty na 10-dniowym mastermindzie Leader Hour."}};
+  const qs = new URLSearchParams(location.search).get("lang");
+  let LANG = (U[qs] && qs) || localStorage.getItem("ukbm-lang") || ((navigator.language||"").startsWith("pl") ? "pl" : "en");
+  const tr = k => U[LANG][k];
+  function applyUI(){
+    document.documentElement.lang = LANG === "pl" ? "pl" : "en-GB";
+    document.querySelectorAll("[data-u]").forEach(e => e.textContent = tr(e.dataset.u));
+    document.querySelectorAll("[data-ph]").forEach(e => { e.placeholder = tr(e.dataset.ph); e.setAttribute("aria-label", tr(e.dataset.ph)); });
+    document.querySelectorAll(".lg button").forEach(b => b.classList.toggle("on", b.dataset.lang === LANG));
+  }
+  document.querySelectorAll(".lg button").forEach(b => b.onclick = () => { LANG = b.dataset.lang; localStorage.setItem("ukbm-lang", LANG); applyUI(); if (C) render(); });
+  applyUI();
   const KEY = "ukbm-progress-v1", AUTH = "ukbm-auth-v1";
   const $ = s => document.querySelector(s);
   const L = o => (o && (o[LANG] || o.en)) || "";
@@ -134,7 +165,7 @@
     e.preventDefault();
     const h = await sha(norm($("#code").value));
     if (OK.includes(h)) { localStorage.setItem(AUTH, h); start(); }
-    else { $("#err").textContent = "That code doesn't match. Ask your sponsor for the access code."; }
+    else { $("#err").textContent = tr("err"); }
   });
   $("#logout").addEventListener("click", () => { localStorage.removeItem(AUTH); location.reload(); });
 
@@ -155,7 +186,7 @@
       const el = document.createElement("div");
       el.className = "day" + (dDone?" done":"") + (dOpen?"":" locked") + (di===curDay?" open":"");
       el.innerHTML = `<button class="dayh" type="button"><span class="num">${dDone?"✓":di+1}</span><span></span></button><div class="steps"></div>`;
-      el.querySelector(".dayh span:last-child").textContent = "Day " + (di+1) + " · " + L(d.title);
+      el.querySelector(".dayh span:last-child").textContent = tr("day") + " " + (di+1) + " · " + L(d.title);
       el.querySelector(".dayh").onclick = () => el.classList.toggle("open");
       d.steps.forEach((s,si) => {
         const b = document.createElement("button"); b.type = "button";
@@ -175,14 +206,14 @@
     const d = C.days[s.di], m = $("#main");
     const vid = s.video && (s.video[LANG] || s.video.en);
     m.innerHTML = `
-      <div class="head"><div class="eyebrow">Day ${s.di+1} · Lesson ${s.si+1} of ${d.steps.length}</div><h2></h2><p></p></div>
+      <div class="head"><div class="eyebrow">${tr("day")} ${s.di+1} · ${tr("lesson")} ${s.si+1} ${tr("of")} ${d.steps.length}</div><h2></h2><p></p></div>
       <div class="stage">
         <div class="video">${vid ? `<iframe src="https://www.youtube-nocookie.com/embed/${vid}?rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`
-          : `<div class="soon"><b>Video coming soon</b>Until it's recorded, read the lesson below.<br><button class="btn" type="button" id="readBtn">Read the lesson</button></div>`}</div>
-        <div class="slide"><h3>Key points</h3><ul></ul></div>
+          : `<div class="soon"><b>${tr("soonT")}</b>${tr("soonP")}<br><button class="btn" type="button" id="readBtn">${tr("read")}</button></div>`}</div>
+        <div class="slide"><h3>${tr("keys")}</h3><ul></ul></div>
       </div>
       <div class="script${vid?"":" show"}" id="script"></div>
-      <section class="tasks"><h3>Your tasks</h3><div id="tl"></div></section>
+      <section class="tasks"><h3>${tr("tasks")}</h3><div id="tl"></div></section>
       <div class="next"><span class="hint" id="hint"></span><button class="btn green" type="button" id="nextBtn"></button></div>
       <div id="fin"></div>`;
     m.querySelector("h2").textContent = L(s.title);
@@ -194,7 +225,7 @@
     s.tasks.forEach((t,ti) => {
       const id = s.id + "t" + ti, on = !!P.tasks[id];
       const el = document.createElement("label"); el.className = "task" + (on?" ok":"");
-      el.innerHTML = `<input type="checkbox" ${on?"checked":""}><div><h4></h4><ol></ol><div class="del"><b>Done when:</b> <span></span></div></div>`;
+      el.innerHTML = `<input type="checkbox" ${on?"checked":""}><div><h4></h4><ol></ol><div class="del"><b>${tr("doneWhen")}</b> <span></span></div></div>`;
       el.querySelector("h4").textContent = L(t.title); const mm = document.createElement("span"); mm.className="min"; mm.textContent = "~" + t.minutes + " min"; el.querySelector("h4").appendChild(mm);
       L(t.steps).forEach(x => { const li = document.createElement("li"); li.textContent = x; el.querySelector("ol").appendChild(li); });
       el.querySelector(".del span").textContent = L(t.deliverable);
@@ -204,16 +235,16 @@
     const allTasks = s.tasks.every((t,ti) => P.tasks[s.id+"t"+ti]);
     const idx = all.findIndex(x=>x.id===s.id), last = idx === all.length-1;
     const nb = $("#nextBtn");
-    nb.textContent = stepDone(s.id) ? (last ? "Completed ✓" : "Next lesson →") : (last ? "Finish the programme" : "Done — next lesson →");
+    nb.textContent = stepDone(s.id) ? (last ? tr("completed") : tr("next")) : (last ? tr("finish") : tr("doneNext"));
     nb.disabled = !allTasks;
-    $("#hint").textContent = allTasks ? "Great work. On to the next step." : "Do the tasks first. Done? We go on. Not yet? We wait — no skipping.";
+    $("#hint").textContent = allTasks ? tr("good") : tr("wait");
     nb.onclick = () => {
       P.done[s.id] = true;
       if (!last) P.cur = all[idx+1].id;
       save(); render(); scrollTo({top:0,behavior:"smooth"});
     };
     if (last && stepDone(s.id)) {
-      $("#fin").innerHTML = `<div class="finish"><h3>You did it — 10 days of real work.</h3><p>Now the most important step: book a call with your sponsor. Bring your numbers, your top takeaways and your 90-day goals.</p></div>`;
+      $("#fin").innerHTML = `<div class="finish"><h3>${tr("finT")}</h3><p>${tr("finP")}</p></div>`;
     }
   }
 
