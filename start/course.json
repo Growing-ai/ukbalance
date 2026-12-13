@@ -12,7 +12,7 @@
    },
    "steps": [
     {
-     "id": "m1l1",
+     "id": "z507",
      "title": {
       "en": "Get started — Welcome"
      },
@@ -44,168 +44,7 @@
      ]
     },
     {
-     "id": "m1l2",
-     "title": {
-      "en": "Introduction and onboarding"
-     },
-     "zp": 213,
-     "min": 7,
-     "slides": {
-      "en": [
-       "How onboarding works",
-       "Your sponsor's role",
-       "What to do in your first days"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Book your welcome call"
-       },
-       "minutes": 5,
-       "steps": {
-        "en": [
-         "Message your sponsor",
-         "Book a 30-minute welcome call this week"
-        ]
-       },
-       "deliverable": {
-        "en": "A welcome call with your sponsor in the calendar."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m1l3",
-     "title": {
-      "en": "Unlock your potential"
-     },
-     "zp": 323,
-     "min": 4,
-     "slides": {
-      "en": [
-       "What this business can give you",
-       "Why test-based nutrition",
-       "Your potential, step by step"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Write what you want to unlock"
-       },
-       "minutes": 10,
-       "steps": {
-        "en": [
-         "Write what you want this business to give you in 12 months"
-        ]
-       },
-       "deliverable": {
-        "en": "Your 12-month picture written down."
-       }
-      }
-     ],
-     "mp4": {
-      "pl": "https://cdn.zinzino.com/zinzino-play-videos/business/unlock-your-potential/unlock-your-potential-pl-pl.mp4"
-     }
-    },
-    {
-     "id": "m1l4",
-     "title": {
-      "en": "Start something of your own"
-     },
-     "zp": 1731,
-     "min": 2,
-     "slides": {
-      "en": [
-       "Your own business, with support",
-       "Low start, real products",
-       "Work from your phone"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Save this video for prospects"
-       },
-       "minutes": 5,
-       "steps": {
-        "en": [
-         "Save the link — it is a great first video to send to new people"
-        ]
-       },
-       "deliverable": {
-        "en": "Link saved in your notes."
-       }
-      }
-     ],
-     "mp4": {
-      "pl": "https://cdn.zinzino.com/zinzino-play-videos/business/start-something-of-your-own/start-something-of-your-own-pl-pl.mp4"
-     }
-    },
-    {
-     "id": "m1l5",
-     "title": {
-      "en": "Zinzino Vision"
-     },
-     "zp": 1750,
-     "min": 2,
-     "slides": {
-      "en": [
-       "Where the company is going",
-       "Why it matters for you"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Share the vision in one sentence"
-       },
-       "minutes": 5,
-       "steps": {
-        "en": [
-         "Write the company vision in your own words, one sentence"
-        ]
-       },
-       "deliverable": {
-        "en": "One sentence written."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m1l6",
-     "title": {
-      "en": "The global mega trend"
-     },
-     "zp": 1411,
-     "min": 9,
-     "slides": {
-      "en": [
-       "From treatment to prevention",
-       "Why the timing is right",
-       "Your place in the trend"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Note three facts"
-       },
-       "minutes": 10,
-       "steps": {
-        "en": [
-         "Write three facts from the video you can use in conversations"
-        ]
-       },
-       "deliverable": {
-        "en": "Three facts written down."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m1l7",
+     "id": "z146",
      "title": {
       "en": "How does it work?"
      },
@@ -238,6 +77,38 @@
      "mp4": {
       "pl": "https://cdn.zinzino.com/zinzino-play-videos/business/how-does-it-work/how-does-it-work-pl-pl.mp4"
      }
+    },
+    {
+     "id": "z213",
+     "title": {
+      "en": "Introduction and onboarding"
+     },
+     "zp": 213,
+     "min": 7,
+     "slides": {
+      "en": [
+       "How onboarding works",
+       "Your sponsor's role",
+       "What to do in your first days"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Book your welcome call"
+       },
+       "minutes": 5,
+       "steps": {
+        "en": [
+         "Message your sponsor",
+         "Book a 30-minute welcome call this week"
+        ]
+       },
+       "deliverable": {
+        "en": "A welcome call with your sponsor in the calendar."
+       }
+      }
+     ]
     }
    ]
   },
@@ -250,7 +121,7 @@
    },
    "steps": [
     {
-     "id": "m2l1",
+     "id": "z265",
      "title": {
       "en": "Fast Start"
      },
@@ -281,37 +152,6 @@
        }
       }
      ]
-    },
-    {
-     "id": "m2l2",
-     "title": {
-      "en": "Zinzino Express Start"
-     },
-     "zp": 256,
-     "min": 1,
-     "slides": {
-      "en": [
-       "The quick way to start",
-       "Start with your own product and test"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Take your own test"
-       },
-       "minutes": 15,
-       "steps": {
-        "en": [
-         "Make sure your own BalanceTest is ordered or done",
-         "Write name and date on the test code and save a photo"
-        ]
-       },
-       "deliverable": {
-        "en": "Your own test done or ordered; code saved."
-       }
-      }
-     ]
     }
    ]
   },
@@ -320,11 +160,11 @@
     "en": "Your tools"
    },
    "goal": {
-    "en": "Master the back office, Zinzino Play and your personal web page."
+    "en": "Master the back office and enroll your first customer."
    },
    "steps": [
     {
-     "id": "m3l1",
+     "id": "z1498",
      "title": {
       "en": "Welcome to the Back Office"
      },
@@ -356,7 +196,7 @@
      ]
     },
     {
-     "id": "m3l2",
+     "id": "z1497",
      "title": {
       "en": "Back Office partner tools"
      },
@@ -389,99 +229,9 @@
      ]
     },
     {
-     "id": "m3l3",
+     "id": "z1492",
      "title": {
-      "en": "Partner account set-up or update"
-     },
-     "zp": 1496,
-     "min": 3,
-     "slides": {
-      "en": [
-       "Complete your account",
-       "Payment and contact details"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Complete your account"
-       },
-       "minutes": 10,
-       "steps": {
-        "en": [
-         "Check all your account details are complete and correct"
-        ]
-       },
-       "deliverable": {
-        "en": "Account complete."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m3l4",
-     "title": {
-      "en": "How to set up a Partner Auto-Order"
-     },
-     "zp": 1495,
-     "min": 2,
-     "slides": {
-      "en": [
-       "Your own monthly order",
-       "Why it matters for your bonuses"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Set up your auto-order"
-       },
-       "minutes": 10,
-       "steps": {
-        "en": [
-         "Set up or check your own auto-order"
-        ]
-       },
-       "deliverable": {
-        "en": "Your auto-order is active."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m3l5",
-     "title": {
-      "en": "How to change a Partner Auto-Order"
-     },
-     "zp": 1494,
-     "min": 2,
-     "slides": {
-      "en": [
-       "Changing products",
-       "Changing the date"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Know how to change it"
-       },
-       "minutes": 5,
-       "steps": {
-        "en": [
-         "Find where you change your auto-order"
-        ]
-       },
-       "deliverable": {
-        "en": "You can change your auto-order yourself."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m3l6",
-     "title": {
-      "en": "How to enroll a new Customer"
+      "en": "How to enroll a Customer (and a Partner)"
      },
      "zp": 1492,
      "min": 2,
@@ -505,249 +255,19 @@
        "deliverable": {
         "en": "You can enroll a customer calmly."
        }
-      }
-     ]
-    },
-    {
-     "id": "m3l7",
-     "title": {
-      "en": "How to enroll a Partner (EU)"
-     },
-     "zp": 1786,
-     "min": 5,
-     "slides": {
-      "en": [
-       "Step-by-step partner registration",
-       "Placing the new partner"
-      ]
-     },
-     "tasks": [
+      },
       {
        "title": {
-        "en": "Practise a partner enrolment"
-       },
-       "minutes": 10,
-       "steps": {
-        "en": [
-         "Go through the partner steps up to the final confirmation (don't submit)"
-        ]
-       },
-       "deliverable": {
-        "en": "You can enroll a partner calmly."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m3l8",
-     "title": {
-      "en": "How to place a Partner in the waiting room"
-     },
-     "zp": 229,
-     "min": 4,
-     "slides": {
-      "en": [
-       "What the waiting room is",
-       "How placement works"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Ask your sponsor about placement"
+        "en": "Find the partner enrolment"
        },
        "minutes": 5,
        "steps": {
         "en": [
-         "Ask your sponsor how placement is done in your team"
+         "Find where you enroll a partner — it works the same way"
         ]
        },
        "deliverable": {
-        "en": "You know your team's placement rule."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m3l9",
-     "title": {
-      "en": "How to redeem Customer Zinocash"
-     },
-     "zp": 1491,
-     "min": 2,
-     "slides": {
-      "en": [
-       "What Zinocash is",
-       "How customers use it"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Explain Zinocash"
-       },
-       "minutes": 5,
-       "steps": {
-        "en": [
-         "Explain Zinocash to yourself in two sentences"
-        ]
-       },
-       "deliverable": {
-        "en": "You can explain Zinocash."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m3l10",
-     "title": {
-      "en": "How to redeem Partner zRewards"
-     },
-     "zp": 1490,
-     "min": 2,
-     "slides": {
-      "en": [
-       "What zRewards are",
-       "How to redeem them"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Check your zRewards"
-       },
-       "minutes": 5,
-       "steps": {
-        "en": [
-         "Find your zRewards balance in the back office"
-        ]
-       },
-       "deliverable": {
-        "en": "You know your balance."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m3l11",
-     "title": {
-      "en": "Customer Acquisition Bonus explained"
-     },
-     "zp": 1489,
-     "min": 2,
-     "slides": {
-      "en": [
-       "How you earn from new customers",
-       "When it is paid"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Write how you earn"
-       },
-       "minutes": 10,
-       "steps": {
-        "en": [
-         "Write in your own words how the bonus works"
-        ]
-       },
-       "deliverable": {
-        "en": "A short written explanation."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m3l12",
-     "title": {
-      "en": "Zinzino4Free explained"
-     },
-     "zp": 1500,
-     "min": 2,
-     "slides": {
-      "en": [
-       "Customers can get products free",
-       "By recommending others"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Tell one customer"
-       },
-       "minutes": 10,
-       "steps": {
-        "en": [
-         "Explain Zinzino4Free to one customer or prospect"
-        ]
-       },
-       "deliverable": {
-        "en": "One person told about Zinzino4Free."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m3l13",
-     "title": {
-      "en": "How to use Zinzino Play"
-     },
-     "zp": 807,
-     "min": 3,
-     "slides": {
-      "en": [
-       "Finding videos",
-       "Changing the language",
-       "Sharing a video with a prospect"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Save your favourite videos"
-       },
-       "minutes": 10,
-       "steps": {
-        "en": [
-         "Pick one video for customers and one for partners",
-         "Save both links in your phone notes"
-        ]
-       },
-       "deliverable": {
-        "en": "Two video links ready to send."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m3l14",
-     "title": {
-      "en": "Get Started webpage"
-     },
-     "zp": 526,
-     "min": 2,
-     "slides": {
-      "en": [
-       "Your personal Get Started page",
-       "Where to send new partners"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Check your personal page"
-       },
-       "minutes": 10,
-       "steps": {
-        "en": [
-         "Open your personal web page",
-         "Check your name and contact details are correct",
-         "Send the link to yourself"
-        ]
-       },
-       "deliverable": {
-        "en": "Your personal page works and you have the link."
+        "en": "You know both enrolment paths."
        }
       }
      ]
@@ -763,7 +283,7 @@
    },
    "steps": [
     {
-     "id": "m4l1",
+     "id": "z86",
      "title": {
       "en": "Balance Concept explained"
      },
@@ -796,7 +316,7 @@
      ]
     },
     {
-     "id": "m4l2",
+     "id": "z271",
      "title": {
       "en": "Business Presentation"
      },
@@ -854,36 +374,7 @@
    },
    "steps": [
     {
-     "id": "m5l1",
-     "title": {
-      "en": "Meet Balance Concept"
-     },
-     "zp": 1499,
-     "min": 1,
-     "slides": {
-      "en": [
-       "Test, balance, retest"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Save for customers"
-       },
-       "minutes": 5,
-       "steps": {
-        "en": [
-         "Save this short video for new customers"
-        ]
-       },
-       "deliverable": {
-        "en": "Link saved."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m5l2",
+     "id": "z143",
      "title": {
       "en": "How to take the BalanceTest"
      },
@@ -914,7 +405,7 @@
      ]
     },
     {
-     "id": "m5l3",
+     "id": "z1326",
      "title": {
       "en": "Reading the BalanceTest markers"
      },
@@ -945,7 +436,7 @@
      ]
     },
     {
-     "id": "m5l4",
+     "id": "z1426",
      "title": {
       "en": "What makes BalanceOil+ different"
      },
@@ -973,95 +464,6 @@
        }
       }
      ]
-    },
-    {
-     "id": "m5l5",
-     "title": {
-      "en": "Why test-based nutrition (Colin Robertson, PhD)"
-     },
-     "zp": 349,
-     "min": 11,
-     "slides": {
-      "en": [
-       "Measure, don't guess",
-       "The science behind the concept"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Note two arguments"
-       },
-       "minutes": 10,
-       "steps": {
-        "en": [
-         "Write two arguments for test-based nutrition"
-        ]
-       },
-       "deliverable": {
-        "en": "Two arguments written."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m5l6",
-     "title": {
-      "en": "Health Protocol (Ørjan Sæle)"
-     },
-     "zp": 354,
-     "min": 5,
-     "slides": {
-      "en": [
-       "The products as a system",
-       "Test — use — retest"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Know the protocol"
-       },
-       "minutes": 5,
-       "steps": {
-        "en": [
-         "Write the protocol steps in order"
-        ]
-       },
-       "deliverable": {
-        "en": "Protocol written in order."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m5l7",
-     "title": {
-      "en": "Meet the Gut Health Test"
-     },
-     "zp": 1213,
-     "min": 1,
-     "slides": {
-      "en": [
-       "What the gut test shows"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Note who it suits"
-       },
-       "minutes": 5,
-       "steps": {
-        "en": [
-         "Write which customers could benefit from the gut test"
-        ]
-       },
-       "deliverable": {
-        "en": "A short note."
-       }
-      }
-     ]
     }
    ]
   },
@@ -1074,7 +476,7 @@
    },
    "steps": [
     {
-     "id": "m6l1",
+     "id": "z467",
      "title": {
       "en": "Build your list"
      },
@@ -1107,7 +509,7 @@
      ]
     },
     {
-     "id": "m6l2",
+     "id": "z466",
      "title": {
       "en": "Prospecting"
      },
@@ -1143,14 +545,14 @@
   },
   {
    "title": {
-    "en": "Growth"
+    "en": "Growth and leadership"
    },
    "goal": {
-    "en": "See where the business can lead, set goals and build your presence online."
+    "en": "See where the business can lead, set goals and lead by example."
    },
    "steps": [
     {
-     "id": "m7l1",
+     "id": "z266",
      "title": {
       "en": "Executive Run"
      },
@@ -1178,29 +580,12 @@
        "deliverable": {
         "en": "A written Executive target date."
        }
-      }
-     ]
-    },
-    {
-     "id": "m7l2",
-     "title": {
-      "en": "Goal setting"
-     },
-     "zp": 269,
-     "min": 30,
-     "slides": {
-      "en": [
-       "Set clear goals",
-       "Break them into daily actions",
-       "Review them weekly"
-      ]
-     },
-     "tasks": [
+      },
       {
        "title": {
         "en": "Write your 90-day goals"
        },
-       "minutes": 30,
+       "minutes": 20,
        "steps": {
         "en": [
          "Write 3 goals for the next 90 days",
@@ -1215,7 +600,37 @@
      ]
     },
     {
-     "id": "m7l3",
+     "id": "z463",
+     "title": {
+      "en": "Leadership philosophy (Ørjan Sæle)"
+     },
+     "zp": 463,
+     "min": 7,
+     "slides": {
+      "en": [
+       "Lead by example",
+       "Serve your team"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "One leadership habit"
+       },
+       "minutes": 5,
+       "steps": {
+        "en": [
+         "Choose one leadership habit and start it this week"
+        ]
+       },
+       "deliverable": {
+        "en": "One habit chosen and started."
+       }
+      }
+     ]
+    },
+    {
+     "id": "z275",
      "title": {
       "en": "How to build your brand online"
      },
@@ -1250,137 +665,6 @@
   },
   {
    "title": {
-    "en": "Leadership"
-   },
-   "goal": {
-    "en": "Think long-term and lead by example."
-   },
-   "steps": [
-    {
-     "id": "m8l1",
-     "title": {
-      "en": "Leadership philosophy (Ørjan Sæle)"
-     },
-     "zp": 463,
-     "min": 7,
-     "slides": {
-      "en": [
-       "Lead by example",
-       "Serve your team"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "One leadership habit"
-       },
-       "minutes": 5,
-       "steps": {
-        "en": [
-         "Choose one leadership habit and start it this week"
-        ]
-       },
-       "deliverable": {
-        "en": "One habit chosen and started."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m8l2",
-     "title": {
-      "en": "Leadership philosophy 1 — The Slight Edge"
-     },
-     "zp": 385,
-     "min": 29,
-     "slides": {
-      "en": [
-       "Small daily actions",
-       "Easy to do, easy not to do",
-       "Results compound"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Pick your daily action"
-       },
-       "minutes": 10,
-       "steps": {
-        "en": [
-         "Pick one daily business action you will never skip"
-        ]
-       },
-       "deliverable": {
-        "en": "One daily action written down."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m8l3",
-     "title": {
-      "en": "Goal setting 2025"
-     },
-     "zp": 515,
-     "min": 23,
-     "slides": {
-      "en": [
-       "Goals that pull you forward",
-       "Plan the year"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Write your 12-month goal"
-       },
-       "minutes": 15,
-       "steps": {
-        "en": [
-         "Write one big 12-month goal and share it with your sponsor"
-        ]
-       },
-       "deliverable": {
-        "en": "12-month goal shared."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m8l4",
-     "title": {
-      "en": "How to create Instagram Stories"
-     },
-     "zp": 361,
-     "min": 5,
-     "slides": {
-      "en": [
-       "Simple daily stories",
-       "Show real life"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Post one story"
-       },
-       "minutes": 10,
-       "steps": {
-        "en": [
-         "Post one Instagram story about your day (no health claims)"
-        ]
-       },
-       "deliverable": {
-        "en": "One story posted."
-       }
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": {
     "en": "The rules"
    },
    "goal": {
@@ -1388,7 +672,7 @@
    },
    "steps": [
     {
-     "id": "m9l1",
+     "id": "z1107",
      "title": {
       "en": "Testimonials & health claims"
      },
@@ -1431,38 +715,6 @@
        },
        "deliverable": {
         "en": "A call with your sponsor done and next steps agreed."
-       }
-      }
-     ]
-    },
-    {
-     "id": "m9l2",
-     "title": {
-      "en": "New marketing rules & ethics"
-     },
-     "zp": 1086,
-     "min": 26,
-     "slides": {
-      "en": [
-       "What is allowed",
-       "Social media rules",
-       "Protect your business"
-      ]
-     },
-     "tasks": [
-      {
-       "title": {
-        "en": "Know the rules"
-       },
-       "minutes": 30,
-       "steps": {
-        "en": [
-         "Watch the full video",
-         "Write the three rules you didn't know"
-        ]
-       },
-       "deliverable": {
-        "en": "Three new rules written down."
        }
       }
      ]
