@@ -88,6 +88,14 @@
 
   footer{padding:36px 0 48px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
   footer p{margin:4px 0}
+  .courses{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+  .course{background:var(--tint);border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;gap:6px}
+  .course h3{margin:2px 0 4px;font-size:1.35rem}
+  .course p{margin:0;color:var(--muted)}
+  .course ul{margin:8px 0 10px;padding-left:20px;color:var(--muted)}
+  .course .code{background:#fff;border:1px dashed var(--line);border-radius:10px;padding:10px 14px;margin:4px 0 14px;font-size:.95rem}
+  .course .code b{color:var(--green);letter-spacing:.03em}
+  .course .btn{align-self:flex-start}
   .partner-links a{color:inherit;font-weight:700;text-decoration:underline}
 </style>
 </head>
@@ -100,6 +108,7 @@
       <a href="#por-que" data-t="nav_why"></a>
       <a href="#videos" data-t="nav_videos"></a>
       <a href="#faq" data-t="nav_faq"></a>
+      <a href="#partners" data-t="nav_partners"></a>
       <a class="btn btn-green" href="#contato" data-t="nav_cta"></a>
       <div class="lang" role="group" aria-label="Idioma / Language">
         <button type="button" data-lang="en" title="English">EN</button>
@@ -163,6 +172,31 @@
     <details><summary data-t="q2"></summary><p data-t="a2"></p></details>
     <details><summary data-t="q3"></summary><p data-t="a3"></p></details>
     <details><summary data-t="q4"></summary><p data-t="a4"></p></details>
+  </div>
+</section>
+
+<section id="partners" style="padding-top:0">
+  <div class="wrap">
+    <h2 data-t="par_h"></h2>
+    <p class="lead" data-t="par_lead"></p>
+    <div class="courses">
+      <div class="course">
+        <span class="vnum" data-t="par1_tag"></span>
+        <h3>Zinzino Start</h3>
+        <p data-t="par1_p"></p>
+        <ul><li data-t="par1_l1"></li><li data-t="par1_l2"></li><li data-t="par1_l3"></li></ul>
+        <div class="code"><span data-t="par_code"></span> <b>1billion</b></div>
+        <a class="btn btn-green" href="/start/" data-t="par1_btn"></a>
+      </div>
+      <div class="course">
+        <span class="vnum" data-t="par2_tag"></span>
+        <h3>UK Balance Mastermind</h3>
+        <p data-t="par2_p"></p>
+        <ul><li data-t="par2_l1"></li><li data-t="par2_l2"></li><li data-t="par2_l3"></li></ul>
+        <div class="code"><span data-t="par_code"></span> <b>1billion</b></div>
+        <a class="btn btn-green" id="mmLink" href="/mastermind/" data-t="par2_btn"></a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -246,7 +280,23 @@
       cta_btn: "Napisz na WhatsApp",
       wa_text: "Cześć! Obejrzałam/em filmy na UK Balance i chcę dowiedzieć się więcej o możliwości Zinzino.",
       foot1: "Niezależny Dystrybutor Zinzino.",
-      foot2: "To nie jest oficjalna strona Zinzino. Wyniki są indywidualne, a zarobki nie są gwarantowane."
+      foot2: "To nie jest oficjalna strona Zinzino. Wyniki są indywidualne, a zarobki nie są gwarantowane.",
+      nav_partners: "Dla partnerów",
+      par_h: "Dla partnerów: szkolenia",
+      par_lead: "Dwa osobne programy dla nowych partnerów. Zacznij od Zinzino Start, a potem przejdź do Mastermindu. Możesz swobodnie przechodzić między lekcjami.",
+      par1_tag: "Krok 1 · Start",
+      par1_p: "Najlepsze oficjalne filmy Zinzino Play w odpowiedniej kolejności, z krótkim zadaniem po każdym.",
+      par1_l1: "8 modułów, 18 filmów (ok. 2,5 godz.)",
+      par1_l2: "Back office, prezentacja, produkty i test",
+      par1_l3: "Filmy po angielsku",
+      par1_btn: "Otwórz Zinzino Start",
+      par2_tag: "Krok 2 · Mastermind",
+      par2_p: "10-dniowy program działania: twoje „dlaczego”, kontakty, zaproszenia, prezentacja, follow-up i duplikacja.",
+      par2_l1: "10 dni, 30 krótkich lekcji z zadaniami",
+      par2_l2: "Codzienne działania po 15 minut",
+      par2_l3: "Po polsku i po angielsku",
+      par2_btn: "Otwórz Mastermind",
+      par_code: "Kod dostępu:"
     },
     en: {
       title: "Zinzino Opportunity in the UK",
@@ -279,7 +329,23 @@
       cta_btn: "Message me on WhatsApp",
       wa_text: "Hi! I watched the videos on UK Balance and want to know more about the Zinzino opportunity.",
       foot1: "Independent Zinzino Distributor.",
-      foot2: "This is not an official Zinzino website. Individual results vary and earnings are not guaranteed."
+      foot2: "This is not an official Zinzino website. Individual results vary and earnings are not guaranteed.",
+      nav_partners: "For partners",
+      par_h: "For partners: training",
+      par_lead: "Two separate programmes for new partners. Start with Zinzino Start, then move on to the Mastermind. You can move freely between lessons.",
+      par1_tag: "Step 1 · Start",
+      par1_p: "The best official Zinzino Play videos in the right order, with a short task after each.",
+      par1_l1: "8 modules, 18 videos (about 2.5 hours)",
+      par1_l2: "Back office, presentation, products and the test",
+      par1_l3: "Videos in English",
+      par1_btn: "Open Zinzino Start",
+      par2_tag: "Step 2 · Mastermind",
+      par2_p: "A 10-day action programme: your why, contacts, inviting, presenting, follow-up and duplication.",
+      par2_l1: "10 days, 30 short lessons with tasks",
+      par2_l2: "Daily 15-minute activities",
+      par2_l3: "In English and Polish",
+      par2_btn: "Open Mastermind",
+      par_code: "Access code:"
     }
   };
 
@@ -339,6 +405,7 @@
     document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.lang === lang));
     const wa = document.getElementById("waLink");
     wa.href = WHATSAPP ? `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t.wa_text)}` : "#contato";
+    document.getElementById("mmLink").href = "/mastermind/?lang=" + lang;
     renderVideos(lang);
     try{ localStorage.setItem("lang", lang); }catch(e){}
   }
