@@ -56,7 +56,10 @@
         "pl": "Twój powód i tygodniowy czas zapisane i wysłane do sponsora."
        }
       }
-     ]
+     ],
+     "mp4": {
+      "en": "https://cdn.zinzino.com/zinzino-play-videos/business/system-pipeline-welcome/system-pipeline-welcome-en-gb.mp4"
+     }
     },
     {
      "id": "z146",
@@ -102,6 +105,7 @@
       }
      ],
      "mp4": {
+      "en": "https://cdn.zinzino.com/zinzino-play-videos/business/how-does-it-work/how-does-it-work-en-gb.mp4",
       "pl": "https://cdn.zinzino.com/zinzino-play-videos/business/how-does-it-work/how-does-it-work-pl-pl.mp4"
      }
     },
@@ -170,7 +174,10 @@
         "pl": "Jesteś w grupie zespołu, a link do sklepu jest zapisany."
        }
       }
-     ]
+     ],
+     "mp4": {
+      "en": "https://cdn.zinzino.com/zinzino-play-videos/business/introduction-and-onboarding/introduction-and-onboarding-en-gb.mp4"
+     }
     }
    ]
   },
@@ -228,7 +235,10 @@
         "pl": "Cel aktywności na 30 dni uzgodniony ze sponsorem. Cele to liczby działań, na które masz wpływ, a nie rangi."
        }
       }
-     ]
+     ],
+     "mp4": {
+      "en": "https://cdn.zinzino.com/zinzino-play-videos/business/fast-start/fast-start-en-gb.mp4"
+     }
     }
    ]
   },
@@ -286,7 +296,10 @@
         "pl": "Umiesz znaleźć główne sekcje, oficjalne slajdy i zasady marketingu."
        }
       }
-     ]
+     ],
+     "mp4": {
+      "en": "https://cdn.zinzino.com/zinzino-play-videos/business/welcome-to-the-back-office/welcome-to-the-back-office-en-gb.mp4"
+     }
     },
     {
      "id": "z1497",
@@ -332,7 +345,10 @@
         "pl": "Znasz obie ścieżki rejestracji i masz zapisaną prezentację."
        }
       }
-     ]
+     ],
+     "mp4": {
+      "en": "https://cdn.zinzino.com/zinzino-play-videos/business/back-office-partner-tools-explained/back-office-partner-tools-explained-en-gb.mp4"
+     }
     },
     {
      "id": "z1492",
@@ -391,7 +407,10 @@
         "pl": "Znasz obie ścieżki rejestracji."
        }
       }
-     ]
+     ],
+     "mp4": {
+      "en": "https://cdn.zinzino.com/zinzino-play-videos/business/how-to-enroll-a-new-customer/how-to-enroll-a-new-customer-en-gb.mp4"
+     }
     }
    ]
   },
@@ -451,6 +470,7 @@
       }
      ],
      "mp4": {
+      "en": "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept/balance-concept-en-gb.mp4",
       "pl": "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept/balance-concept-pl-pl.mp4"
      }
     },
@@ -500,6 +520,7 @@
       }
      ],
      "mp4": {
+      "en": "https://cdn.zinzino.com/zinzino-play-videos/business/how-do-i-get-paid/how-do-i-get-paid-en-gb.mp4",
       "pl": "https://cdn.zinzino.com/zinzino-play-videos/business/how-do-i-get-paid/how-do-i-get-paid-pl-pl.mp4"
      }
     },
@@ -568,7 +589,10 @@
         "pl": "Prezentacja wysłana i rozmowa follow-up umówiona."
        }
       }
-     ]
+     ],
+     "mp4": {
+      "en": "https://cdn.zinzino.com/zinzino-play-videos/business/get-started-business-presentation/get-started-business-presentation-en-gb.mp4"
+     }
     }
    ]
   },
@@ -624,6 +648,7 @@
       }
      ],
      "mp4": {
+      "en": "https://cdn.zinzino.com/zinzino-play-videos/product/how-to-take-the-balance-test/how-to-take-the-balance-test-en-gb.mp4",
       "pl": "https://cdn.zinzino.com/zinzino-play-videos/product/how-to-take-the-balance-test/how-to-take-the-balance-test-pl-pl.mp4"
      }
     },
@@ -669,6 +694,7 @@
       }
      ],
      "mp4": {
+      "en": "https://cdn.zinzino.com/zinzino-play-videos/product/reading-the-balance-test-markers/reading-the-balance-test-markers-en-gb.mp4",
       "pl": "https://cdn.zinzino.com/zinzino-play-videos/product/reading-the-balance-test-markers/reading-the-balance-test-markers-pl-pl.mp4"
      }
     },
@@ -710,7 +736,10 @@
         "pl": "Jedno zdanie zapisane."
        }
       }
-     ]
+     ],
+     "mp4": {
+      "en": "https://cdn.zinzino.com/zinzino-play-videos/product/what-makes-zinzino-balanceoil-different/what-makes-zinzino-balanceoil-different-en-gb.mp4"
+     }
     }
    ]
   },
@@ -768,7 +797,10 @@
         "pl": "Lista 50 osób."
        }
       }
-     ]
+     ],
+     "mp4": {
+      "en": "https://cdn.zinzino.com/zinzino-play-videos/business/sytem-pipeline-build-your-list/sytem-pipeline-build-your-list-en-gb.mp4"
+     }
     },
     {
      "id": "z466",
@@ -814,7 +846,10 @@
         "pl": "10 wiadomości wysłanych i odpowiedzi zanotowane."
        }
       }
-     ]
+     ],
+     "mp4": {
+      "en": "https://cdn.zinzino.com/zinzino-play-videos/business/system-pipeline-prospecting/system-pipeline-prospecting-en-gb.mp4"
+     }
     }
    ]
   },
@@ -893,7 +928,10 @@
         "pl": "Trzy cele na 90 dni z codziennymi działaniami."
        }
       }
-     ]
+     ],
+     "mp4": {
+      "en": "https://cdn.zinzino.com/zinzino-play-videos/business/executive-run/executive-run-en-gb.mp4"
+     }
     },
     {
      "id": "z463",
@@ -933,7 +971,10 @@
         "pl": "Jeden nawyk wybrany i rozpoczęty."
        }
       }
-     ]
+     ],
+     "mp4": {
+      "en": "https://cdn.zinzino.com/zinzino-play-videos/business/leadership-philosophy-with-orjan-saele/leadership-philosophy-with-orjan-saele-en-gb.mp4"
+     }
     },
     {
      "id": "z275",
@@ -977,7 +1018,10 @@
         "pl": "Jeden post opublikowany i każdy komentarz z odpowiedzią."
        }
       }
-     ]
+     ],
+     "mp4": {
+      "en": "https://cdn.zinzino.com/zinzino-play-videos/business/how-to-biuld-your-brand-online/how-to-biuld-your-brand-online-en-gb.mp4"
+     }
     }
    ]
   },
@@ -1056,7 +1100,10 @@
         "pl": "Rozmowa ze sponsorem odbyta, kolejne kroki uzgodnione."
        }
       }
-     ]
+     ],
+     "mp4": {
+      "en": "https://cdn.zinzino.com/zinzino-play-videos/business/testimonials-and-health-claims/testimonials-and-health-claims-en-gb.mp4"
+     }
     }
    ]
   },
@@ -1112,7 +1159,10 @@
         "pl": "Pytania zapisane i omówione ze sponsorem."
        }
       }
-     ]
+     ],
+     "mp4": {
+      "en": "https://cdn.zinzino.com/zinzino-play-videos/business/compensation-plan/compensation-plan-en-gb.mp4"
+     }
     }
    ]
   }
