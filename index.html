@@ -108,7 +108,7 @@
       <a href="#por-que" data-t="nav_why"></a>
       <a href="#videos" data-t="nav_videos"></a>
       <a href="#faq" data-t="nav_faq"></a>
-      <a href="#partners" data-t="nav_partners"></a>
+      <a href="/training/" data-t="nav_partners"></a>
       <a class="btn btn-green" href="#contato" data-t="nav_cta"></a>
       <div class="lang" role="group" aria-label="Idioma / Language">
         <button type="button" data-lang="en" title="English">EN</button>
@@ -175,31 +175,6 @@
   </div>
 </section>
 
-<section id="partners" style="padding-top:0">
-  <div class="wrap">
-    <h2 data-t="par_h"></h2>
-    <p class="lead" data-t="par_lead"></p>
-    <div class="courses">
-      <div class="course">
-        <span class="vnum" data-t="par1_tag"></span>
-        <h3>Zinzino Start</h3>
-        <p data-t="par1_p"></p>
-        <ul><li data-t="par1_l1"></li><li data-t="par1_l2"></li><li data-t="par1_l3"></li></ul>
-        <div class="code"><span data-t="par_code"></span> <b>1billion</b></div>
-        <a class="btn btn-green" href="/start/" data-t="par1_btn"></a>
-      </div>
-      <div class="course">
-        <span class="vnum" data-t="par2_tag"></span>
-        <h3>UK Balance Mastermind</h3>
-        <p data-t="par2_p"></p>
-        <ul><li data-t="par2_l1"></li><li data-t="par2_l2"></li><li data-t="par2_l3"></li></ul>
-        <div class="code"><span data-t="par_code"></span> <b>1billion</b></div>
-        <a class="btn btn-green" id="mmLink" href="/mastermind/" data-t="par2_btn"></a>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section id="contato" style="padding-top:0">
   <div class="wrap">
     <div class="cta">
@@ -214,7 +189,7 @@
   <div class="wrap">
     <p><b class="brand-full"></b> — <span data-t="foot1"></span></p>
     <p data-t="foot2"></p>
-    <p class="partner-links">Partners / Partnerzy: <a href="/start/">Zinzino Start</a> · <a href="/mastermind/">Mastermind</a></p>
+    <p class="partner-links">Partners / Partnerzy: <a href="/training/">Training / Szkolenia</a></p>
   </div>
 </footer>
 
@@ -281,7 +256,7 @@
       wa_text: "Cześć! Obejrzałam/em filmy na UK Balance i chcę dowiedzieć się więcej o możliwości Zinzino.",
       foot1: "Niezależny Dystrybutor Zinzino.",
       foot2: "To nie jest oficjalna strona Zinzino. Wyniki są indywidualne, a zarobki nie są gwarantowane.",
-      nav_partners: "Dla partnerów",
+      nav_partners: "Szkolenia",
       par_h: "Dla partnerów: szkolenia",
       par_lead: "Dwa osobne programy dla nowych partnerów. Zacznij od Zinzino Start, a potem przejdź do Mastermindu. Możesz swobodnie przechodzić między lekcjami.",
       par1_tag: "Krok 1 · Start",
@@ -330,7 +305,7 @@
       wa_text: "Hi! I watched the videos on UK Balance and want to know more about the Zinzino opportunity.",
       foot1: "Independent Zinzino Distributor.",
       foot2: "This is not an official Zinzino website. Individual results vary and earnings are not guaranteed.",
-      nav_partners: "For partners",
+      nav_partners: "Training",
       par_h: "For partners: training",
       par_lead: "Two separate programmes for new partners. Start with Zinzino Start, then move on to the Mastermind. You can move freely between lessons.",
       par1_tag: "Step 1 · Start",
@@ -405,7 +380,6 @@
     document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.lang === lang));
     const wa = document.getElementById("waLink");
     wa.href = WHATSAPP ? `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t.wa_text)}` : "#contato";
-    document.getElementById("mmLink").href = "/mastermind/?lang=" + lang;
     renderVideos(lang);
     try{ localStorage.setItem("lang", lang); }catch(e){}
   }
