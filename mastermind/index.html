@@ -137,23 +137,29 @@
   // Access code check (SHA-256 of the normalised code). Note: this keeps casual visitors out; it is not strong security.
   const OK = ["c669581ca7fd3c481134fb2ea5f8399034ee92bbec3c80ecf4ec632f448f5d50", "7b877199f841c47f6e9f605c8cfb9c9b635ef4eb9fbd44f1104f839834942477"]; // sha256 of "zinzino1billion" / "1billion"
   const U = {
-   en:{intro:"10 days, 30 short lessons and real tasks. Enter the access code from your sponsor.",code:"Access code",enter:"Enter",logout:"Log out",
+   en:{intro:"10 days, 31 short lessons and real tasks. Enter the access code from your sponsor.",code:"Access code",enter:"Enter",logout:"Log out",
      err:"That code doesn't match. Ask your sponsor for the access code.",day:"Day",lesson:"Lesson",of:"of",soonT:"Video coming soon",play:"Play video",watch:"Videos for this lesson",soonP:"Until it's recorded, read the lesson below.",read:"Read the lesson",
      keys:"Key points",tasks:"Your tasks",doneWhen:"Done when:",completed:"Completed ✓",next:"Next lesson →",finish:"Finish the programme",doneNext:"Done — next lesson →",
      good:"Great work. On to the next step.",wait:"Tick the tasks when you've done them — that's where the results come from. You can still look ahead and come back.",
      finT:"You did it — 10 days of real work.",finP:"Now the most important step: book a call with your sponsor. Bring your numbers, your top takeaways and your 90-day goals.",
      foot:"Independent Zinzino Partner training. Not an official Zinzino website. Products are food supplements, not medicines; results vary and earnings are not guaranteed. Programme distilled from the Leader Hour 10-day mastermind."},
-   pl:{intro:"10 dni, 30 krótkich lekcji i prawdziwe zadania. Wpisz kod dostępu od swojego sponsora.",code:"Kod dostępu",enter:"Wejdź",logout:"Wyloguj",
+   pl:{intro:"10 dni, 31 krótkich lekcji i prawdziwe zadania. Wpisz kod dostępu od swojego sponsora.",code:"Kod dostępu",enter:"Wejdź",logout:"Wyloguj",
      err:"Ten kod nie pasuje. Poproś sponsora o kod dostępu.",day:"Dzień",lesson:"Lekcja",of:"z",soonT:"Wideo już wkrótce",play:"Odtwórz wideo",watch:"Wideo do tej lekcji",soonP:"Zanim zostanie nagrane, przeczytaj lekcję poniżej.",read:"Czytaj lekcję",
      keys:"Najważniejsze punkty",tasks:"Twoje zadania",doneWhen:"Gotowe, gdy:",completed:"Ukończone ✓",next:"Następna lekcja →",finish:"Zakończ program",doneNext:"Zrobione — następna lekcja →",
      good:"Świetna robota. Przechodzimy dalej.",wait:"Zaznacz zadania, gdy je zrobisz — to w nich są wyniki. Możesz też zajrzeć dalej i wrócić.",
      finT:"Udało się — 10 dni prawdziwej pracy.",finP:"Teraz najważniejszy krok: umów rozmowę ze swoim sponsorem. Przynieś swoje liczby, najważniejsze wnioski i cele na 90 dni.",
-     foot:"Szkolenie niezależnego Partnera Zinzino. To nie jest oficjalna strona Zinzino. Produkty są suplementami diety, nie lekami; wyniki są różne, a zarobki nie są gwarantowane. Program oparty na 10-dniowym mastermindzie Leader Hour."}};
+     foot:"Szkolenie niezależnego Partnera Zinzino. To nie jest oficjalna strona Zinzino. Produkty są suplementami diety, nie lekami; wyniki są różne, a zarobki nie są gwarantowane. Program oparty na 10-dniowym mastermindzie Leader Hour."},
+   lt:{intro:"10 dienų, 31 trumpa pamoka ir tikros užduotys. Įvesk prieigos kodą iš savo sponsoriaus.",code:"Prieigos kodas",enter:"Įeiti",logout:"Atsijungti",
+     err:"Kodas netinka. Paprašyk sponsoriaus prieigos kodo.",day:"Diena",lesson:"Pamoka",of:"iš",soonT:"Video netrukus",play:"Paleisti video",watch:"Video šiai pamokai",soonP:"Kol video neįrašytas, perskaityk pamoką žemiau.",read:"Skaityti pamoką",
+     keys:"Svarbiausi punktai",tasks:"Tavo užduotys",doneWhen:"Padaryta, kai:",completed:"Baigta ✓",next:"Kita pamoka →",finish:"Baigti programą",doneNext:"Padaryta — kita pamoka →",
+     good:"Puikus darbas. Einam toliau.",wait:"Pažymėk užduotis, kai jas padarysi — rezultatai ateina iš jų. Gali pažiūrėti ir į priekį, o paskui grįžti.",
+     finT:"Tau pavyko — 10 dienų tikro darbo.",finP:"Dabar svarbiausias žingsnis: susitark pokalbį su savo sponsoriumi. Atsinešk savo skaičius, svarbiausias įžvalgas ir savo pirmos grupės planą.",
+     foot:"Nepriklausomo Zinzino partnerio mokymai. Tai ne oficiali Zinzino svetainė. Produktai yra maisto papildai, ne vaistai; rezultatai skiriasi, pajamos negarantuojamos."}};
   const qs = new URLSearchParams(location.search).get("lang");
   let LANG = (U[qs] && qs) || localStorage.getItem("ukbm-lang") || ((navigator.language||"").startsWith("pl") ? "pl" : "en");
   const tr = k => U[LANG][k];
   function applyUI(){
-    document.documentElement.lang = LANG === "pl" ? "pl" : "en-GB";
+    document.documentElement.lang = LANG === "en" ? "en-GB" : LANG;
     document.querySelectorAll("[data-u]").forEach(e => e.textContent = tr(e.dataset.u));
     document.querySelectorAll("[data-ph]").forEach(e => { e.placeholder = tr(e.dataset.ph); e.setAttribute("aria-label", tr(e.dataset.ph)); });
     document.querySelectorAll(".lg button").forEach(b => b.classList.toggle("on", b.dataset.lang === LANG));
@@ -249,7 +255,9 @@
         a.onclick = () => {
           lk.querySelectorAll(".lnk").forEach(b => b.classList.toggle("on", b === a));
           box.hidden = false;
-          box.innerHTML = `<iframe src="${x.zp ? `https://www.zinzinoplay.com/en/watch/${x.zp}` : x.url}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+          const xm = x.mp4 && x.mp4[LANG];
+          box.innerHTML = xm ? `<video src="${xm}" controls autoplay playsinline></video>`
+            : `<iframe src="${x.zp ? `https://www.zinzinoplay.com/en/watch/${x.zp}` : x.url}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
           box.firstElementChild.title = L(x.title);
           box.scrollIntoView({behavior:"smooth", block:"center"});
         };
