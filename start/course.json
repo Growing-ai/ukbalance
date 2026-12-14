@@ -1,20 +1,24 @@
 {
  "langs": [
-  "en"
+  "en",
+  "pl"
  ],
  "days": [
   {
    "title": {
-    "en": "Welcome"
+    "en": "Welcome",
+    "pl": "Witamy"
    },
    "goal": {
-    "en": "Understand what Zinzino is, how the business works and how your first weeks will look."
+    "en": "Understand what Zinzino is, how the business works and how your first weeks will look.",
+    "pl": "Zrozum, czym jest Zinzino, jak działa ten biznes i jak będą wyglądać Twoje pierwsze tygodnie."
    },
    "steps": [
     {
      "id": "z507",
      "title": {
-      "en": "Get started — Welcome"
+      "en": "Get started — Welcome",
+      "pl": "Zaczynamy — Witamy"
      },
      "zp": 507,
      "min": 3,
@@ -23,22 +27,33 @@
        "Welcome to your Zinzino business",
        "What the Get Started system is",
        "How to move through it step by step"
+      ],
+      "pl": [
+       "Witamy w Twoim biznesie Zinzino",
+       "Czym jest system Get Started",
+       "Jak przejść przez niego krok po kroku"
       ]
      },
      "tasks": [
       {
        "title": {
-        "en": "Write your starting point"
+        "en": "Write your starting point",
+        "pl": "Zapisz swój punkt startowy"
        },
        "minutes": 5,
        "steps": {
         "en": [
          "Write why you joined, in one sentence",
          "Write how much time a week you will give the business"
+        ],
+        "pl": [
+         "Napisz jednym zdaniem, dlaczego dołączasz",
+         "Napisz, ile czasu w tygodniu poświęcisz na biznes"
         ]
        },
        "deliverable": {
-        "en": "Your reason and weekly time, written down and sent to your sponsor."
+        "en": "Your reason and weekly time, written down and sent to your sponsor.",
+        "pl": "Twój powód i tygodniowy czas zapisane i wysłane do sponsora."
        }
       }
      ]
@@ -46,7 +61,8 @@
     {
      "id": "z146",
      "title": {
-      "en": "How does it work?"
+      "en": "How does it work?",
+      "pl": "Jak to działa?"
      },
      "zp": 146,
      "min": 2,
@@ -55,22 +71,33 @@
        "Customers buy through you",
        "Partners build a team",
        "Income comes from both"
+      ],
+      "pl": [
+       "Klienci kupują przez Ciebie",
+       "Partnerzy budują zespół",
+       "Dochód pochodzi z obu źródeł"
       ]
      },
      "tasks": [
       {
        "title": {
-        "en": "Explain it in one minute"
+        "en": "Explain it in one minute",
+        "pl": "Wyjaśnij to w minutę"
        },
        "minutes": 10,
        "steps": {
         "en": [
          "Explain the business model out loud in one minute",
          "Record it on your phone and listen back"
+        ],
+        "pl": [
+         "Wyjaśnij na głos model biznesowy w jedną minutę",
+         "Nagraj to telefonem i odsłuchaj"
         ]
        },
        "deliverable": {
-        "en": "You can explain how it works in one minute."
+        "en": "You can explain how it works in one minute.",
+        "pl": "Umiesz wyjaśnić, jak to działa, w jedną minutę."
        }
       }
      ],
@@ -81,7 +108,8 @@
     {
      "id": "z213",
      "title": {
-      "en": "Introduction and onboarding"
+      "en": "Introduction and onboarding",
+      "pl": "Wprowadzenie i onboarding"
      },
      "zp": 213,
      "min": 7,
@@ -90,22 +118,56 @@
        "How onboarding works",
        "Your sponsor's role",
        "What to do in your first days"
+      ],
+      "pl": [
+       "Jak wygląda onboarding",
+       "Rola Twojego sponsora",
+       "Co robić w pierwszych dniach"
       ]
      },
      "tasks": [
       {
        "title": {
-        "en": "Book your welcome call"
+        "en": "Book your welcome call",
+        "pl": "Umów rozmowę powitalną"
        },
        "minutes": 5,
        "steps": {
         "en": [
          "Message your sponsor",
          "Book a 30-minute welcome call this week"
+        ],
+        "pl": [
+         "Napisz do swojego sponsora",
+         "Umów 30-minutową rozmowę powitalną w tym tygodniu"
         ]
        },
        "deliverable": {
-        "en": "A welcome call with your sponsor in the calendar."
+        "en": "A welcome call with your sponsor in the calendar.",
+        "pl": "Rozmowa powitalna ze sponsorem wpisana w kalendarz."
+       }
+      },
+      {
+       "title": {
+        "en": "Join your team and set up",
+        "pl": "Dołącz do zespołu i przygotuj się"
+       },
+       "minutes": 15,
+       "steps": {
+        "en": [
+         "Join your sponsor's or team's chat group (WhatsApp, Messenger — whatever your team uses)",
+         "Follow the official Zinzino account on Instagram",
+         "Save your own shop link in your phone: zinzino.com/ + your ID (you find the ID in the back office next to your name)"
+        ],
+        "pl": [
+         "Dołącz do grupy czatowej sponsora lub zespołu (WhatsApp, Messenger — czego używa Twój zespół)",
+         "Obserwuj oficjalne konto Zinzino na Instagramie",
+         "Zapisz w telefonie link do swojego sklepu: zinzino.com/ + Twój ID (ID znajdziesz w Back Office obok swojego imienia)"
+        ]
+       },
+       "deliverable": {
+        "en": "You're in your team group and your shop link is saved.",
+        "pl": "Jesteś w grupie zespołu, a link do sklepu jest zapisany."
        }
       }
      ]
@@ -114,16 +176,19 @@
   },
   {
    "title": {
-    "en": "Your first 30 days"
+    "en": "Your first 30 days",
+    "pl": "Twoje pierwsze 30 dni"
    },
    "goal": {
-    "en": "Know the Fast Start programme and what to achieve in your first month."
+    "en": "Know the Fast Start programme and what to achieve in your first month.",
+    "pl": "Poznaj program Fast Start i to, co osiągnąć w pierwszym miesiącu."
    },
    "steps": [
     {
      "id": "z265",
      "title": {
-      "en": "Fast Start"
+      "en": "Fast Start",
+      "pl": "Fast Start"
      },
      "zp": 265,
      "min": 14,
@@ -132,23 +197,35 @@
        "The Fast Start bonuses",
        "What counts in your first period",
        "How to plan your first customers and partners"
+      ],
+      "pl": [
+       "Bonusy Fast Start",
+       "Co się liczy w pierwszym okresie",
+       "Jak zaplanować pierwszych klientów i partnerów"
       ]
      },
      "tasks": [
       {
        "title": {
-        "en": "Set your Fast Start goal"
+        "en": "Set your 30-day activity goal",
+        "pl": "Ustal cel aktywności na 30 dni"
        },
        "minutes": 15,
        "steps": {
         "en": [
-         "Write how many customers you aim for in 30 days",
-         "Write how many partners you aim for",
-         "Agree the goal with your sponsor"
+         "Write your daily numbers for the next 30 days: contacts, invitations, presentations, follow-ups",
+         "Put your daily 15-minute blocks in your calendar",
+         "Agree the numbers with your sponsor"
+        ],
+        "pl": [
+         "Zapisz swoje dzienne liczby na najbliższe 30 dni: kontakty, zaproszenia, prezentacje, follow-upy",
+         "Wpisz codzienne 15-minutowe bloki do kalendarza",
+         "Uzgodnij liczby ze sponsorem"
         ]
        },
        "deliverable": {
-        "en": "A written 30-day goal agreed with your sponsor."
+        "en": "A 30-day activity goal agreed with your sponsor. Goals are activity numbers you control, not ranks.",
+        "pl": "Cel aktywności na 30 dni uzgodniony ze sponsorem. Cele to liczby działań, na które masz wpływ, a nie rangi."
        }
       }
      ]
@@ -157,16 +234,19 @@
   },
   {
    "title": {
-    "en": "Your tools"
+    "en": "Your tools",
+    "pl": "Twoje narzędzia"
    },
    "goal": {
-    "en": "Master the back office and enroll your first customer."
+    "en": "Master the back office and enroll your first customer.",
+    "pl": "Opanuj Back Office i zarejestruj pierwszego klienta."
    },
    "steps": [
     {
      "id": "z1498",
      "title": {
-      "en": "Welcome to the Back Office"
+      "en": "Welcome to the Back Office",
+      "pl": "Witamy w Back Office"
      },
      "zp": 1498,
      "min": 4,
@@ -175,22 +255,35 @@
        "Logging in",
        "Where everything is",
        "Your dashboard"
+      ],
+      "pl": [
+       "Logowanie",
+       "Gdzie co jest",
+       "Twój pulpit"
       ]
      },
      "tasks": [
       {
        "title": {
-        "en": "Log in and look around"
+        "en": "Log in and look around",
+        "pl": "Zaloguj się i rozejrzyj"
        },
        "minutes": 10,
        "steps": {
         "en": [
          "Log in to your back office",
-         "Find: orders, customers, team, file library"
+         "Find: orders, customers, team, file library",
+         "In the document library, find the official presentation slides and the 'Marketing rules and ethic guidelines'"
+        ],
+        "pl": [
+         "Zaloguj się do swojego Back Office",
+         "Znajdź: zamówienia, klientów, zespół, bibliotekę plików",
+         "W bibliotece dokumentów znajdź oficjalne slajdy prezentacji i „Marketing rules and ethic guidelines”"
         ]
        },
        "deliverable": {
-        "en": "You can find the four main sections."
+        "en": "You can find the main sections, the official slides and the marketing rules.",
+        "pl": "Umiesz znaleźć główne sekcje, oficjalne slajdy i zasady marketingu."
        }
       }
      ]
@@ -198,7 +291,8 @@
     {
      "id": "z1497",
      "title": {
-      "en": "Back Office partner tools"
+      "en": "Back Office partner tools",
+      "pl": "Narzędzia partnera w Back Office"
      },
      "zp": 1497,
      "min": 6,
@@ -207,12 +301,18 @@
        "Tools for registering customers and partners",
        "Reports on your team",
        "Marketing materials"
+      ],
+      "pl": [
+       "Narzędzia do rejestracji klientów i partnerów",
+       "Raporty o Twoim zespole",
+       "Materiały marketingowe"
       ]
      },
      "tasks": [
       {
        "title": {
-        "en": "Practise registering"
+        "en": "Practise registering",
+        "pl": "Przećwicz rejestrację"
        },
        "minutes": 15,
        "steps": {
@@ -220,10 +320,16 @@
          "Find where you register a customer",
          "Find where you register a partner",
          "Download the presentation to your computer"
+        ],
+        "pl": [
+         "Znajdź, gdzie rejestrujesz klienta",
+         "Znajdź, gdzie rejestrujesz partnera",
+         "Pobierz prezentację na swój komputer"
         ]
        },
        "deliverable": {
-        "en": "You know both registration paths and have the presentation saved."
+        "en": "You know both registration paths and have the presentation saved.",
+        "pl": "Znasz obie ścieżki rejestracji i masz zapisaną prezentację."
        }
       }
      ]
@@ -231,7 +337,8 @@
     {
      "id": "z1492",
      "title": {
-      "en": "How to enroll a Customer (and a Partner)"
+      "en": "How to enroll a Customer (and a Partner)",
+      "pl": "Jak zarejestrować klienta (i partnera)"
      },
      "zp": 1492,
      "min": 2,
@@ -239,35 +346,49 @@
       "en": [
        "Step-by-step customer registration",
        "Choosing the right package"
+      ],
+      "pl": [
+       "Rejestracja klienta krok po kroku",
+       "Wybór odpowiedniego pakietu"
       ]
      },
      "tasks": [
       {
        "title": {
-        "en": "Practise a customer enrolment"
+        "en": "Practise a customer enrolment",
+        "pl": "Przećwicz rejestrację klienta"
        },
        "minutes": 10,
        "steps": {
         "en": [
          "Go through the steps up to the final confirmation (don't submit)"
+        ],
+        "pl": [
+         "Przejdź przez kroki aż do końcowego potwierdzenia (nie wysyłaj)"
         ]
        },
        "deliverable": {
-        "en": "You can enroll a customer calmly."
+        "en": "You can enroll a customer calmly.",
+        "pl": "Umiesz spokojnie zarejestrować klienta."
        }
       },
       {
        "title": {
-        "en": "Find the partner enrolment"
+        "en": "Find the partner enrolment",
+        "pl": "Znajdź rejestrację partnera"
        },
        "minutes": 5,
        "steps": {
         "en": [
          "Find where you enroll a partner — it works the same way"
+        ],
+        "pl": [
+         "Znajdź, gdzie rejestrujesz partnera — działa to tak samo"
         ]
        },
        "deliverable": {
-        "en": "You know both enrolment paths."
+        "en": "You know both enrolment paths.",
+        "pl": "Znasz obie ścieżki rejestracji."
        }
       }
      ]
@@ -276,16 +397,19 @@
   },
   {
    "title": {
-    "en": "The presentation"
+    "en": "The presentation",
+    "pl": "Prezentacja"
    },
    "goal": {
-    "en": "Watch the official presentations so you can show them, not explain everything yourself."
+    "en": "Watch the official presentations so you can show them instead of explaining everything yourself: send a video, invite to an event, or connect people with your sponsor.",
+    "pl": "Obejrzyj oficjalne prezentacje, żeby je pokazywać zamiast wszystko tłumaczyć samodzielnie: wyślij wideo, zaproś na wydarzenie albo połącz ludzi ze swoim sponsorem."
    },
    "steps": [
     {
      "id": "z86",
      "title": {
-      "en": "Balance Concept explained"
+      "en": "Balance Concept explained",
+      "pl": "Koncepcja Balance w pigułce"
      },
      "zp": 86,
      "min": 5,
@@ -294,12 +418,18 @@
        "Test — balance — retest",
        "The omega-6 to omega-3 balance",
        "The 120-day protocol"
+      ],
+      "pl": [
+       "Test — balans — ponowny test",
+       "Równowaga omega-6 do omega-3",
+       "Protokół 120 dni"
       ]
      },
      "tasks": [
       {
        "title": {
-        "en": "Say the concept in two minutes"
+        "en": "Say the concept in two minutes",
+        "pl": "Opowiedz koncepcję w dwie minuty"
        },
        "minutes": 15,
        "steps": {
@@ -307,18 +437,77 @@
          "Watch the video twice",
          "Explain the concept in two minutes in your own words",
          "Never say a product cures anything"
+        ],
+        "pl": [
+         "Obejrzyj wideo dwa razy",
+         "Wyjaśnij koncepcję w dwie minuty własnymi słowami",
+         "Nigdy nie mów, że produkt cokolwiek leczy"
         ]
        },
        "deliverable": {
-        "en": "You can explain the concept in two minutes."
+        "en": "You can explain the concept in two minutes.",
+        "pl": "Umiesz wyjaśnić koncepcję w dwie minuty."
        }
       }
-     ]
+     ],
+     "mp4": {
+      "pl": "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept/balance-concept-pl-pl.mp4"
+     }
+    },
+    {
+     "id": "z145",
+     "title": {
+      "en": "How do I get paid? (short)",
+      "pl": "Jak zarabiam? (w skrócie)"
+     },
+     "zp": 145,
+     "min": 2,
+     "slides": {
+      "en": [
+       "You earn commission on your own sales",
+       "If you build a team (optional), also on its sales",
+       "No amounts from your head — show the official income disclosure"
+      ],
+      "pl": [
+       "Zarabiasz prowizję od własnej sprzedaży",
+       "Jeśli budujesz zespół (opcjonalnie), także od jego sprzedaży",
+       "Żadnych kwot z głowy — pokaż oficjalne zestawienie dochodów (income disclosure)"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "The business in one minute",
+        "pl": "Biznes w jedną minutę"
+       },
+       "minutes": 10,
+       "steps": {
+        "en": [
+         "Learn it: 'You get distributor rights and earn commission on your own sales. If you want to build a team — that's optional — you also earn on your team's sales. And so you don't have to be a salesperson, there's training and a system.'",
+         "If someone asks 'How much do you earn?': no number — show Zinzino's official income disclosure",
+         "Want every detail? The full compensation plan is an optional extra at the end of this course"
+        ],
+        "pl": [
+         "Naucz się: „Dostajesz prawa dystrybutora i zarabiasz prowizję od własnej sprzedaży. Jeśli chcesz budować zespół — to opcjonalne — zarabiasz też na sprzedaży zespołu. A żeby nie trzeba było być sprzedawcą, są szkolenia i system.”",
+         "Jeśli ktoś zapyta „Ile zarabiasz?”: żadnej liczby — pokaż oficjalne zestawienie dochodów (income disclosure) Zinzino",
+         "Chcesz znać każdy szczegół? Pełny plan wynagrodzeń to opcjonalny dodatek na końcu tego kursu"
+        ]
+       },
+       "deliverable": {
+        "en": "You can explain how you earn in one minute, without amounts.",
+        "pl": "Umiesz w minutę wyjaśnić, jak zarabiasz, bez podawania kwot."
+       }
+      }
+     ],
+     "mp4": {
+      "pl": "https://cdn.zinzino.com/zinzino-play-videos/business/how-do-i-get-paid/how-do-i-get-paid-pl-pl.mp4"
+     }
     },
     {
      "id": "z271",
      "title": {
-      "en": "Business Presentation"
+      "en": "Business Presentation",
+      "pl": "Prezentacja biznesowa"
      },
      "zp": 271,
      "min": 31,
@@ -327,12 +516,18 @@
        "The official business presentation",
        "Watch it fully once",
        "Then use it with prospects"
+      ],
+      "pl": [
+       "Oficjalna prezentacja biznesowa",
+       "Obejrzyj ją raz w całości",
+       "Potem używaj jej w rozmowach z potencjalnymi osobami"
       ]
      },
      "tasks": [
       {
        "title": {
-        "en": "Watch and note questions"
+        "en": "Watch and note questions",
+        "pl": "Obejrzyj i zapisz pytania"
        },
        "minutes": 40,
        "steps": {
@@ -340,25 +535,37 @@
          "Watch the whole presentation",
          "Write down at least two questions",
          "Ask your sponsor on your next call"
+        ],
+        "pl": [
+         "Obejrzyj całą prezentację",
+         "Zapisz co najmniej dwa pytania",
+         "Zadaj je sponsorowi przy następnej rozmowie"
         ]
        },
        "deliverable": {
-        "en": "Presentation watched, questions written."
+        "en": "Presentation watched, questions written.",
+        "pl": "Prezentacja obejrzana, pytania zapisane."
        }
       },
       {
        "title": {
-        "en": "Send it to one person"
+        "en": "Send it to one person",
+        "pl": "Wyślij ją jednej osobie"
        },
        "minutes": 10,
        "steps": {
         "en": [
          "Pick one person who showed interest",
          "Send the presentation and book a call to talk about it"
+        ],
+        "pl": [
+         "Wybierz jedną osobę, która okazała zainteresowanie",
+         "Wyślij prezentację i umów rozmowę, żeby ją omówić"
         ]
        },
        "deliverable": {
-        "en": "Presentation sent and a follow-up call booked."
+        "en": "Presentation sent and a follow-up call booked.",
+        "pl": "Prezentacja wysłana i rozmowa follow-up umówiona."
        }
       }
      ]
@@ -367,16 +574,19 @@
   },
   {
    "title": {
-    "en": "Products and the test"
+    "en": "Products and the test",
+    "pl": "Produkty i test"
    },
    "goal": {
-    "en": "Understand the test and the core products well enough to help customers."
+    "en": "Understand the test and the core products well enough to help customers.",
+    "pl": "Zrozum test i kluczowe produkty na tyle, by pomagać klientom."
    },
    "steps": [
     {
      "id": "z143",
      "title": {
-      "en": "How to take the BalanceTest"
+      "en": "How to take the BalanceTest",
+      "pl": "Jak wykonać BalanceTest"
      },
      "zp": 143,
      "min": 2,
@@ -385,29 +595,43 @@
        "Finger prick, a few drops",
        "Name and date on the code",
        "Post it to the lab"
+      ],
+      "pl": [
+       "Nakłucie palca, kilka kropli",
+       "Imię i data na kodzie",
+       "Wyślij pocztą do laboratorium"
       ]
      },
      "tasks": [
       {
        "title": {
-        "en": "Be ready to guide a test"
+        "en": "Be ready to guide a test",
+        "pl": "Przygotuj się do prowadzenia testu"
        },
        "minutes": 10,
        "steps": {
         "en": [
          "Watch it so you can guide a customer through the test"
+        ],
+        "pl": [
+         "Obejrzyj wideo, żeby umieć przeprowadzić klienta przez test"
         ]
        },
        "deliverable": {
-        "en": "You can guide a customer through the test."
+        "en": "You can guide a customer through the test.",
+        "pl": "Umiesz przeprowadzić klienta przez test."
        }
       }
-     ]
+     ],
+     "mp4": {
+      "pl": "https://cdn.zinzino.com/zinzino-play-videos/product/how-to-take-the-balance-test/how-to-take-the-balance-test-pl-pl.mp4"
+     }
     },
     {
      "id": "z1326",
      "title": {
-      "en": "Reading the BalanceTest markers"
+      "en": "Reading the BalanceTest markers",
+      "pl": "Odczytywanie markerów BalanceTest"
      },
      "zp": 1326,
      "min": 2,
@@ -416,29 +640,43 @@
        "Omega-6:3 balance",
        "Omega-3 index",
        "What the numbers mean"
+      ],
+      "pl": [
+       "Równowaga omega-6:3",
+       "Indeks omega-3",
+       "Co oznaczają liczby"
       ]
      },
      "tasks": [
       {
        "title": {
-        "en": "Read your own result"
+        "en": "Read your own result",
+        "pl": "Odczytaj swój wynik"
        },
        "minutes": 10,
        "steps": {
         "en": [
          "Open your own (or a sample) test result and name the key markers"
+        ],
+        "pl": [
+         "Otwórz swój (lub przykładowy) wynik testu i nazwij kluczowe markery"
         ]
        },
        "deliverable": {
-        "en": "You can name the key markers."
+        "en": "You can name the key markers.",
+        "pl": "Umiesz nazwać kluczowe markery."
        }
       }
-     ]
+     ],
+     "mp4": {
+      "pl": "https://cdn.zinzino.com/zinzino-play-videos/product/reading-the-balance-test-markers/reading-the-balance-test-markers-pl-pl.mp4"
+     }
     },
     {
      "id": "z1426",
      "title": {
-      "en": "What makes BalanceOil+ different"
+      "en": "What makes BalanceOil+ different",
+      "pl": "Czym wyróżnia się BalanceOil+"
      },
      "zp": 1426,
      "min": 1,
@@ -446,21 +684,30 @@
       "en": [
        "Fish oil + olive oil",
        "Polyphenols protect the oil"
+      ],
+      "pl": [
+       "Olej rybi + oliwa z oliwek",
+       "Polifenole chronią olej"
       ]
      },
      "tasks": [
       {
        "title": {
-        "en": "One-sentence difference"
+        "en": "One-sentence difference",
+        "pl": "Różnica w jednym zdaniu"
        },
        "minutes": 5,
        "steps": {
         "en": [
          "Write in one sentence what makes the oil different"
+        ],
+        "pl": [
+         "Napisz jednym zdaniem, czym wyróżnia się ten olej"
         ]
        },
        "deliverable": {
-        "en": "One sentence written."
+        "en": "One sentence written.",
+        "pl": "Jedno zdanie zapisane."
        }
       }
      ]
@@ -469,16 +716,19 @@
   },
   {
    "title": {
-    "en": "Your list and prospecting"
+    "en": "Your list and prospecting",
+    "pl": "Twoja lista i prospecting"
    },
    "goal": {
-    "en": "Build your contact list and start real conversations."
+    "en": "Build your contact list and start real conversations.",
+    "pl": "Zbuduj listę kontaktów i zacznij prawdziwe rozmowy."
    },
    "steps": [
     {
      "id": "z467",
      "title": {
-      "en": "Build your list"
+      "en": "Build your list",
+      "pl": "Zbuduj swoją listę"
      },
      "zp": 467,
      "min": 8,
@@ -487,12 +737,18 @@
        "Everyone you know is a name",
        "Don't judge, just write",
        "Keep adding names"
+      ],
+      "pl": [
+       "Każda znana Ci osoba to nazwisko na liście",
+       "Nie oceniaj, po prostu zapisuj",
+       "Ciągle dopisuj nowe osoby"
       ]
      },
      "tasks": [
       {
        "title": {
-        "en": "Write 50 names"
+        "en": "Write 50 names",
+        "pl": "Zapisz 50 osób"
        },
        "minutes": 45,
        "steps": {
@@ -500,10 +756,16 @@
          "Open notes or a spreadsheet",
          "Write 50 names: family, friends, colleagues, social media",
          "Don't contact them yet"
+        ],
+        "pl": [
+         "Otwórz notatki lub arkusz kalkulacyjny",
+         "Zapisz 50 osób: rodzina, przyjaciele, współpracownicy, media społecznościowe",
+         "Jeszcze się z nimi nie kontaktuj"
         ]
        },
        "deliverable": {
-        "en": "A list of 50 names."
+        "en": "A list of 50 names.",
+        "pl": "Lista 50 osób."
        }
       }
      ]
@@ -511,7 +773,8 @@
     {
      "id": "z466",
      "title": {
-      "en": "Prospecting"
+      "en": "Prospecting",
+      "pl": "Prospecting"
      },
      "zp": 466,
      "min": 11,
@@ -520,12 +783,18 @@
        "Start with a human message",
        "Listen for needs",
        "Offer help, then a video or meeting"
+      ],
+      "pl": [
+       "Zacznij od ludzkiej wiadomości",
+       "Wsłuchuj się w potrzeby",
+       "Zaproponuj pomoc, potem wideo lub spotkanie"
       ]
      },
      "tasks": [
       {
        "title": {
-        "en": "Send your first 10 messages"
+        "en": "Send your first 10 messages",
+        "pl": "Wyślij pierwsze 10 wiadomości"
        },
        "minutes": 20,
        "steps": {
@@ -533,10 +802,16 @@
          "Pick 10 names from your list",
          "Send a short, personal message: 'Hi, how are you?'",
          "Note who replied"
+        ],
+        "pl": [
+         "Wybierz 10 osób ze swojej listy",
+         "Wyślij krótką, osobistą wiadomość: „Cześć, co u Ciebie?”",
+         "Zanotuj, kto odpisał"
         ]
        },
        "deliverable": {
-        "en": "10 messages sent and replies noted."
+        "en": "10 messages sent and replies noted.",
+        "pl": "10 wiadomości wysłanych i odpowiedzi zanotowane."
        }
       }
      ]
@@ -545,16 +820,19 @@
   },
   {
    "title": {
-    "en": "Growth and leadership"
+    "en": "Growth and leadership",
+    "pl": "Rozwój i przywództwo"
    },
    "goal": {
-    "en": "See where the business can lead, set goals and lead by example."
+    "en": "See where the business can lead, set goals and lead by example.",
+    "pl": "Zobacz, dokąd może prowadzić ten biznes, wyznacz cele i prowadź własnym przykładem."
    },
    "steps": [
     {
      "id": "z266",
      "title": {
-      "en": "Executive Run"
+      "en": "Executive Run",
+      "pl": "Executive Run"
      },
      "zp": 266,
      "min": 24,
@@ -563,27 +841,39 @@
        "The path to Executive",
        "What it takes",
        "Why speed matters"
+      ],
+      "pl": [
+       "Droga do Executive",
+       "Czego to wymaga",
+       "Dlaczego tempo ma znaczenie"
       ]
      },
      "tasks": [
       {
        "title": {
-        "en": "Plan your Executive Run"
+        "en": "Understand the path, set activity goals",
+        "pl": "Zrozum drogę, ustal cele aktywności"
        },
        "minutes": 20,
        "steps": {
         "en": [
-         "Write what Executive means for you",
-         "Agree a target date with your sponsor"
+         "Write what you took from the video",
+         "Set your goals as activity numbers you control (contacts, presentations, follow-ups) — ranks are a result, never buy anything for a rank"
+        ],
+        "pl": [
+         "Zapisz, co wynosisz z tego wideo",
+         "Ustal cele jako liczby działań, na które masz wpływ (kontakty, prezentacje, follow-upy) — rangi są efektem, nigdy nie kupuj niczego dla rangi"
         ]
        },
        "deliverable": {
-        "en": "A written Executive target date."
+        "en": "Activity goals written and shared with your sponsor.",
+        "pl": "Cele aktywności zapisane i udostępnione sponsorowi."
        }
       },
       {
        "title": {
-        "en": "Write your 90-day goals"
+        "en": "Write your 90-day goals",
+        "pl": "Zapisz cele na 90 dni"
        },
        "minutes": 20,
        "steps": {
@@ -591,10 +881,16 @@
          "Write 3 goals for the next 90 days",
          "Write the daily action behind each",
          "Share them with your sponsor"
+        ],
+        "pl": [
+         "Zapisz 3 cele na najbliższe 90 dni",
+         "Zapisz codzienne działanie stojące za każdym z nich",
+         "Podziel się nimi ze sponsorem"
         ]
        },
        "deliverable": {
-        "en": "Three 90-day goals with daily actions."
+        "en": "Three 90-day goals with daily actions.",
+        "pl": "Trzy cele na 90 dni z codziennymi działaniami."
        }
       }
      ]
@@ -602,7 +898,8 @@
     {
      "id": "z463",
      "title": {
-      "en": "Leadership philosophy (Ørjan Sæle)"
+      "en": "Leadership philosophy (Ørjan Sæle)",
+      "pl": "Filozofia przywództwa (Ørjan Sæle)"
      },
      "zp": 463,
      "min": 7,
@@ -610,21 +907,30 @@
       "en": [
        "Lead by example",
        "Serve your team"
+      ],
+      "pl": [
+       "Prowadź własnym przykładem",
+       "Służ swojemu zespołowi"
       ]
      },
      "tasks": [
       {
        "title": {
-        "en": "One leadership habit"
+        "en": "One leadership habit",
+        "pl": "Jeden nawyk lidera"
        },
        "minutes": 5,
        "steps": {
         "en": [
          "Choose one leadership habit and start it this week"
+        ],
+        "pl": [
+         "Wybierz jeden nawyk lidera i zacznij go w tym tygodniu"
         ]
        },
        "deliverable": {
-        "en": "One habit chosen and started."
+        "en": "One habit chosen and started.",
+        "pl": "Jeden nawyk wybrany i rozpoczęty."
        }
       }
      ]
@@ -632,7 +938,8 @@
     {
      "id": "z275",
      "title": {
-      "en": "How to build your brand online"
+      "en": "How to build your brand online",
+      "pl": "Jak budować swoją markę w internecie"
      },
      "zp": 275,
      "min": 11,
@@ -641,22 +948,33 @@
        "Be yourself online",
        "Share your life and results honestly",
        "Consistency beats perfection"
+      ],
+      "pl": [
+       "Bądź sobą w sieci",
+       "Dziel się swoim życiem i wynikami uczciwie",
+       "Regularność wygrywa z perfekcją"
       ]
      },
      "tasks": [
       {
        "title": {
-        "en": "Make your first post"
+        "en": "Make your first post",
+        "pl": "Opublikuj pierwszy post"
        },
        "minutes": 20,
        "steps": {
         "en": [
          "Post one honest, personal post (no product claims)",
          "Reply to everyone who comments"
+        ],
+        "pl": [
+         "Opublikuj jeden szczery, osobisty post (bez obietnic dotyczących produktów)",
+         "Odpowiedz każdemu, kto skomentuje"
         ]
        },
        "deliverable": {
-        "en": "One post published and every comment answered."
+        "en": "One post published and every comment answered.",
+        "pl": "Jeden post opublikowany i każdy komentarz z odpowiedzią."
        }
       }
      ]
@@ -665,16 +983,19 @@
   },
   {
    "title": {
-    "en": "The rules"
+    "en": "The rules",
+    "pl": "Zasady"
    },
    "goal": {
-    "en": "Know what you may and may not say, so you protect yourself and your team."
+    "en": "Know what you may and may not say, so you protect yourself and your team.",
+    "pl": "Wiedz, co możesz, a czego nie możesz mówić, żeby chronić siebie i swój zespół."
    },
    "steps": [
     {
      "id": "z1107",
      "title": {
-      "en": "Testimonials & health claims"
+      "en": "Testimonials & health claims",
+      "pl": "Opinie i oświadczenia zdrowotne"
      },
      "zp": 1107,
      "min": 12,
@@ -683,38 +1004,112 @@
        "No cure or treatment claims",
        "Talk about test results and experience",
        "You are responsible for your own posts"
+      ],
+      "pl": [
+       "Żadnych twierdzeń o leczeniu lub terapii",
+       "Mów o wynikach testów i doświadczeniach",
+       "Odpowiadasz za własne posty"
       ]
      },
      "tasks": [
       {
        "title": {
-        "en": "Check your own words"
+        "en": "Check your own words",
+        "pl": "Sprawdź swoje słowa"
        },
        "minutes": 15,
        "steps": {
         "en": [
          "Read through your posts and messages",
          "Remove anything that sounds like a medical claim",
-         "Learn: 'I'm not a doctor. This is food, not medicine.'"
+         "Learn: 'This is a food supplement. It does not cure diseases and does not replace medicines.' And: 'When there's an illness and medicines, only your doctor decides.'"
+        ],
+        "pl": [
+         "Przejrzyj swoje posty i wiadomości",
+         "Usuń wszystko, co brzmi jak twierdzenie medyczne",
+         "Naucz się: „To suplement diety. Nie leczy chorób i nie zastępuje leków.” Oraz: „Gdy w grę wchodzi choroba i leki, decyduje wyłącznie Twój lekarz.”"
         ]
        },
        "deliverable": {
-        "en": "Your posts checked and the safe line known by heart."
+        "en": "Your posts checked and the safe line known by heart.",
+        "pl": "Twoje posty sprawdzone, a bezpieczne zdanie znasz na pamięć."
        }
       },
       {
        "title": {
-        "en": "Talk to your sponsor"
+        "en": "Talk to your sponsor",
+        "pl": "Porozmawiaj ze sponsorem"
        },
        "minutes": 30,
        "steps": {
         "en": [
          "Share what you've done in this course",
          "Agree your next 30 days together"
+        ],
+        "pl": [
+         "Opowiedz, co udało Ci się zrobić w tym kursie",
+         "Ustalcie razem kolejne 30 dni"
         ]
        },
        "deliverable": {
-        "en": "A call with your sponsor done and next steps agreed."
+        "en": "A call with your sponsor done and next steps agreed.",
+        "pl": "Rozmowa ze sponsorem odbyta, kolejne kroki uzgodnione."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Extra (optional): the full compensation plan",
+    "pl": "Dodatek (opcjonalnie): pełny plan wynagrodzeń"
+   },
+   "goal": {
+    "en": "Only if you want every detail. You don't need it to start — most partners learn the plan along the way. Note: Zinzino is updating the compensation plan from January; this video shows the current plan and will be replaced.",
+    "pl": "Tylko jeśli chcesz znać każdy szczegół. Nie potrzebujesz tego na start — większość partnerów poznaje plan po drodze. Uwaga: Zinzino aktualizuje plan wynagrodzeń od stycznia; to wideo pokazuje obecny plan i zostanie zastąpione."
+   },
+   "steps": [
+    {
+     "id": "z267",
+     "title": {
+      "en": "Compensation Plan (full)",
+      "pl": "Plan wynagrodzeń (pełny)"
+     },
+     "zp": 267,
+     "min": 40,
+     "slides": {
+      "en": [
+       "Optional deep dive",
+       "Watch it with your sponsor and write questions",
+       "Never explain the plan from your head — use the official video and slides"
+      ],
+      "pl": [
+       "Opcjonalne pogłębienie",
+       "Obejrzyj go ze sponsorem i zapisz pytania",
+       "Nigdy nie tłumacz planu z głowy — używaj oficjalnego wideo i slajdów"
+      ]
+     },
+     "tasks": [
+      {
+       "title": {
+        "en": "Watch with a notebook",
+        "pl": "Oglądaj z notesem"
+       },
+       "minutes": 45,
+       "steps": {
+        "en": [
+         "Watch the video, pause and note questions",
+         "Go through the questions with your sponsor"
+        ],
+        "pl": [
+         "Obejrzyj wideo, zatrzymuj je i zapisuj pytania",
+         "Omów pytania ze sponsorem"
+        ]
+       },
+       "deliverable": {
+        "en": "Questions written and answered with your sponsor.",
+        "pl": "Pytania zapisane i omówione ze sponsorem."
        }
       }
      ]
