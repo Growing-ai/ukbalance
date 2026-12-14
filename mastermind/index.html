@@ -63,6 +63,24 @@
   .st.ok::before{content:"✓ ";color:var(--green);font-weight:800}
   .st:disabled{cursor:not-allowed}
   .main{min-width:0}
+  .modes{max-width:1180px;margin:0 auto;padding:18px 20px 0;display:flex;gap:6px}
+  .modes button{border:2px solid var(--line);background:#fff;color:var(--muted);border-radius:99px;padding:8px 18px;font-weight:700;font-size:14px}
+  .modes button.on{background:var(--v1);border-color:var(--v1);color:#fff}
+  .vl{max-width:1180px;margin:0 auto;padding:18px 20px 60px}
+  .vl .intro{color:var(--muted);margin:0 0 14px}
+  .vl h3{margin:22px 0 10px;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--v2)}
+  .vi{background:#fff;border-radius:var(--r);margin:0 0 10px;overflow:hidden;border:2px solid transparent}
+  .vi.cur{border-color:var(--v1)}
+  .vh{width:100%;display:flex;align-items:center;gap:14px;background:none;border:0;padding:14px 16px;text-align:left;color:var(--ink)}
+  .vh:hover{background:var(--tint)}
+  .vh .n{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--tint);color:var(--v1);font-weight:800;font-size:14px}
+  .vi.seen .vh .n{background:var(--green);color:#fff}
+  .vh .t{flex:1;font-weight:700}
+  .vh .m{color:var(--muted);font-size:14px;white-space:nowrap}
+  .vp{padding:0 16px 16px}
+  .vp .video{margin-bottom:10px}
+  .vp .row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+  .vp .row a{color:var(--v1);font-weight:700;font-size:14px}
   .head{margin-bottom:14px}
   .eyebrow{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--v2)}
   .head h2{margin:4px 0 4px;font-size:28px;letter-spacing:-.02em;line-height:1.2}
@@ -127,7 +145,9 @@
       <span class="lg"><button type="button" data-lang="en">EN</button><button type="button" data-lang="pl">PL</button></span>
       <button class="out" id="logout" type="button" data-u="logout"></button></div>
   </div></header>
-  <div class="wrap">
+  <div class="modes" id="modes" hidden><button type="button" data-mode="course" data-u="mCourse"></button><button type="button" data-mode="videos" data-u="mVideos"></button></div>
+  <div class="vl" id="vl" hidden></div>
+  <div class="wrap" id="wrapC">
     <nav class="side" id="side" aria-label="Days"></nav>
     <main class="main" id="main"></main>
   </div>
@@ -159,6 +179,7 @@
      foot:"Nepriklausomo Zinzino partnerio mokymai. Tai ne oficiali Zinzino svetainė. Produktai yra maisto papildai, ne vaistai; rezultatai skiriasi, pajamos negarantuojamos."}};
   const qs = new URLSearchParams(location.search).get("lang");
   let LANG = (U[qs] && qs) || localStorage.getItem("ukbm-lang") || ((navigator.language||"").startsWith("pl") ? "pl" : "en");
+  Object.assign(U.en,{"mCourse": "Course", "mVideos": "Just videos", "vIntro": "All the videos in order, without the text. Watch one after another; open the course when you want the tasks.", "vNext": "Next video →", "vLesson": "Open this lesson in the course"});Object.assign(U.pl,{"mCourse": "Kurs", "mVideos": "Tylko filmy", "vIntro": "Wszystkie filmy po kolei, bez tekstu. Oglądaj jeden po drugim; otwórz kurs, gdy chcesz zadania.", "vNext": "Następny film →", "vLesson": "Otwórz tę lekcję w kursie"});Object.assign(U.lt,{"mCourse": "Kursas", "mVideos": "Tik video", "vIntro": "Visi video iš eilės, be teksto. Žiūrėk vieną po kito; atsidaryk kursą, kai nori užduočių.", "vNext": "Kitas video →", "vLesson": "Atidaryti šią pamoką kurse"});
   const tr = k => U[LANG][k];
   function applyUI(){
     document.documentElement.lang = LANG === "en" ? "en-GB" : LANG;
@@ -220,7 +241,7 @@
     const all = steps(); let s = all.find(x=>x.id===P.cur);
     if (!s || !unlocked(s.id)) { s = all.find(x=>!stepDone(x.id) && unlocked(x.id)) || all[all.length-1]; P.cur = s.id; save(); }
     const d = C.days[s.di], m = $("#main");
-    const mp4 = s.mp4 && (s.mp4[LANG]);
+    const mp4 = s.mp4 && (s.mp4[LANG] || s.mp4.en);
     const yt = s.video && (s.video[LANG] || s.video.en);
     const zp = s.zp;
     const vid = mp4 || yt || zp;
@@ -257,7 +278,7 @@
         a.onclick = () => {
           lk.querySelectorAll(".lnk").forEach(b => b.classList.toggle("on", b === a));
           box.hidden = false;
-          const xm = x.mp4 && x.mp4[LANG];
+          const xm = x.mp4 && (x.mp4[LANG] || x.mp4.en);
           box.innerHTML = xm ? `<video src="${xm}" controls autoplay playsinline></video>`
             : `<iframe src="${x.zp ? `https://www.zinzinoplay.com/en/watch/${x.zp}` : x.url}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
           box.firstElementChild.title = L(x.title);
@@ -295,7 +316,45 @@
     }
   }
 
-  function render(){ side(); main(); progress(); }
+  let MODE = new URLSearchParams(location.search).get("view") === "videos" ? "videos" : (localStorage.getItem(KEY+"-mode") || "course"), VCUR = null;
+  const hasVideos = () => steps().some(s => s.zp);
+  function vsrc(s){ const mp4 = s.mp4 && (s.mp4[LANG] || s.mp4.en);
+    return mp4 ? `<video src="${mp4}" controls autoplay playsinline></video>`
+      : `<iframe src="https://www.zinzinoplay.com/en/watch/${s.zp}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`; }
+  function videos(){
+    const vl = $("#vl"), all = steps().filter(s => s.zp); P.seen = P.seen || {};
+    vl.innerHTML = `<p class="intro">${tr("vIntro")}</p>`;
+    let n = 0;
+    C.days.forEach((d,di) => {
+      const list = d.steps.filter(s => s.zp); if (!list.length) return;
+      const h = document.createElement("h3"); h.textContent = tr("day") + " " + (di+1) + " · " + L(d.title); vl.appendChild(h);
+      list.forEach(s0 => { const s = all.find(x => x.id === s0.id); n++;
+        const it = document.createElement("div"); it.className = "vi" + (P.seen[s.id] ? " seen" : "") + (VCUR === s.id ? " cur" : ""); it.id = "v-" + s.id;
+        it.innerHTML = `<button class="vh" type="button"><span class="n">${P.seen[s.id] ? "✓" : n}</span><span class="t"></span><span class="m">${s.min ? s.min + " min" : ""}</span></button>`;
+        it.querySelector(".t").textContent = L(s.title);
+        it.querySelector(".vh").onclick = () => { VCUR = VCUR === s.id ? null : s.id; if (VCUR) { P.seen[s.id] = 1; save(); } videos(); if (VCUR) $("#v-" + s.id).scrollIntoView({behavior:"smooth", block:"start"}); };
+        if (VCUR === s.id) {
+          const pane = document.createElement("div"); pane.className = "vp";
+          const i = all.indexOf(s), nx = all[i+1];
+          pane.innerHTML = `<div class="video">${vsrc(s)}</div><div class="row"><a href="#" class="ol">${tr("vLesson")}</a>${nx ? `<button class="btn" type="button">${tr("vNext")}</button>` : ""}</div>`;
+          pane.querySelector(".ol").onclick = e => { e.preventDefault(); P.cur = s.id; save(); setMode("course"); scrollTo({top:0}); };
+          const go = () => { VCUR = nx.id; P.seen[nx.id] = 1; save(); videos(); $("#v-" + nx.id).scrollIntoView({behavior:"smooth", block:"start"}); };
+          if (nx) { pane.querySelector(".btn").onclick = go; const v = pane.querySelector("video"); if (v) v.onended = go; }
+          it.appendChild(pane);
+        }
+        vl.appendChild(it);
+      });
+    });
+  }
+  function setMode(m){ MODE = m; localStorage.setItem(KEY+"-mode", m); render(); }
+  document.querySelectorAll("#modes button").forEach(b => b.onclick = () => setMode(b.dataset.mode));
+  function render(){
+    const hv = hasVideos(); if (!hv) MODE = "course";
+    $("#modes").hidden = !hv; document.querySelectorAll("#modes button").forEach(b => b.classList.toggle("on", b.dataset.mode === MODE));
+    $("#vl").hidden = MODE !== "videos"; $("#wrapC").hidden = MODE === "videos";
+    if (MODE === "videos") videos(); else { side(); main(); }
+    progress();
+  }
 
   async function start(){
     $("#login").hidden = true; $("#app").hidden = false;
