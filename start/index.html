@@ -35,6 +35,7 @@
   .login{min-height:100vh;display:grid;place-items:center;padding:20px;background:linear-gradient(135deg,var(--v1),var(--dark))}
   .card{background:#fff;border-radius:24px;padding:32px;max-width:420px;width:100%;box-shadow:0 20px 60px rgba(0,0,0,.25)}
   .card h1{margin:0 0 6px;font-size:28px;letter-spacing:-.02em}
+  .card .wel{font-size:19px;font-weight:800;line-height:1.3;color:var(--v1);margin:4px 0 8px}
   .card p{margin:0 0 20px;color:var(--muted)}
   .card input{width:100%;padding:14px 16px;border:2px solid var(--line);border-radius:12px;font:inherit;font-size:16px}
   .card input:focus{outline:none;border-color:var(--v1)}
@@ -111,6 +112,7 @@
     <span class="lg"><button type="button" data-lang="en">EN</button><button type="button" data-lang="pl">PL</button></span>
     <div class="eyebrow">UK Balance</div>
     <h1>Zinzino Start</h1>
+    <p class="wel" data-u="wel"></p>
     <p data-u="intro"></p>
     <input id="code" type="password" data-ph="code" autofocus>
     <button class="btn" type="submit" data-u="enter"></button>
@@ -135,29 +137,29 @@
 <script>
 (() => {
   // Access code check (SHA-256 of the normalised code). Note: this keeps casual visitors out; it is not strong security.
-  const OK = ["c669581ca7fd3c481134fb2ea5f8399034ee92bbec3c80ecf4ec632f448f5d50", "7b877199f841c47f6e9f605c8cfb9c9b635ef4eb9fbd44f1104f839834942477"]; // sha256 of "zinzino1billion" / "1billion"
+  const OK = ["c669581ca7fd3c481134fb2ea5f8399034ee92bbec3c80ecf4ec632f448f5d50", "7b877199f841c47f6e9f605c8cfb9c9b635ef4eb9fbd44f1104f839834942477"];
   const U = {
-   en:{intro:"10 days, 31 short lessons and real tasks. Enter the access code from your sponsor.",code:"Access code",enter:"Enter",logout:"Log out",
-     err:"That code doesn't match. Ask your sponsor for the access code.",day:"Day",lesson:"Lesson",of:"of",soonT:"Video coming soon",play:"Play video",watch:"Videos for this lesson",soonP:"Until it's recorded, read the lesson below.",read:"Read the lesson",
+   en:{wel:"Welcome to the Mastermind, future leaders of the world!",intro:"This is the start of your journey — or a fresh new start, if you've been on the road a while. Ten days, small steps, real results. Let's begin beautifully.",code:"Enter your password",enter:"Enter",logout:"Log out",
+     err:"That password doesn't match. Ask your sponsor for it.",day:"Day",lesson:"Lesson",of:"of",soonT:"Video coming soon",play:"Play video",watch:"Videos for this lesson",soonP:"Until it's recorded, read the lesson below.",read:"Read the lesson",
      keys:"Key points",tasks:"Your tasks",doneWhen:"Done when:",completed:"Completed ✓",next:"Next lesson →",finish:"Finish the programme",doneNext:"Done — next lesson →",
      good:"Great work. On to the next step.",wait:"Tick the tasks when you've done them — that's where the results come from. You can still look ahead and come back.",
      finT:"You did it — 10 days of real work.",finP:"Now the most important step: book a call with your sponsor. Bring your numbers, your top takeaways and your 90-day goals.",
      foot:"Independent Zinzino Partner training. Not an official Zinzino website. Products are food supplements, not medicines; results vary and earnings are not guaranteed. Programme distilled from the Leader Hour 10-day mastermind."},
-   pl:{intro:"10 dni, 31 krótkich lekcji i prawdziwe zadania. Wpisz kod dostępu od swojego sponsora.",code:"Kod dostępu",enter:"Wejdź",logout:"Wyloguj",
-     err:"Ten kod nie pasuje. Poproś sponsora o kod dostępu.",day:"Dzień",lesson:"Lekcja",of:"z",soonT:"Wideo już wkrótce",play:"Odtwórz wideo",watch:"Wideo do tej lekcji",soonP:"Zanim zostanie nagrane, przeczytaj lekcję poniżej.",read:"Czytaj lekcję",
+   pl:{wel:"Witajcie w Mastermindzie, przyszli liderzy świata!",intro:"To początek Twojej podróży — albo nowy start, jeśli jesteś już w drodze. Dziesięć dni, małe kroki, prawdziwe wyniki. Zacznijmy pięknie.",code:"Wpisz hasło",enter:"Wejdź",logout:"Wyloguj",
+     err:"To hasło nie pasuje. Poproś o nie swojego sponsora.",day:"Dzień",lesson:"Lekcja",of:"z",soonT:"Wideo już wkrótce",play:"Odtwórz wideo",watch:"Wideo do tej lekcji",soonP:"Zanim zostanie nagrane, przeczytaj lekcję poniżej.",read:"Czytaj lekcję",
      keys:"Najważniejsze punkty",tasks:"Twoje zadania",doneWhen:"Gotowe, gdy:",completed:"Ukończone ✓",next:"Następna lekcja →",finish:"Zakończ program",doneNext:"Zrobione — następna lekcja →",
      good:"Świetna robota. Przechodzimy dalej.",wait:"Zaznacz zadania, gdy je zrobisz — to w nich są wyniki. Możesz też zajrzeć dalej i wrócić.",
      finT:"Udało się — 10 dni prawdziwej pracy.",finP:"Teraz najważniejszy krok: umów rozmowę ze swoim sponsorem. Przynieś swoje liczby, najważniejsze wnioski i cele na 90 dni.",
      foot:"Szkolenie niezależnego Partnera Zinzino. To nie jest oficjalna strona Zinzino. Produkty są suplementami diety, nie lekami; wyniki są różne, a zarobki nie są gwarantowane. Program oparty na 10-dniowym mastermindzie Leader Hour."},
-   lt:{intro:"10 dienų, 31 trumpa pamoka ir tikros užduotys. Įvesk prieigos kodą iš savo sponsoriaus.",code:"Prieigos kodas",enter:"Įeiti",logout:"Atsijungti",
-     err:"Kodas netinka. Paprašyk sponsoriaus prieigos kodo.",day:"Diena",lesson:"Pamoka",of:"iš",soonT:"Video netrukus",play:"Paleisti video",watch:"Video šiai pamokai",soonP:"Kol video neįrašytas, perskaityk pamoką žemiau.",read:"Skaityti pamoką",
+   lt:{wel:"Sveiki atvykę į Mastermind, būsimieji pasaulio lyderiai!",intro:"Tai tavo kelionės pradžia – arba nauja pradžia, jei kelyje jau esi. Dešimt dienų, maži žingsniai, tikri rezultatai. Pradėkime nuostabiai.",code:"Įvesk slaptažodį",enter:"Įeiti",logout:"Atsijungti",
+     err:"Slaptažodis netinka. Paprašyk jo savo sponsoriaus.",day:"Diena",lesson:"Pamoka",of:"iš",soonT:"Video netrukus",play:"Paleisti video",watch:"Video šiai pamokai",soonP:"Kol video neįrašytas, perskaityk pamoką žemiau.",read:"Skaityti pamoką",
      keys:"Svarbiausi punktai",tasks:"Tavo užduotys",doneWhen:"Padaryta, kai:",completed:"Baigta ✓",next:"Kita pamoka →",finish:"Baigti programą",doneNext:"Padaryta — kita pamoka →",
      good:"Puikus darbas. Einam toliau.",wait:"Pažymėk užduotis, kai jas padarysi — rezultatai ateina iš jų. Gali pažiūrėti ir į priekį, o paskui grįžti.",
      finT:"Tau pavyko — 10 dienų tikro darbo.",finP:"Dabar svarbiausias žingsnis: susitark pokalbį su savo sponsoriumi. Atsinešk savo skaičius, svarbiausias įžvalgas ir savo pirmos grupės planą.",
      foot:"Nepriklausomo Zinzino partnerio mokymai. Tai ne oficiali Zinzino svetainė. Produktai yra maisto papildai, ne vaistai; rezultatai skiriasi, pajamos negarantuojamos."}};
   const qs = new URLSearchParams(location.search).get("lang");
   let LANG = (["en", "pl"].includes(qs) && qs) || localStorage.getItem("ukbm-lang") || "en";
-  Object.assign(U.en,{"intro": "Your step-by-step start with Zinzino: the best official Zinzino Play videos in the right order, with a short task after each. Enter the access code from your sponsor.", "day": "Module", "lesson": "Video", "finT": "You've completed Zinzino Start.", "finish": "Finish Zinzino Start", "finP": "Now book a call with your sponsor to plan your next 30 days. Ready for more? Go on to the 10-day Mastermind.", "foot": "Independent Zinzino Partner training. Not an official Zinzino website. Videos by Zinzino, shown from Zinzino Play. Products are food supplements, not medicines; results vary and earnings are not guaranteed."});Object.assign(U.pl,{"intro": "Twój start z Zinzino krok po kroku: najlepsze oficjalne filmy Zinzino Play we właściwej kolejności, z krótkim zadaniem po każdym. Wpisz kod dostępu od swojego sponsora.", "day": "Moduł", "lesson": "Wideo", "finT": "Ukończono Zinzino Start.", "finish": "Zakończ Zinzino Start", "finP": "Teraz umów rozmowę ze sponsorem i zaplanujcie kolejne 30 dni. Chcesz więcej? Przejdź do 10-dniowego Mastermindu.", "foot": "Szkolenie niezależnego Partnera Zinzino. To nie jest oficjalna strona Zinzino. Filmy Zinzino z Zinzino Play; większość jest po angielsku, oficjalne polskie wersje odtwarzają się po polsku. Produkty są suplementami diety, nie lekami; wyniki są różne, a zarobki nie są gwarantowane."});
+  Object.assign(U.en,{"wel": "Welcome to Zinzino Start, future leaders of the world!", "intro": "Your new beginning starts here: the best official Zinzino videos in the right order, one small task after each. Let's begin beautifully.", "day": "Module", "lesson": "Video", "finT": "You've completed Zinzino Start.", "finish": "Finish Zinzino Start", "finP": "Now book a call with your sponsor to plan your next 30 days. Ready for more? Go on to the 10-day Mastermind.", "foot": "Independent Zinzino Partner training. Not an official Zinzino website. Videos by Zinzino, shown from Zinzino Play. Products are food supplements, not medicines; results vary and earnings are not guaranteed."});Object.assign(U.pl,{"wel": "Witajcie w Zinzino Start, przyszli liderzy świata!", "intro": "Tu zaczyna się Twój nowy początek: najlepsze oficjalne filmy Zinzino we właściwej kolejności, po każdym jedno małe zadanie. Zacznijmy pięknie.", "day": "Moduł", "lesson": "Wideo", "finT": "Ukończono Zinzino Start.", "finish": "Zakończ Zinzino Start", "finP": "Teraz umów rozmowę ze sponsorem i zaplanujcie kolejne 30 dni. Chcesz więcej? Przejdź do 10-dniowego Mastermindu.", "foot": "Szkolenie niezależnego Partnera Zinzino. To nie jest oficjalna strona Zinzino. Filmy Zinzino z Zinzino Play; większość jest po angielsku, oficjalne polskie wersje odtwarzają się po polsku. Produkty są suplementami diety, nie lekami; wyniki są różne, a zarobki nie są gwarantowane."});
   const tr = k => U[LANG][k];
   function applyUI(){
     document.documentElement.lang = LANG === "en" ? "en-GB" : LANG;
