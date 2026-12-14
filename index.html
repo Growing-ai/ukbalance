@@ -202,22 +202,22 @@
   //         ou "url" = link do YouTube.
   const IMG = "https://zinzino.image-service.eu-north-1-prod.vmnd.tv/api/v2/img/";
   const VIDEOS = [
-    { zp: 1731, mp4: { pl: "https://cdn.zinzino.com/zinzino-play-videos/business/start-something-of-your-own/start-something-of-your-own-pl-pl.mp4" }, img: IMG+"6adb23b6e4b004edf6605df2-1792746428112", min: 2,
+    { zp: 1731, mp4: { en: "https://cdn.zinzino.com/zinzino-play-videos/business/start-something-of-your-own/start-something-of-your-own-en-gb.mp4", pl: "https://cdn.zinzino.com/zinzino-play-videos/business/start-something-of-your-own/start-something-of-your-own-pl-pl.mp4" }, img: IMG+"6adb23b6e4b004edf6605df2-1792746428112", min: 2,
       pt: ["Comece algo seu", "A oportunidade em 2 minutos: por que tantas pessoas estão construindo um negócio com a Zinzino."],
       en: ["Start something of your own", "The opportunity in 2 minutes: why so many people are building a business with Zinzino."],
       pl: ["Zacznij coś swojego", "Możliwość w 2 minuty: dlaczego tak wiele osób buduje biznes z Zinzino."] },
-    { zp: 1499, yt: { pl: "dvK_pn6mQYY" }, img: IMG+"69ae89e4e4b02cef2ebbd61e-1773046245717", min: 2,
+    { zp: 1499, mp4: { en: "https://cdn.zinzino.com/zinzino-play-videos/product/meet-balance-concept/meet-balance-concept-en-gb.mp4" }, yt: { pl: "dvK_pn6mQYY" }, img: IMG+"69ae89e4e4b02cef2ebbd61e-1773046245717", min: 2,
       pt: ["Conheça o Balance Concept", "O conceito principal da Zinzino: testar, equilibrar e testar de novo."],
       en: ["Meet Balance Concept", "Zinzino's core concept: test, balance and test again."],
       pl: ["Poznaj Balance Concept", "Główna idea Zinzino: zbadaj, zrównoważ i zbadaj ponownie."] },
-    { zp: 297, yt: { pl: "ZEu4pkmKXuc" }, img: IMG+"67459b50e4b0278d1662ff2e-1740069167084", min: 2,
+    { zp: 297, mp4: { en: "https://cdn.zinzino.com/zinzino-play-videos/product/balance-concept-short/balance-concept-short-en-gb.mp4" }, yt: { pl: "ZEu4pkmKXuc" }, img: IMG+"67459b50e4b0278d1662ff2e-1740069167084", min: 2,
       pt: ["O Balance Concept explicado", "Ômega-3 e ômega-6: por que o equilíbrio importa e como o teste mostra o resultado."],
       en: ["Balance Concept explained", "Omega-3 and omega-6: why the balance matters and how the test shows the result."],
       pl: ["Balance Concept wyjaśniony", "Omega-3 i omega-6: dlaczego równowaga ma znaczenie i jak test pokazuje wynik."] },
-    { zp: 267, img: IMG+"6744d166e4b08c64097c6460-1732563303376", min: 40,
-      pt: ["O plano de compensação", "Como você ganha: clientes, equipe e bônus — explicado em detalhe."],
-      en: ["The compensation plan", "How you earn: customers, team and bonuses — explained in detail."],
-      pl: ["Plan wynagrodzeń", "Jak zarabiasz: klienci, zespół i bonusy — szczegółowo wyjaśnione."] }
+    { zp: 145, mp4: { en: "https://cdn.zinzino.com/zinzino-play-videos/business/how-do-i-get-paid/how-do-i-get-paid-en-gb.mp4", pl: "https://cdn.zinzino.com/zinzino-play-videos/business/how-do-i-get-paid/how-do-i-get-paid-pl-pl.mp4" }, img: IMG+"6736676fe4b08c64097c619f-1731618674108", min: 2,
+      pt: ["Como eu ganho?", "Em 2 minutos: de onde vem a renda — clientes e equipe."],
+      en: ["How do we earn?", "In 2 minutes: where the income comes from — customers and team."],
+      pl: ["Jak zarabiamy?", "W 2 minuty: skąd biorą się dochody — klienci i zespół."] }
   ];
 
   const WHATSAPP = "447764235201"; // ex.: "5511999999999" (somente números, com DDI)
@@ -250,7 +250,7 @@
       q1: "Czy potrzebuję doświadczenia w sprzedaży?", a1: "Nie. Od pierwszego dnia otrzymujesz szkolenia, materiały i wsparcie zespołu.",
       q2: "Ile kosztuje start?", a2: "Jest kilka pakietów startowych. Omówię z Tobą każdą opcję, żebyś wybrał(a) tę, która ma sens.",
       q3: "Czy mogę robić to dodatkowo?", a3: "Tak. Większość osób zaczyna obok obecnej pracy i sama ustala tempo w zależności od wyników.",
-      q4: "Czy zarobki są gwarantowane?", a4: "Nie. Wyniki zależą od Twojej pracy i zaangażowania. Plan wynagrodzeń jest wyjaśniony w filmie 4.",
+      q4: "Czy zarobki są gwarantowane?", a4: "Nie. Wyniki zależą od Twojej pracy i zaangażowania. Film 4 pokazuje w skrócie, jak zarabiamy; pełny plan wynagrodzeń jest częścią szkolenia dla partnerów.",
       cta_h: "Porozmawiajmy?", cta_p: "Obejrzałeś(-aś) filmy i chcesz wiedzieć więcej? Napisz do mnie na WhatsApp — odpowiadam osobiście.",
       cta_btn: "Napisz na WhatsApp",
       wa_text: "Cześć! Obejrzałam/em filmy na UK Balance i chcę dowiedzieć się więcej o możliwości Zinzino.",
@@ -299,7 +299,7 @@
       q1: "Do I need sales experience?", a1: "No. You get training, materials and support from the team from day one.",
       q2: "How much does it cost to start?", a2: "There are different starter packages. I'll walk you through each option so you can pick what makes sense.",
       q3: "Can I do this part-time?", a3: "Yes. Most people start alongside their current job and set their own pace based on results.",
-      q4: "Are earnings guaranteed?", a4: "No. Results depend on your own work and dedication. The compensation plan is explained in video 4.",
+      q4: "Are earnings guaranteed?", a4: "No. Results depend on your own work and dedication. Video 4 shows in short how we earn; the full compensation plan is part of the partner training.",
       cta_h: "Shall we talk?", cta_p: "Watched the videos and want to know more? Message me on WhatsApp — I reply personally.",
       cta_btn: "Message me on WhatsApp",
       wa_text: "Hi! I watched the videos on UK Balance and want to know more about the Zinzino opportunity.",
