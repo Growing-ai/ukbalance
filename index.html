@@ -107,6 +107,19 @@
   .mytest .pic svg{display:block;width:100%;height:auto}
   html[lang="pl"] .pic .p-en,html:not([lang="pl"]) .pic .p-pl{display:none}
   @media (max-width:720px){.mytest{padding:56px 0}.mytest .wrap{grid-template-columns:minmax(0,1fr);gap:28px}nav a.keep{display:inline-block!important;margin-left:0;padding:10px 0;font-weight:700;color:var(--green)}}
+  .burger{display:none;width:44px;height:44px;margin:0 -10px 0 6px;border:0;background:none;cursor:pointer;padding:0;align-items:center;justify-content:center}
+  .burger span,.burger span::before,.burger span::after{display:block;width:22px;height:2.5px;border-radius:2px;background:var(--green);transition:transform .2s}
+  .burger span{position:relative}.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+  .burger span::before{top:-7px}.burger span::after{top:7px}
+  .burger[aria-expanded="true"] span{background:transparent}
+  .burger[aria-expanded="true"] span::before{transform:translateY(7px) rotate(45deg)}.burger[aria-expanded="true"] span::after{transform:translateY(-7px) rotate(-45deg)}
+  .menu{display:none}
+  nav a,.lang{white-space:nowrap;flex:none}
+  @media (max-width:900px){nav a:not(.keep),nav .btn{display:none}nav a.keep{margin-left:0;padding:10px 0;font-weight:700;color:var(--green)}.burger{display:flex;flex:none}.lang{margin-left:14px}
+    .menu:not([hidden]){display:block;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 30px rgba(52,4,86,.14);padding:6px 20px 20px}
+    .menu a{display:block;padding:14px 0;font-weight:700;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+    .menu a.btn{margin-top:16px;padding:14px;border:0;color:#fff;text-align:center}}
+  @media (max-width:420px){header.top .wrap{gap:8px}header.top .logo i{display:none}nav a.keep{font-size:.88rem}.lang{margin-left:10px}.lang button{padding:6px 8px}.burger{margin-left:2px}}
 </style>
 </head>
 <body>
@@ -125,7 +138,15 @@
         <button type="button" data-lang="en" title="English">EN</button>
         <button type="button" data-lang="pl" title="Polski">PL</button>
       </div>
+      <button class="burger" type="button" id="burger" aria-controls="menu" aria-expanded="false" aria-label="Menu"><span></span></button>
     </nav>
+  </div>
+  <div class="menu" id="menu" hidden>
+    <a href="#por-que" data-t="nav_why"></a>
+    <a href="#videos" data-t="nav_videos"></a>
+    <a href="#faq" data-t="nav_faq"></a>
+    <a href="/training/" data-t="nav_partners"></a>
+    <a class="btn btn-green" href="#contato" data-t="nav_cta"></a>
   </div>
 </header>
 
@@ -414,6 +435,12 @@
     try{ localStorage.setItem("lang", lang); }catch(e){}
   }
 
+  const burger = document.getElementById("burger"), menu = document.getElementById("menu");
+  const openMenu = on => { menu.hidden = !on; burger.setAttribute("aria-expanded", on); };
+  burger.addEventListener("click", () => openMenu(menu.hidden));
+  menu.addEventListener("click", e => { if (e.target.closest("a")) openMenu(false); });
+  document.addEventListener("click", e => { if (!e.target.closest("header.top")) openMenu(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && !menu.hidden) { openMenu(false); burger.focus(); } });
   document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{
     setLang(b.dataset.lang);
     const u = new URL(location.href); u.searchParams.set("lang", b.dataset.lang); history.replaceState(null,"",u);
