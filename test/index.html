@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Understand your BalanceTest | UK Balance</title>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:url" content="https://ukbalance.co.uk/test/"><meta property="og:title" content="Understand your BalanceTest | UK Balance"><meta property="og:description" content="See your BalanceTest result explained in English, indicator by indicator."><meta property="og:image" content="https://ukbalance.co.uk/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="See your BalanceTest result explained in English, indicator by indicator.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:#242829;background:#fff;line-height:1.6}
+header{border-bottom:1px solid #ece9f2}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{font-weight:800;letter-spacing:-.02em;font-size:1.15rem;text-decoration:none;color:inherit;white-space:nowrap}.logo span{color:#702276}
+.logo i{display:inline-block;width:10px;height:10px;border-radius:50%;background:#e52b2a;box-shadow:6px 0 0 #440099;margin:0 6px 0 4px}
+.back{color:#54585b;text-decoration:none;font-size:.95rem;padding:10px 0}.back:hover{color:#242829}
+.manotestas{max-width:1080px;margin:0 auto;min-height:560px}
+.dir{display:flex;align-items:center;gap:18px}.lang{display:flex;border:1px solid #d9d4e3;border-radius:999px;overflow:hidden}
+.lang button{font:inherit;font-size:.9rem;font-weight:700;border:0;background:none;color:#54585b;padding:8px 13px;min-height:40px;cursor:pointer}.lang button[aria-pressed=true]{background:#702276;color:#fff}
+@media (max-width:480px){.logo{font-size:1rem}.dir{gap:10px}.back{font-size:.85rem}}
+footer{border-top:1px solid #ece9f2;margin-top:30px;padding:20px 0 40px;font-size:.85rem;color:#54585b}footer a{color:inherit}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="/"><b>UK</b> <span>Balance</span><i></i></a><div class="dir"><a class="back" href="/">Home</a><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="pl">PL</button></div></div></div></header>
+<main><div class="manotestas" data-testas="balance"></div></main>
+<footer><div class="wrap"><a id="privLink" href="/privacy/">Privacy policy</a></div></footer>
+<script>
+(function(){
+var K="lang",A=["en", "pl"],H={"en": "en-GB", "pl": "pl"};
+var q=new URLSearchParams(location.search).get('lang'),v=null;try{v=localStorage.getItem(K)}catch(e){}
+var L=A.indexOf(q)>-1?q:A.indexOf(v)>-1?v:A[0];try{localStorage.setItem(K,L)}catch(e){}
+document.documentElement.lang=H[L];
+document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===L);b.onclick=function(){location.href=location.pathname+'?lang='+b.dataset.lang+location.hash}});
+document.querySelector('.back').textContent={"en": "Home", "pl": "Strona główna"}[L];
+document.querySelectorAll('.logo,.back').forEach(function(a){a.href='/?lang='+L});
+var TT={"en": ["Understand your BalanceTest | UK Balance", "Privacy policy"], "pl": ["Zrozum swój BalanceTest | UK Balance", "Polityka prywatności"]};document.title=TT[L][0];
+var p=document.getElementById('privLink');p.textContent=TT[L][1];p.href+='?lang='+L;
+if(L!=='lt')document.querySelector('.manotestas').setAttribute('data-kalba',L);
+/* #example / #pavyzdys opens the example result straight away */
+window.exemplo=function(){var f=document.querySelector('.manotestas iframe');if(f&&/^#(example|pavyzdys)$/.test(location.hash)&&f.src.indexOf('#')<0)f.src+='#pavyzdys'};
+})();
+</script>
+<script async src="https://manotestas.lt/iskiepis.js?v=2" onload="exemplo()"></script>
+</body>
+</html>
