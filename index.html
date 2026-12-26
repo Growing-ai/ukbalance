@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UK Balance — Zinzino Opportunity in the UK</title>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:url" content="https://ukbalance.co.uk/"><meta property="og:title" content="UK Balance — Zinzino Opportunity in the UK"><meta property="og:description" content="Build a business around test-based health with Zinzino in the UK. Watch 4 short videos."><meta property="og:image" content="https://ukbalance.co.uk/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Build a business around test-based health with Zinzino in the UK. Watch 4 short videos and see if it is right for you.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -97,6 +99,14 @@
   .course .code b{color:var(--green);letter-spacing:.03em}
   .course .btn{align-self:flex-start}
   .partner-links a{color:inherit;font-weight:700;text-decoration:underline}
+  .mytest .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
+  .mytest .lead{margin-bottom:26px}
+  .mytest .ctas{display:flex;gap:12px;flex-wrap:wrap}
+  .btn-line{border:1.5px solid var(--green);color:var(--green)}
+  .mytest .pic{background:var(--tint);border-radius:var(--radius);padding:20px}
+  .mytest .pic svg{display:block;width:100%;height:auto}
+  html[lang="pl"] .pic .p-en,html:not([lang="pl"]) .pic .p-pl{display:none}
+  @media (max-width:720px){.mytest{padding:56px 0}.mytest .wrap{grid-template-columns:minmax(0,1fr);gap:28px}nav a.keep{display:inline-block!important;margin-left:0;padding:10px 0;font-weight:700;color:var(--green)}}
 </style>
 </head>
 <body>
@@ -105,6 +115,7 @@
   <div class="wrap">
     <a class="logo" href="#"><b class="brand-a">UK</b> <span class="brand-b">Balance</span><i></i></a>
     <nav>
+      <a class="keep" href="/test/" data-t="nav_test"></a>
       <a href="#por-que" data-t="nav_why"></a>
       <a href="#videos" data-t="nav_videos"></a>
       <a href="#faq" data-t="nav_faq"></a>
@@ -124,8 +135,8 @@
     <h1 data-t="h1"></h1>
     <p data-t="hero_p"></p>
     <div class="ctas">
-      <a class="btn btn-gold" href="#videos" data-t="hero_btn1"></a>
-      <a class="btn btn-ghost" href="#contato" data-t="hero_btn2"></a>
+      <a class="btn btn-gold" href="/test/" data-t="hero_test"></a>
+      <a class="btn btn-ghost" href="#videos" data-t="hero_btn1"></a>
     </div>
   </div>
 </section>
@@ -148,6 +159,20 @@
     <h2 data-t="vid_h"></h2>
     <p class="lead" data-t="vid_lead"></p>
     <div class="videos" id="videoGrid"></div>
+  </div>
+</section>
+
+<section class="mytest" id="test">
+  <div class="wrap">
+    <div>
+      <h2 data-t="test_h"></h2>
+      <p class="lead" data-t="test_p"></p>
+      <div class="ctas">
+        <a class="btn btn-green" href="/test/" data-t="test_btn1"></a>
+        <a class="btn btn-line" href="/test/#example" data-t="test_btn2"></a>
+      </div>
+    </div>
+    <div class="pic"><div class="p-en"><svg viewBox="0 0 360 230" role="img" aria-label="Scales: 3 parts of omega-6 (AA) on the left, one part of omega-3 (EPA) on the right" xmlns="http://www.w3.org/2000/svg" font-family="Red Hat Text,-apple-system,Arial,sans-serif"><defs><marker id="rodykle" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#5d5766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect width="360" height="230" rx="18" fill="#f6f3f9"/><path d="M180 44V186M140 188H220" fill="none" stroke="#1d1626" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M80 60H280" fill="none" stroke="#1d1626" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><circle cx="180" cy="60" r="7" fill="#1d1626"/><path d="M80 60L36 126M80 60L124 126" fill="none" stroke="#5d5766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M280 60L236 126M280 60L324 126" fill="none" stroke="#5d5766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M32 126H128Q118 150 80 150T32 126Z" fill="#cc1420" opacity=".25"/><path d="M232 126H328Q318 150 280 150T232 126Z" fill="#2fb866" opacity=".35"/><circle cx="280" cy="110" r="15" fill="#2fb866"/><text x="280" y="113.6" font-size="10.2" fill="#1d1626" text-anchor="middle" font-weight="700">EPA</text><circle cx="54" cy="112" r="12.5" fill="#cc1420"/><text x="54" y="115.0" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">AA</text><circle cx="80" cy="112" r="12.5" fill="#cc1420"/><text x="80" y="115.0" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">AA</text><circle cx="106" cy="112" r="12.5" fill="#cc1420"/><text x="106" y="115.0" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">AA</text><text x="280" y="174" font-size="15" fill="#1d1626" text-anchor="middle" font-weight="500">Omega-3</text><text x="80" y="174" font-size="15" fill="#1d1626" text-anchor="middle" font-weight="500">Omega-6</text><text x="180" y="214" font-size="13" fill="#5d5766" text-anchor="middle" font-weight="500">Target: 3:1 or lower</text></svg></div><div class="p-pl"><svg viewBox="0 0 360 230" role="img" aria-label="Waga: po lewej 3 części omega-6 (AA), po prawej jedna część omega-3 (EPA)" xmlns="http://www.w3.org/2000/svg" font-family="Red Hat Text,-apple-system,Arial,sans-serif"><defs><marker id="rodykle-pl" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#5d5766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect width="360" height="230" rx="18" fill="#f6f3f9"/><path d="M180 44V186M140 188H220" fill="none" stroke="#1d1626" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M80 60H280" fill="none" stroke="#1d1626" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><circle cx="180" cy="60" r="7" fill="#1d1626"/><path d="M80 60L36 126M80 60L124 126" fill="none" stroke="#5d5766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M280 60L236 126M280 60L324 126" fill="none" stroke="#5d5766" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M32 126H128Q118 150 80 150T32 126Z" fill="#cc1420" opacity=".25"/><path d="M232 126H328Q318 150 280 150T232 126Z" fill="#2fb866" opacity=".35"/><circle cx="280" cy="110" r="15" fill="#2fb866"/><text x="280" y="113.6" font-size="10.2" fill="#1d1626" text-anchor="middle" font-weight="700">EPA</text><circle cx="54" cy="112" r="12.5" fill="#cc1420"/><text x="54" y="115.0" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">AA</text><circle cx="80" cy="112" r="12.5" fill="#cc1420"/><text x="80" y="115.0" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">AA</text><circle cx="106" cy="112" r="12.5" fill="#cc1420"/><text x="106" y="115.0" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">AA</text><text x="280" y="174" font-size="15" fill="#1d1626" text-anchor="middle" font-weight="500">Omega-3</text><text x="80" y="174" font-size="15" fill="#1d1626" text-anchor="middle" font-weight="500">Omega-6</text><text x="180" y="214" font-size="13" fill="#5d5766" text-anchor="middle" font-weight="500">Cel: 3:1 lub mniej</text></svg></div></div>
   </div>
 </section>
 
@@ -189,6 +214,7 @@
   <div class="wrap">
     <p><b class="brand-full"></b> — <span data-t="foot1"></span></p>
     <p data-t="foot2"></p>
+    <p><a id="privLink" href="/privacy/" data-t="priv"></a></p>
     <p class="partner-links">Partners / Partnerzy: <a href="/training/">Training / Szkolenia</a></p>
   </div>
 </footer>
@@ -225,6 +251,7 @@
 
   const T = {
     pl: {
+      nav_test: "Mój test", hero_test: "Zobacz wynik mojego testu", test_h: "Masz już wynik BalanceTest? Zrozum go", test_p: "Wpisz numer z karty testu albo zrób zdjęcie karty. Zobaczysz każdy wskaźnik wyjaśniony po polsku, z prostymi obrazkami, i pobierzesz wynik w PDF.", test_btn1: "Zobacz mój wynik", test_btn2: "Zobacz przykład", priv: "Polityka prywatności",
       title: "Możliwość Zinzino w Wielkiej Brytanii",
       desc: "Zbuduj biznes wokół zdrowia opartego na testach z Zinzino w Wielkiej Brytanii. Obejrzyj 4 krótkie filmy i sprawdź, czy to dla Ciebie.",
       nav_why: "Dlaczego Zinzino", nav_videos: "Filmy", nav_faq: "Pytania", nav_cta: "Porozmawiajmy",
@@ -274,6 +301,7 @@
       par_code: "Kod dostępu:"
     },
     en: {
+      nav_test: "My test", hero_test: "See my test result", test_h: "Taken the BalanceTest? Understand your result", test_p: "Enter the number on your test card or take a photo of the card. You will see each indicator explained in plain English, with simple pictures, and you can download the result as a PDF.", test_btn1: "See my result", test_btn2: "See an example", priv: "Privacy policy",
       title: "Zinzino Opportunity in the UK",
       desc: "Build a business around test-based health with Zinzino in the UK. Watch 4 short videos and see if it is right for you.",
       nav_why: "Why Zinzino", nav_videos: "Videos", nav_faq: "FAQ", nav_cta: "Talk to me",
@@ -380,6 +408,8 @@
     document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.lang === lang));
     const wa = document.getElementById("waLink");
     wa.href = WHATSAPP ? `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t.wa_text)}` : "#contato";
+    document.getElementById("privLink").href = "/privacy/?lang=" + lang;
+    document.querySelectorAll('a[href^="/test/"]').forEach(a=>{a.href = "/test/?lang=" + lang + (a.hash || "")});
     renderVideos(lang);
     try{ localStorage.setItem("lang", lang); }catch(e){}
   }
