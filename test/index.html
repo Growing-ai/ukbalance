@@ -21,6 +21,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 @media (max-width:480px){.logo{font-size:1rem}.dir{gap:10px}.back{font-size:.85rem}}
 footer{border-top:1px solid #ece9f2;margin-top:30px;padding:20px 0 40px;font-size:.85rem;color:#54585b}footer a{color:inherit}
 </style>
+<script src="https://manotestas.lt/partneris.js" data-svetaine="uk" data-pradzia="/"></script>
 </head>
 <body>
 <header><div class="wrap"><a class="logo" href="/"><b>UK</b> <span>Balance</span><i></i></a><div class="dir"><a class="back" href="/">Home</a><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="pl">PL</button></div></div></div></header>
@@ -37,6 +38,7 @@ document.querySelector('.back').textContent={"en": "Home", "pl": "Strona główn
 document.querySelectorAll('.logo,.back').forEach(function(a){a.href='/?lang='+L});
 var TT={"en": ["Understand your BalanceTest | UK Balance", "Privacy policy"], "pl": ["Zrozum swój BalanceTest | UK Balance", "Polityka prywatności"]};document.title=TT[L][0];
 var p=document.getElementById('privLink');p.textContent=TT[L][1];p.href+='?lang='+L;
+try{var PK=(JSON.parse(sessionStorage.getItem('partneris-uk')||'{}')).kodas;if(PK)document.querySelector('.manotestas').setAttribute('data-kodas',PK)}catch(e){}
 if(L!=='lt')document.querySelector('.manotestas').setAttribute('data-kalba',L);
 /* #example / #pavyzdys opens the example result straight away */
 window.exemplo=function(){var f=document.querySelector('.manotestas iframe');if(f&&/^#(example|pavyzdys)$/.test(location.hash)&&f.src.indexOf('#')<0)f.src+='#pavyzdys'};
