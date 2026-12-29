@@ -121,6 +121,7 @@
     .menu a.btn{margin-top:16px;padding:14px;border:0;color:#fff;text-align:center}}
   @media (max-width:420px){header.top .wrap{gap:8px}header.top .logo i{display:none}nav a.keep{font-size:.88rem}.lang{margin-left:10px}.lang button{padding:6px 8px}.burger{margin-left:2px}}
 </style>
+<script src="https://manotestas.lt/partneris.js" data-svetaine="uk" data-pradzia="/"></script>
 </head>
 <body>
 
@@ -133,7 +134,7 @@
       <a href="#videos" data-t="nav_videos"></a>
       <a href="#faq" data-t="nav_faq"></a>
       <a href="/training/" data-t="nav_partners"></a>
-      <a class="btn btn-green" href="#contato" data-t="nav_cta"></a>
+      <a class="btn btn-green" href="#contato" data-partneriui data-t="nav_cta"></a>
       <div class="lang" role="group" aria-label="Idioma / Language">
         <button type="button" data-lang="en" title="English">EN</button>
         <button type="button" data-lang="pl" title="Polski">PL</button>
@@ -146,7 +147,7 @@
     <a href="#videos" data-t="nav_videos"></a>
     <a href="#faq" data-t="nav_faq"></a>
     <a href="/training/" data-t="nav_partners"></a>
-    <a class="btn btn-green" href="#contato" data-t="nav_cta"></a>
+    <a class="btn btn-green" href="#contato" data-partneriui data-t="nav_cta"></a>
   </div>
 </header>
 
@@ -203,7 +204,7 @@
     <p class="lead" data-t="steps_lead"></p>
     <div class="steps">
       <div><p data-t="step1"></p></div>
-      <div><p data-t="step2"></p></div>
+      <div><p data-partneriui data-t="step2"></p><p data-be data-t="step2b"></p></div>
       <div><p data-t="step3"></p></div>
     </div>
   </div>
@@ -221,7 +222,7 @@
   </div>
 </section>
 
-<section id="contato" style="padding-top:0">
+<section id="contato" data-partneriui style="padding-top:0">
   <div class="wrap">
     <div class="cta">
       <h2 data-t="cta_h"></h2>
@@ -271,7 +272,7 @@
       pl: ["Jak zarabiamy?", "W 2 minuty: skąd biorą się dochody — klienci i zespół."] }
   ];
 
-  const WHATSAPP = "447764235201"; // ex.: "5511999999999" (somente números, com DDI)
+  // „WhatsApp“ numeris ateina iš partnerio nuorodos (partneris.js): SVETAINĖ/ID
   // =========================================================
 
   const T = {
@@ -295,6 +296,7 @@
       vid_num: "Film", vid_soon: "Film wkrótce", vid_play: "Odtwórz",
       steps_h: "Jak zacząć", steps_lead: "Prosto i bez presji.",
       step1: "Obejrzyj 5 filmów powyżej we własnym tempie.",
+      "step2b": "Porozmawiaj z osobą, od której masz tę stronę, i zadaj wszystkie pytania.",
       step2: "Napisz do mnie na WhatsApp lub umówmy się na rozmowę wideo — odpowiem na wszystkie pytania.",
       step3: "Zarejestruj się i otrzymaj jasny plan na pierwsze 90 dni.",
       faq_h: "Najczęstsze pytania", faq_lead: "Pytania, które najczęściej zadają osoby poznające tę możliwość.",
@@ -345,6 +347,7 @@
       vid_num: "Video", vid_soon: "Video coming soon", vid_play: "Play",
       steps_h: "How to get started", steps_lead: "Simple and no pressure.",
       step1: "Watch the 5 videos above, at your own pace.",
+      "step2b": "Talk to the person who shared this page with you and ask all your questions.",
       step2: "Talk to me on WhatsApp or a video call and ask all your questions.",
       step3: "Sign up and get a clear plan for your first 90 days.",
       faq_h: "Frequently asked questions", faq_lead: "The most common questions from people discovering the opportunity.",
@@ -432,7 +435,7 @@
     document.querySelector('meta[name="description"]').content = t.desc;
     document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.lang === lang));
     const wa = document.getElementById("waLink");
-    wa.href = WHATSAPP ? `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t.wa_text)}` : "#contato";
+    wa.dataset.wa = t.wa_text;
     document.getElementById("privLink").href = "/privacy/?lang=" + lang;
     document.querySelectorAll('a[href^="/test/"]').forEach(a=>{a.href = "/test/?lang=" + lang + (a.hash || "")});
     renderVideos(lang);
